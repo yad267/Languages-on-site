@@ -63,6 +63,7 @@ final class AppSettings {
         static let translateDuration = "translateDuration"
         static let rememberLocale = "rememberLocale"
         static let translatorSourceLanguage = "translatorSourceLanguage"
+        static let translatorDirectionMode = "translatorDirectionMode"
         static let preferOfflineTranslation = "preferOfflineTranslation"
         static let useGemini = "useGemini"
         static let useElevenLabs = "useElevenLabs"
@@ -136,6 +137,14 @@ final class AppSettings {
     var translatorSourceLanguage: TranslatorSourceLanguage {
         didSet {
             UserDefaults.standard.set(translatorSourceLanguage.rawValue, forKey: Keys.translatorSourceLanguage)
+            cloudNoteChanged()
+        }
+    }
+
+    /// Авто / foreign→RU / RU→foreign. Default auto so Cyrillic input becomes EN (etc.).
+    var translatorDirectionMode: TranslatorDirectionMode {
+        didSet {
+            UserDefaults.standard.set(translatorDirectionMode.rawValue, forKey: Keys.translatorDirectionMode)
             cloudNoteChanged()
         }
     }
@@ -319,6 +328,30 @@ final class AppSettings {
                 elevenLabsAPIKeyDraft = trimmed
                 return
             }
+            // Refuse Key ID paste — ElevenLabs needs the secret (usually sk_…).
+            // If Secrets.local already has sk_, restore it — never wipe a Mac-baked key.
+            if AppSecrets.looksLikeElevenLabsKeyId(trimmed) {
+                if AppSecrets.hasLocalElevenLabs {
+                    elevenLabsAPIKeyDraft = AppSecrets.elevenLabsAPIKey
+                    KeychainStore.saveElevenLabsAPIKey(AppSecrets.elevenLabsAPIKey)
+                    useElevenLabs = true
+                    print("[secrets] refused Key ID; restored Secrets.local sk_")
+                } else {
+                    print("[secrets] refused ElevenLabs Key ID paste into Keychain")
+                }
+                return
+            }
+            // Mac Secrets.local wins: phone edits must not override a baked sk_.
+            if AppSecrets.hasLocalElevenLabs {
+                let baked = AppSecrets.elevenLabsAPIKey
+                if trimmed != baked {
+                    elevenLabsAPIKeyDraft = baked
+                    KeychainStore.saveElevenLabsAPIKey(baked)
+                    useElevenLabs = true
+                    print("[secrets] phone edit ignored — Secrets.local sk_ wins")
+                    return
+                }
+            }
             KeychainStore.saveElevenLabsAPIKey(trimmed)
             if trimmed.isEmpty {
                 useElevenLabs = false
@@ -349,8 +382,9 @@ final class AppSettings {
     }
 
     var hasElevenLabsKey: Bool {
-        !elevenLabsAPIKeyDraft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-            || KeychainStore.hasElevenLabsAPIKey()
+        AppSecrets.isUsableElevenLabsKey(elevenLabsAPIKeyDraft)
+            || AppSecrets.isUsableElevenLabsKey(KeychainStore.loadElevenLabsAPIKey())
+            || AppSecrets.hasLocalElevenLabs
     }
 
     var elevenLabsEnabledAndReady: Bool {
@@ -410,6 +444,13 @@ final class AppSettings {
             translatorSourceLanguage = lang
         } else {
             translatorSourceLanguage = .english
+        }
+
+        if let raw = UserDefaults.standard.string(forKey: Keys.translatorDirectionMode),
+           let mode = TranslatorDirectionMode(rawValue: raw) {
+            translatorDirectionMode = mode
+        } else {
+            translatorDirectionMode = .auto
         }
 
         if UserDefaults.standard.object(forKey: Keys.preferOfflineTranslation) != nil {

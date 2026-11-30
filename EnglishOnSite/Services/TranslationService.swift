@@ -98,10 +98,12 @@ enum TranslationService {
     }
 
     /// PhraseBank → ML Kit offline (if preferred/ready) → Gemini online.
+    /// Honours direction mode: auto detects Cyrillic vs Latin; manual can swap RU↔foreign.
     static func translate(
         recognized: String,
         settings: AppSettings,
-        sourceLanguage: TranslatorSourceLanguage
+        sourceLanguage: TranslatorSourceLanguage,
+        directionMode: TranslatorDirectionMode? = nil
     ) async -> TranslationResult {
         let trimmed = recognized.trimmingCharacters(in: .whitespacesAndNewlines)
         if trimmed.isEmpty {
@@ -122,12 +124,17 @@ enum TranslationService {
         let bank = translateOffline(recognized: trimmed)
         if bank.matched { return bank }
 
+        let mode = directionMode ?? settings.translatorDirectionMode
+        let sourceIsRU = TranslatorSourceLanguage.sourceIsRussian(text: trimmed, mode: mode)
+        let toRussian = !sourceIsRU
+
         let preferOffline = settings.preferOfflineTranslation
         if preferOffline || !settings.geminiEnabledAndReady {
             do {
                 return try await MLKitOfflineTranslateService.shared.translateText(
                     trimmed,
-                    source: sourceLanguage
+                    source: sourceLanguage,
+                    toRussian: toRussian
                 )
             } catch let e as MLKitOfflineError {
                 if !settings.geminiEnabledAndReady {
@@ -155,18 +162,21 @@ enum TranslationService {
             return o
         }
 
+        let hint: TranslateSourceHint = sourceIsRU ? .ru : .auto
+        let code = sourceIsRU ? "ru" : sourceLanguage.geminiSourceHint
         do {
             return try await GeminiSiteCoachService.shared.translateThrowing(
                 text: trimmed,
-                sourceHint: .auto,
-                sourceLanguageCode: sourceLanguage.geminiSourceHint
+                sourceHint: hint,
+                sourceLanguageCode: code
             )
         } catch let e as GeminiRequestError {
             // Online failed — last try ML Kit if we skipped it earlier.
             if !preferOffline {
                 if let ml = try? await MLKitOfflineTranslateService.shared.translateText(
                     trimmed,
-                    source: sourceLanguage
+                    source: sourceLanguage,
+                    toRussian: toRussian
                 ) {
                     return ml
                 }
@@ -186,11 +196,28 @@ enum TranslationService {
         LanguageDetect.isMostlyRussian(text)
     }
 
-    /// Mic locale follows the language picker — never flips to ru-RU on empty input.
+    /// Mic locale: RU when translating from Russian (or auto + empty / Cyrillic draft); else picker lang.
     static func translatorMicLocaleId(
         sourceLanguage: TranslatorSourceLanguage,
+        directionMode: TranslatorDirectionMode,
+        draftOrInput: String,
         englishLocale: String
     ) -> String {
-        sourceLanguage.speechLocaleId(englishLocale: englishLocale)
+        let trimmed = draftOrInput.trimmingCharacters(in: .whitespacesAndNewlines)
+        let fromRU: Bool
+        switch directionMode {
+        case .fromRussian:
+            fromRU = true
+        case .toRussian:
+            fromRU = false
+        case .auto:
+            if trimmed.isEmpty {
+                fromRU = true // site worker usually speaks RU to get EN
+            } else {
+                fromRU = TranslatorSourceLanguage.sourceIsRussian(text: trimmed, mode: .auto)
+            }
+        }
+        if fromRU { return "ru-RU" }
+        return sourceLanguage.speechLocaleId(englishLocale: englishLocale)
     }
 }

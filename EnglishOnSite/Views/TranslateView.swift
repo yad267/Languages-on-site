@@ -116,8 +116,8 @@ struct TranslateView: View {
     }
 
     private var languagePickerRow: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("Язык ввода → RU")
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Иностранный язык")
                 .font(.caption.weight(.bold))
                 .foregroundStyle(.secondary)
                 .textCase(.uppercase)
@@ -130,9 +130,83 @@ struct TranslateView: View {
                 }
             }
             .pickerStyle(.segmented)
-            Text("Микрофон и перевод идут с \(settings.translatorSourceLanguage.shortCode)")
+
+            directionSwapRow
+
+            Text(directionHint)
                 .font(.caption2)
                 .foregroundStyle(.tertiary)
+        }
+    }
+
+    private var directionSwapRow: some View {
+        let foreign = settings.translatorSourceLanguage.shortCode
+        let mode = settings.translatorDirectionMode
+        let preview = settings.translatorSourceLanguage.directionLabel(
+            mode: mode,
+            text: inputText
+        )
+        return HStack(spacing: 10) {
+            Button {
+                settings.translatorDirectionMode = .auto
+            } label: {
+                Text("Авто")
+                    .font(.subheadline.weight(.bold))
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 8)
+                    .background(
+                        Capsule().fill(mode == .auto ? Color.accentColor.opacity(0.2) : Color.secondary.opacity(0.12))
+                    )
+                    .overlay(
+                        Capsule().strokeBorder(mode == .auto ? Color.accentColor : Color.clear, lineWidth: 1.5)
+                    )
+            }
+            .buttonStyle(.plain)
+
+            Spacer(minLength: 4)
+
+            Text(mode == .fromRussian ? "RU" : foreign)
+                .font(.headline.weight(.bold))
+                .frame(minWidth: 36)
+
+            Button {
+                swapDirection()
+            } label: {
+                Image(systemName: "arrow.left.arrow.right.circle.fill")
+                    .font(.system(size: 28))
+                    .foregroundStyle(Color.accentColor)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Сменить направление перевода")
+
+            Text(mode == .fromRussian ? foreign : "RU")
+                .font(.headline.weight(.bold))
+                .frame(minWidth: 36)
+
+            Text(preview)
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+        }
+    }
+
+    private var directionHint: String {
+        switch settings.translatorDirectionMode {
+        case .auto:
+            return "Авто: кириллица → \(settings.translatorSourceLanguage.shortCode), латиница → RU. Микрофон подстраивается."
+        case .toRussian:
+            return "Вручную: \(settings.translatorSourceLanguage.shortCode)→RU"
+        case .fromRussian:
+            return "Вручную: RU→\(settings.translatorSourceLanguage.shortCode)"
+        }
+    }
+
+    private func swapDirection() {
+        switch settings.translatorDirectionMode {
+        case .auto, .toRussian:
+            settings.translatorDirectionMode = .fromRussian
+        case .fromRussian:
+            settings.translatorDirectionMode = .toRussian
         }
     }
 
@@ -149,7 +223,11 @@ struct TranslateView: View {
             HStack(spacing: 10) {
                 Button("Скачать модель") {
                     Task {
-                        _ = await offlineML.prepareModels(source: settings.translatorSourceLanguage)
+                        let toRU = settings.translatorDirectionMode != .fromRussian
+                        _ = await offlineML.prepareModels(
+                            source: settings.translatorSourceLanguage,
+                            toRussian: toRU
+                        )
                     }
                 }
                 .buttonStyle(.bordered)
@@ -169,7 +247,7 @@ struct TranslateView: View {
 
     private var inputBlock: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("Текст, речь или фото · \(settings.translatorSourceLanguage.shortCode)→RU")
+            Text("Текст, речь или фото · \(settings.translatorSourceLanguage.directionLabel(mode: settings.translatorDirectionMode, text: inputText))")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(.secondary)
 
@@ -522,6 +600,8 @@ struct TranslateView: View {
         let enLocale = settings.rememberLocale == .enGB ? "en-GB" : "en-IE"
         let locale = TranslationService.translatorMicLocaleId(
             sourceLanguage: settings.translatorSourceLanguage,
+            directionMode: settings.translatorDirectionMode,
+            draftOrInput: inputText,
             englishLocale: enLocale
         )
         let text = await capture.captureUntilStopped(localeId: locale, maxSeconds: 45, contextualStrings: [])
@@ -555,13 +635,17 @@ struct TranslateView: View {
             return
         }
 
-        // B15: keyboard / STT mash → retry for EN; other picker langs allow Latin freely.
+        // B15: keyboard / STT mash → retry for EN path; RU and other langs allow freely.
         if !hasPhoto {
             if text.isEmpty {
                 note = "Введи текст, скажи или добавь фото"
                 return
             }
-            if settings.translatorSourceLanguage == .english {
+            let goingFromRU = TranslatorSourceLanguage.sourceIsRussian(
+                text: text,
+                mode: settings.translatorDirectionMode
+            )
+            if settings.translatorSourceLanguage == .english, !goingFromRU {
                 switch LanguageDetect.classify(text) {
                 case .garbage, .empty:
                     note = "Не расслышал — скажи ещё раз"
@@ -662,7 +746,8 @@ struct TranslateView: View {
         let cloud = await TranslationService.translate(
             recognized: text,
             settings: settings,
-            sourceLanguage: sourceLang
+            sourceLanguage: sourceLang,
+            directionMode: settings.translatorDirectionMode
         )
         let empty = cloud.sourceText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             && cloud.translatedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty

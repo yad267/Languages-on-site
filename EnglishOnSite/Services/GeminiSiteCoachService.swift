@@ -256,7 +256,16 @@ final class GeminiSiteCoachService {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard trimmed.count >= 1 else { throw GeminiRequestError.tooShort }
 
-        let langLine = sourceLanguageCode.map { "source_language: \($0) (treat input as this language; do NOT assume Russian)\n" } ?? ""
+        let langLine: String
+        if let code = sourceLanguageCode?.lowercased() {
+            if code == "ru" {
+                langLine = "source_language: ru (input is Russian; put natural English in en, keep Russian in ru)\n"
+            } else {
+                langLine = "source_language: \(code) (treat input as this language; do NOT assume Russian)\n"
+            }
+        } else {
+            langLine = ""
+        }
         let user = """
         Переведи ЦЕЛИКОМ всё сказанное/написанное для объекта Ireland (electrical/CCTV/tools/safety).
         Не обрезай, не суммаризируй — каждое слово фразы должно попасть в en и ru.

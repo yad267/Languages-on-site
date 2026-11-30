@@ -1,7 +1,27 @@
 import Foundation
 
+/// Translation direction for the translator tab.
+/// - `auto`: Cyrillic → RU→foreign; Latin → foreign→RU
+/// - `toRussian`: foreign → RU (manual)
+/// - `fromRussian`: RU → foreign (manual)
+enum TranslatorDirectionMode: String, CaseIterable, Identifiable, Codable {
+    case auto
+    case toRussian
+    case fromRussian
+
+    var id: String { rawValue }
+
+    var titleRU: String {
+        switch self {
+        case .auto: return "Авто"
+        case .toRussian: return "→ RU"
+        case .fromRussian: return "RU →"
+        }
+    }
+}
+
 /// Source language for the translator mic + Gemini direction.
-/// Target for display is always Russian (app audience).
+/// Paired with `TranslatorDirectionMode` (foreign ↔ Russian).
 enum TranslatorSourceLanguage: String, CaseIterable, Identifiable, Codable {
     case english
     case spanish
@@ -77,5 +97,33 @@ enum TranslatorSourceLanguage: String, CaseIterable, Identifiable, Codable {
         case .french: return "French"
         case .portuguese: return "Portuguese"
         }
+    }
+
+    /// Resolve whether the *input* is Russian for this mode + text.
+    /// Manual modes soft-flip when the script clearly disagrees (RU typed under EN→RU).
+    static func sourceIsRussian(
+        text: String,
+        mode: TranslatorDirectionMode
+    ) -> Bool {
+        let kind = LanguageDetect.classify(text)
+        switch mode {
+        case .auto:
+            return kind == .russian
+        case .toRussian:
+            // User forced foreign→RU, but pasted Cyrillic — flip to RU→foreign.
+            return kind == .russian
+        case .fromRussian:
+            // User forced RU→foreign, but pasted Latin — flip to foreign→RU.
+            if kind == .english { return false }
+            return true
+        }
+    }
+
+    func directionLabel(mode: TranslatorDirectionMode, text: String = "") -> String {
+        let ruFirst = Self.sourceIsRussian(text: text, mode: mode)
+        if mode == .auto, text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            return "Авто · \(shortCode)↔RU"
+        }
+        return ruFirst ? "RU→\(shortCode)" : "\(shortCode)→RU"
     }
 }

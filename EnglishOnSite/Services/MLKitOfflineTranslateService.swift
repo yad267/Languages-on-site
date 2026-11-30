@@ -55,17 +55,18 @@ final class MLKitOfflineTranslateService: ObservableObject {
         #endif
     }
 
-    /// Ensure source + Russian models are on device. Shows RU status for UI.
-    func prepareModels(source: TranslatorSourceLanguage) async -> Bool {
+    /// Ensure foreign↔Russian models are on device. Shows RU status for UI.
+    func prepareModels(source: TranslatorSourceLanguage, toRussian: Bool = true) async -> Bool {
         #if canImport(MLKitTranslate)
         isDownloading = true
-        statusRU = "Скачиваю офлайн \(source.shortCode)→RU…"
+        let arrow = toRussian ? "\(source.shortCode)→RU" : "RU→\(source.shortCode)"
+        statusRU = "Скачиваю офлайн \(arrow)…"
         defer {
             isDownloading = false
         }
         do {
-            try await downloadPair(source: source)
-            statusRU = "Офлайн \(source.shortCode)→RU готов"
+            try await downloadPair(source: source, toRussian: toRussian)
+            statusRU = "Офлайн \(arrow) готов"
             return true
         } catch {
             statusRU = (error as? MLKitOfflineError)?.shortRU ?? error.localizedDescription
@@ -79,22 +80,24 @@ final class MLKitOfflineTranslateService: ObservableObject {
 
     func translateText(
         _ text: String,
-        source: TranslatorSourceLanguage
+        source: TranslatorSourceLanguage,
+        toRussian: Bool = true
     ) async throws -> TranslationResult {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { throw MLKitOfflineError.emptyText }
 
         #if canImport(MLKitTranslate)
-        let ready = await prepareModels(source: source)
+        let ready = await prepareModels(source: source, toRussian: toRussian)
         guard ready else { throw MLKitOfflineError.modelMissing }
 
-        let translated = try await runTranslate(trimmed, source: source)
+        let translated = try await runTranslate(trimmed, source: source, toRussian: toRussian)
+        let arrow = toRussian ? "\(source.shortCode)→RU" : "RU→\(source.shortCode)"
         return TranslationResult(
             sourceText: trimmed,
             translatedText: translated,
-            sourceIsRussian: false,
+            sourceIsRussian: !toRussian,
             matched: true,
-            tipRu: "Офлайн ML Kit · \(source.shortCode)→RU",
+            tipRu: "Офлайн ML Kit · \(arrow)",
             tag: .other,
             fallbackSpokenRU: nil,
             viaGemini: false
@@ -122,9 +125,9 @@ final class MLKitOfflineTranslateService: ObservableObject {
             throw MLKitOfflineError.ocrEmpty
         }
 
-        let ready = await prepareModels(source: source)
+        let ready = await prepareModels(source: source, toRussian: true)
         guard ready else { throw MLKitOfflineError.modelMissing }
-        let ru = try await runTranslate(sourceText, source: source)
+        let ru = try await runTranslate(sourceText, source: source, toRussian: true)
 
         let photo = PhotoIdentifyResult(
             nameEN: source == .english ? String(sourceText.prefix(80)) : "",
@@ -171,10 +174,11 @@ final class MLKitOfflineTranslateService: ObservableObject {
         }
     }
 
-    private func downloadPair(source: TranslatorSourceLanguage) async throws {
+    private func downloadPair(source: TranslatorSourceLanguage, toRussian: Bool) async throws {
+        let foreign = mlLanguage(for: source)
         let options = TranslatorOptions(
-            sourceLanguage: mlLanguage(for: source),
-            targetLanguage: .russian
+            sourceLanguage: toRussian ? foreign : .russian,
+            targetLanguage: toRussian ? .russian : foreign
         )
         let translator = Translator.translator(options: options)
         let conditions = ModelDownloadConditions(
@@ -192,10 +196,15 @@ final class MLKitOfflineTranslateService: ObservableObject {
         }
     }
 
-    private func runTranslate(_ text: String, source: TranslatorSourceLanguage) async throws -> String {
+    private func runTranslate(
+        _ text: String,
+        source: TranslatorSourceLanguage,
+        toRussian: Bool
+    ) async throws -> String {
+        let foreign = mlLanguage(for: source)
         let options = TranslatorOptions(
-            sourceLanguage: mlLanguage(for: source),
-            targetLanguage: .russian
+            sourceLanguage: toRussian ? foreign : .russian,
+            targetLanguage: toRussian ? .russian : foreign
         )
         let translator = Translator.translator(options: options)
         return try await withCheckedThrowingContinuation { (cont: CheckedContinuation<String, Error>) in
