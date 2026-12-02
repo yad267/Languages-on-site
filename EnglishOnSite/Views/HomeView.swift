@@ -44,9 +44,7 @@ struct HomeView: View {
         }
         .onChange(of: settings.learningMode) { _, newMode in
             TutorBankStore.setMode(newMode.tutorMode)
-            if newMode == .spain {
-                settings.translatorSourceLanguage = .spanish
-            }
+            // Translator sync owned by ContentView (España ↔ EN bidirectional).
         }
     }
 

@@ -317,7 +317,7 @@ struct TutorSpeakDrillView: View {
             hints.append(contentsOf: PhraseSimilarity.siteContextualHints)
             let target = p.en
             let text = await capture.captureUntilStopped(
-                localeId: settings.rememberLocale.rawValue,
+                localeId: settings.foreignSpeechLocaleId,
                 maxSeconds: 45,
                 contextualStrings: hints,
                 expectedPhrase: target,

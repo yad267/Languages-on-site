@@ -368,7 +368,7 @@ struct PhraseLoopView: View {
         listenTask = Task {
             try? await Task.sleep(nanoseconds: 150_000_000)
             try? AudioSessionManager.configureForRecording()
-            let locale = settings.rememberLocale.rawValue
+            let locale = settings.foreignSpeechLocaleId
             let hints = PhraseSimilarity.sttVariants(for: targetEN)
                 + PhraseSimilarity.siteContextualHints
             let text = await capture.captureUntilStopped(

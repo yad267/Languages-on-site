@@ -731,7 +731,7 @@ struct PlayerView: View {
         overlay = .remembering
         Task {
             let text = await capture.captureUntilStopped(
-                localeId: settings.rememberLocale.rawValue,
+                localeId: settings.foreignSpeechLocaleId,
                 maxSeconds: settings.rememberDuration.rawValue
             )
             let recognized: String

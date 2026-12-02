@@ -455,7 +455,7 @@ struct TutorPairsView: View {
         let hints = PhraseSimilarity.sttVariants(for: practiceEN) + [practiceEN]
             + PhraseSimilarity.siteContextualHints
         let text = await practiceCapture.captureUntilStopped(
-            localeId: settings.rememberLocale.rawValue,
+            localeId: settings.foreignSpeechLocaleId,
             maxSeconds: 45,
             contextualStrings: hints
         )

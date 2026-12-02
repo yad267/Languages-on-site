@@ -252,6 +252,14 @@ final class AppSettings {
         learningMode.prefersSpanishForeign ? .es : .en
     }
 
+    /// STT locale for foreign-side practice (Loop / Speak / Remember). España → es-ES; else Remember IE/GB.
+    var foreignSpeechLocaleId: String {
+        if learningMode.prefersSpanishForeign {
+            return TranslatorSourceLanguage.spanish.speechLocaleId(englishLocale: rememberLocale.rawValue)
+        }
+        return rememberLocale.rawValue
+    }
+
     /// Google Drive direct download URL for lessons_pack.json
     var lessonsPackURL: String {
         didSet {

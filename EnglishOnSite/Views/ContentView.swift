@@ -102,9 +102,8 @@ struct ContentView: View {
         }
         .onChange(of: settings.learningMode) { _, mode in
             TutorBankStore.setMode(mode.tutorMode)
-            if mode == .spain {
-                settings.translatorSourceLanguage = .spanish
-            }
+            // Bidirectional: España → ES translator; leave España → EN.
+            settings.translatorSourceLanguage = mode.prefersSpanishForeign ? .spanish : .english
         }
         #if DEBUG
         .onAppear {

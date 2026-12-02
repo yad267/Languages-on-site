@@ -530,7 +530,7 @@ struct TutorTalkView: View {
         awaitingReview = false
         isListening = true
         let hints = contextualHints()
-        let locale = settings.rememberLocale == .enGB ? "en-GB" : "en-IE"
+        let locale = settings.foreignSpeechLocaleId
         let target = pinnedSayNowEN
         let text = await capture.captureUntilStopped(
             localeId: locale,
