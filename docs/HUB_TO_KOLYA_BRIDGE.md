@@ -1,57 +1,37 @@
-# Связка хаб (Language on Site) → Mac Kolya
+# Связка хаб / телефон → n8n → Коля
 
-## Цель
-Хаб-чат (`bc-01a13043…`, cloud Linux) **не умеет** `xcodebuild`. Сборка/установка iOS — только на worker **Languages-on-site** (`~/Developer/Languages-on-site` на MacBook Air Kolya).
+## Старая схема (эталон)
+`Telegram @Languages_on_site_bot` → n8n `Languages on site — Telegram ↔ Cursor Bridge` → `POST https://api.cursor.com/v1/agents` → **новый** агент на My Machines worker **`Languages-on-site`** (`~/Developer/Languages-on-site`).
 
-## Что уже живое
-| Кусок | Статус |
-|-------|--------|
-| Worker `Languages-on-site` (My Machines) | Online (darwin) |
-| Telegram bot `@Languages_on_site_bot` webhook | `…/webhook/telegram-cursor-bridge-webhook/webhook` |
-| Эталон n8n | `n8n/telegram-cursor-bridge.json` → `POST https://api.cursor.com/v1/agents` с `env.type=machine`, `env.name=Languages-on-site` |
+Хаб (**Language on Site**) = память. Руки = TG + n8n + Mac.
 
-## Что сломано / дыры (2026-12-02)
-1. **Хаб mid-flight → worker** — Cursor не даёт привязать уже running cloud-чат к My Machines. `Task` принимает только `same_machine` \| `new_cloud_vm` (без `workerId`).
-2. **Нет `EOS_CURSOR_API_KEY`** в secrets хаба → нельзя самому вызвать Cloud Agents API.
-3. **GitHub `@cursoragent worker=…`** срабатывает только от **твоего** GitHub (trusted), не от `cursor[bot]`.
-4. **`cloud-chat-router`** отвечает `accepted:false` или CF 403 — хаб→n8n не поднимает агента.
-5. Симуляция Telegram update с cloud IP → Cloudflare **1010**.
+## Что было сломано (2026-12-02)
 
-## Починка (порядок)
-1. Добавить secret окружения хаба: **`EOS_CURSOR_API_KEY`** = User API Key из [Cursor Dashboard → API Keys](https://cursor.com/dashboard?tab=integrations) (Basic auth к `api.cursor.com`).
-2. После появления ключа хаб запускает агента так:
+| Симптом | Причина |
+|---------|---------|
+| Чат **N8n finuchet-kolya** красный «Unable To Complete Request» | Worker `finuchet-kolya` online, но **`repos: []`**. Агент без привязанного репо / мёртвая сессия. Для LOS это **неправильный** worker. |
+| Бот TG не поднимает агента на Коле | В ноде Create Agent JSON Body было `$env['CURSOR_MACHINE_NAME']` / `$env['CURSOR_REPO_URL']`. На `n8n.yad26ai.uk` **`$env` в jsonBody недоступен** → Create Agent ломается. |
+| Хаб сам не садится на Колю | mid-flight bind запрещён; нет `EOS_CURSOR_API_KEY`; `cloud-chat-router` → `accepted:false`; CF 403 на n8n API / hub-inbox с cloud IP. |
 
-```bash
-curl -sS https://api.cursor.com/v1/agents \
-  -u "$EOS_CURSOR_API_KEY:" \
-  -H 'Content-Type: application/json' \
-  -d '{
-    "prompt": { "text": "<задача>" },
-    "name": "LOS from hub",
-    "env": { "type": "machine", "name": "Languages-on-site" },
-    "repos": [{ "url": "https://github.com/yad267/Languages-on-site", "startingRef": "cursor/spain-phrases-track-0d96" }],
-    "mode": "agent"
-  }'
-```
+## Что починено в репо
+1. `n8n/telegram-cursor-bridge.json` — Create Agent **хардкод**:
+   - `env.name` = `Languages-on-site`
+   - `repos[0].url` = `https://github.com/yad267/Languages-on-site`
+   - systemContext path → `~/Developer/Languages-on-site`
+2. Паста для живой ноды: `n8n/CREATE_AGENT_NODE_PASTE.json`
+3. Скрипт хаба (после ключа): `scripts/hub-launch-kolya.sh`
 
-Скрипт: `scripts/hub-launch-kolya.sh`.
+## Что сделать на Коле / n8n (без этого зелёный агент не появится)
+1. **n8n** (VPS): в воркфлоу LOS → нода Create Agent → JSON Body из `CREATE_AGENT_NODE_PASTE.json` (или re-import FIXED bridge). Credential **Cursor API Key (Basic)** должен быть валиден.
+2. **Коля** — держать worker с репо:
+   ```bash
+   agent worker start --name Languages-on-site --worker-dir "$HOME/Developer/Languages-on-site"
+   ```
+3. Красный чат **N8n finuchet-kolya** не «оживлять» — открыть **новый** чат / дождаться нового агента от бота на **Languages-on-site**.
+4. Если нужен именно worker `finuchet-kolya` (завод): стартовать с `--worker-dir` реального репо, иначе снова `repos: []` и Unable To Complete Request.
 
-3. Держать worker:  
-   `agent worker start --name Languages-on-site --worker-dir "$HOME/Developer/Languages-on-site"`
-4. (Опционально) починить n8n `cloud-chat-router`, чтобы `accepted:true` для `routeId=languages-on-site` + `hubAgentId`.
-
-## Как работало раньше (телефон)
-`Telegram @Languages_on_site_bot` → n8n bridge → `POST api.cursor.com/v1/agents` (`env.type=machine`, `name=Languages-on-site`) → новый агент на Коле.
-
-Этот путь **не через хаб-чат**. Хаб = память; руки = TG+n8n+Mac.
-
-## España прямо сейчас
-1. **Как раньше:** напиши боту `@Languages_on_site_bot` текст про checkout `cursor/spain-phrases-track-0d96` + build EnglishOnSite + iPhone.
-2. Или PR-комментарий **своим** GitHub:
-```
-@cursoragent worker=Languages-on-site checkout cursor/spain-phrases-track-0d96; preserve Secrets.local; build EnglishOnSite; install Simulator+iPhone; smoke Уроки→España→Аэропорт; report MACHINE/BUILD/PHONE
-```
-
-## Восстановить хаб→Коля
-1. Secret `EOS_CURSOR_API_KEY` в окружении хаба.
-2. Починить `cloud-chat-router` (сейчас `accepted:false`) + CF на `hub-result-inbox` / n8n API с cloud IP.
+## Проверка
+1. С телефона → `@Languages_on_site_bot` текст «STATUS» или задача España.
+2. В Telegram: ack «Агент запущен».
+3. На cursor.com/agents — новый агент на machine Languages-on-site (не красный finuchet).
+4. Worker Languages-on-site → `isInUse=true` на время работы.
