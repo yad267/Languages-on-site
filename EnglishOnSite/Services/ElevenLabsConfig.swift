@@ -34,13 +34,23 @@ struct ElevenLabsVoiceParams: Equatable {
         return "\(model.rawValue)|s\(s)|sim\(sim)|st\(st)|b\(boost)"
     }
 
+    /// Body for `voice_settings`. Eleven v4 rejects unknown fields (style / speaker_boost)
+    /// with HTTP 400 — app then fell back to AVSpeech and looked "broken".
     var voiceSettingsJSON: [String: Any] {
-        [
-            "stability": stability,
-            "similarity_boost": similarityBoost,
-            "style": style,
-            "use_speaker_boost": useSpeakerBoost,
-        ]
+        switch model {
+        case .v4:
+            return [
+                "stability": stability,
+                "similarity_boost": similarityBoost,
+            ]
+        case .multilingualV2, .turboV25:
+            return [
+                "stability": stability,
+                "similarity_boost": similarityBoost,
+                "style": style,
+                "use_speaker_boost": useSpeakerBoost,
+            ]
+        }
     }
 }
 
@@ -48,6 +58,8 @@ struct ElevenLabsVoiceParams: Equatable {
 enum ElevenLabsConfig {
     static let voiceEN = "WrjxnKxK0m1uiaH0uteU"
     static let voiceRU = "b2LgEdbhF1USG5rOxP3Q"
+    /// LatAm Spanish for España track (ES in lesson/`en` field). Not Castilian.
+    static let voiceES = "WXhpeBU9aWHzJYNLQaSr"
 
     /// Lesson dialogue: монтажник / worker (EN). Same as current site EN.
     static let voiceIdEnWorker = voiceEN

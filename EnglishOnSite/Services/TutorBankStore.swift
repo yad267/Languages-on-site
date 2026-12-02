@@ -3,6 +3,7 @@ import Foundation
 enum TutorContentMode: String, CaseIterable, Identifiable {
     case site
     case general
+    case spain
 
     var id: String { rawValue }
 
@@ -10,8 +11,12 @@ enum TutorContentMode: String, CaseIterable, Identifiable {
         switch self {
         case .site: return "На объекте"
         case .general: return "Обычный EN"
+        case .spain: return "España"
         }
     }
+
+    /// Foreign practise side is Spanish (ES in `en` fields).
+    var prefersSpanishForeign: Bool { self == .spain }
 }
 
 struct VerbEntry: Codable, Identifiable, Hashable {
@@ -100,7 +105,7 @@ struct OppositeEntry: Codable, Identifiable, Hashable {
     }
 }
 
-/// Bundle banks + user-added verbs. Mode `.site` | `.general` switches active banks.
+/// Bundle banks + user-added verbs. Mode `.site` | `.general` | `.spain` switches active banks.
 @MainActor
 enum TutorBankStore {
     private static let extraVerbsKey = "tutorExtraVerbs_v1"
@@ -109,6 +114,8 @@ enum TutorBankStore {
     private(set) static var contentMode: TutorContentMode = .site
 
     private(set) static var verbs: [VerbEntry] = []
+    /// España conjugation bank (no phrasals — Spanish uses verb forms instead).
+    private(set) static var spanishVerbs: [SpanishVerbEntry] = []
     private(set) static var phrasals: [PhrasalEntry] = []
     private(set) static var opposites: [OppositeEntry] = []
 
@@ -122,6 +129,7 @@ enum TutorBankStore {
     }
 
     static func reload() {
+        cachedPairsPhrasals = nil
         switch contentMode {
         case .site:
             verbs = loadJSON("verbs_bank_v1", key: "verbs") + loadExtraVerbs(key: extraVerbsKey)
@@ -131,6 +139,15 @@ enum TutorBankStore {
             verbs = loadJSON("verbs_general_v1", key: "verbs") + loadExtraVerbs(key: extraVerbsGeneralKey)
             phrasals = loadJSON("phrasals_general_v1", key: "phrasals")
             opposites = loadJSON("opposites_general_v1", key: "opposites")
+        case .spain:
+            // Conjugation bank instead of EN phrasals.
+            spanishVerbs = loadJSON("verbs_spain_v1", key: "verbs")
+            verbs = []
+            phrasals = []
+            opposites = []
+        }
+        if contentMode != .spain {
+            spanishVerbs = []
         }
         var seen = Set<String>()
         verbs = verbs.filter { v in
@@ -139,11 +156,91 @@ enum TutorBankStore {
             seen.insert(k)
             return true
         }
+        var seenES = Set<String>()
+        spanishVerbs = spanishVerbs.filter { v in
+            let k = v.lemma.lowercased()
+            guard !seenES.contains(k) else { return false }
+            seenES.insert(k)
+            return true
+        }
         phrasals = Self.enrichPhrasalExamples(phrasals)
     }
 
     static func ensureLoaded() {
+        if contentMode == .spain {
+            if spanishVerbs.isEmpty { reload() }
+            return
+        }
         if verbs.isEmpty && phrasals.isEmpty { reload() }
+    }
+
+    static func spanishVerb(named lemma: String) -> SpanishVerbEntry? {
+        ensureLoaded()
+        return spanishVerbs.first { $0.lemma.lowercased() == lemma.lowercased() }
+    }
+
+    /// Core travel lemmas for España drills (Duolingo-style conjugation).
+    static var spainCoreLemmas: [String] {
+        ["ser", "estar", "tener", "hacer", "ir", "querer", "poder", "hablar", "pedir", "llegar", "pagar", "necesitar"]
+    }
+
+    /// Conjugation pairs for TutorPairsView (ES form ↔ person·infinitive·RU). Replaces EN phrasals.
+    static func spainConjugationPairs() -> [PhrasalEntry] {
+        ensureLoaded()
+        var out: [PhrasalEntry] = []
+        let persons = SpanishVerbPatterns.drillPersons
+        let tenses: [SpanishVerbTense] = [.present, .preterite]
+        for v in spanishVerbs {
+            for p in persons {
+                for t in tenses {
+                    let form = v.form(person: p, tense: t)
+                    let gloss = "\(p.title) · \(v.lemma) · \(t.titleRU) · \(v.ru)"
+                    let line = "\(p.pronoun) \(form)"
+                    out.append(
+                        PhrasalEntry(
+                            en: form,
+                            ru: gloss,
+                            exampleEn: line,
+                            exampleRu: gloss,
+                            root: v.lemma,
+                            tier: 1
+                        )
+                    )
+                }
+            }
+        }
+        return out
+    }
+
+    /// Travel phrase bank (listening / optional). Not phrasals.
+    static func spainPhrasePairs() -> [PhrasalEntry] {
+        PhraseBank.spainAll().map { p in
+            PhrasalEntry(
+                en: p.en,
+                ru: p.ru,
+                exampleEn: p.en,
+                exampleRu: p.ru,
+                root: p.tag,
+                tier: 1
+            )
+        }
+    }
+
+    /// Speak deck: conjugated lines first (replaces EN phrasal speak), then a few travel phrases.
+    static func spainSpeakDeck() -> [(en: String, ru: String)] {
+        ensureLoaded()
+        var lines: [(en: String, ru: String)] = []
+        let persons = SpanishVerbPatterns.drillPersons
+        for v in spanishVerbs {
+            for p in persons {
+                let line = SpanishVerbPatterns.speakLine(verb: v, person: p, tense: .present)
+                lines.append((line.es, line.ru))
+            }
+            let pret = SpanishVerbPatterns.speakLine(verb: v, person: .yo, tense: .preterite)
+            lines.append((pret.es, pret.ru))
+        }
+        let travel = PhraseBank.spainAll().prefix(8).map { ($0.en, $0.ru) }
+        return lines + travel
     }
 
     /// B10: core-first for drills / pairs (tier ≤ 1).
@@ -151,6 +248,73 @@ enum TutorBankStore {
         ensureLoaded()
         let core = phrasals.filter { $0.tier <= 1 }
         return core.isEmpty ? phrasals : core
+    }
+
+    /// Cached site→general merge for Репетитор → Пары (`.phrasal` / sidesReversed).
+    private static var cachedPairsPhrasals: [PhrasalEntry]?
+
+    /// Warm / rebuild the merged pairs pool (site first, then general).
+    static func primePairsPhrasals() {
+        cachedPairsPhrasals = nil
+        _ = pairsPhrasals
+    }
+
+    /// Site bank (`phrasals_bank_v1`) first, then general (`phrasals_general_v1`).
+    /// Same EN → keep site meaning when both are tier ≤ 1; never drop a tier-1 general
+    /// entry that site lost (e.g. site demoted by cable-tray enrich). Fallback: any EN
+    /// still missing from either bank so the pool stays complete.
+    /// Used by unseeded TutorPairsView (Репетитор → Пары · Фразовые / Наоборот).
+    static var pairsPhrasals: [PhrasalEntry] {
+        if contentMode == .spain {
+            // Conjugation forms ↔ gloss (not EN-style phrasals).
+            let spain = spainConjugationPairs()
+            cachedPairsPhrasals = spain
+            return spain
+        }
+        ensureLoaded()
+        if let cachedPairsPhrasals, !cachedPairsPhrasals.isEmpty { return cachedPairsPhrasals }
+        let siteRaw: [PhrasalEntry] = loadJSON("phrasals_bank_v1", key: "phrasals")
+        let generalRaw: [PhrasalEntry] = loadJSON("phrasals_general_v1", key: "phrasals")
+        let site = Self.enrichPhrasalExamples(siteRaw)
+        let general = Self.enrichPhrasalExamples(generalRaw)
+        let result = Self.mergePhrasalsSiteFirst(site: site, general: general)
+        if !result.isEmpty {
+            cachedPairsPhrasals = result
+        }
+        return result
+    }
+
+    /// 1) all site tier ≤ 1  2) general tier ≤ 1 for EN not yet taken
+    /// 3) any leftover EN from site then general (tier > 1 only if no core copy exists).
+    private static func mergePhrasalsSiteFirst(site: [PhrasalEntry], general: [PhrasalEntry]) -> [PhrasalEntry] {
+        var seen = Set<String>()
+        var out: [PhrasalEntry] = []
+        out.reserveCapacity(site.count + general.count)
+
+        func key(for p: PhrasalEntry) -> String {
+            p.en.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        }
+
+        for p in site where p.tier <= 1 {
+            let k = key(for: p)
+            guard !k.isEmpty, !seen.contains(k) else { continue }
+            seen.insert(k)
+            out.append(p)
+        }
+        for p in general where p.tier <= 1 {
+            let k = key(for: p)
+            guard !k.isEmpty, !seen.contains(k) else { continue }
+            seen.insert(k)
+            out.append(p)
+        }
+        // Only if both banks lack a tier-1 copy for that EN.
+        for p in site + general where p.tier > 1 {
+            let k = key(for: p)
+            guard !k.isEmpty, !seen.contains(k) else { continue }
+            seen.insert(k)
+            out.append(p)
+        }
+        return out
     }
 
     static var coreOpposites: [OppositeEntry] {
@@ -193,6 +357,14 @@ enum TutorBankStore {
         extras.append(entry)
         if let data = try? JSONEncoder().encode(extras) {
             UserDefaults.standard.set(data, forKey: key)
+            if let json = String(data: data, encoding: .utf8) {
+                let kind = contentMode == .site
+                    ? CloudUserDataStore.blobExtraVerbsSite
+                    : CloudUserDataStore.blobExtraVerbsGeneral
+                Task { @MainActor in
+                    CloudUserDataStore.saveBlobJSON(kind: kind, json: json)
+                }
+            }
         }
         reload()
         return true
@@ -258,7 +430,26 @@ enum TutorBankStore {
         map[e] = r
         if let data = try? JSONEncoder().encode(map) {
             UserDefaults.standard.set(data, forKey: glossCacheKey)
+            if let json = String(data: data, encoding: .utf8) {
+                Task { @MainActor in
+                    CloudUserDataStore.saveBlobJSON(kind: CloudUserDataStore.blobGlossCache, json: json)
+                }
+            }
         }
+    }
+
+    /// Pull CloudKit / SwiftData blobs into UserDefaults cache.
+    @MainActor
+    static func refreshFromCloud() {
+        func pull(_ kind: String, defaultsKey: String) {
+            guard let json = CloudUserDataStore.loadBlobJSON(kind: kind),
+                  let data = json.data(using: .utf8) else { return }
+            UserDefaults.standard.set(data, forKey: defaultsKey)
+        }
+        pull(CloudUserDataStore.blobExtraVerbsSite, defaultsKey: extraVerbsKey)
+        pull(CloudUserDataStore.blobExtraVerbsGeneral, defaultsKey: extraVerbsGeneralKey)
+        pull(CloudUserDataStore.blobGlossCache, defaultsKey: glossCacheKey)
+        reload()
     }
 
     static func splitOppositeRU(_ ru: String) -> (left: String?, right: String?) {

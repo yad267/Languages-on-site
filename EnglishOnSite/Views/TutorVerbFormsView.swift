@@ -1,11 +1,13 @@
 import SwiftUI
 
-/// B4 Формы глагола — GrammarPatterns + выбор глагола.
+/// B4 Формы глагола — EN GrammarPatterns / ES SpanishVerbPatterns.
 struct TutorVerbFormsView: View {
     var contentMode: TutorContentMode = .site
 
     @State private var lemma = "need"
     @State private var tense: GrammarTense = .present
+    @State private var esTense: SpanishVerbTense = .present
+    @State private var person: SpanishPerson = .yo
     @State private var mode: Mode = .gap
     @State private var topic = "Safe Pass"
     @State private var item: GrammarAssignment?
@@ -14,30 +16,44 @@ struct TutorVerbFormsView: View {
     @State private var revealed = false
     @State private var whySeed: String?
 
+    private var isSpain: Bool { contentMode == .spain }
+
     private enum Mode: String, CaseIterable, Identifiable {
         case gap, toQuestion, toNegative, tenseShift
         var id: String { rawValue }
-        var title: String {
+        func title(isSpain: Bool) -> String {
             switch self {
-            case .gap: return "Fill gap"
-            case .toQuestion: return "→ Question"
+            case .gap: return isSpain ? "Спряжение" : "Fill gap"
+            case .toQuestion: return isSpain ? "→ Лицо" : "→ Question"
             case .toNegative: return "→ Negative"
-            case .tenseShift: return "Смена tense"
+            case .tenseShift: return isSpain ? "Смена времени" : "Смена tense"
             }
         }
     }
 
     private var lemmas: [String] {
-        contentMode == .site
-            ? ["need", "put", "sign", "check", "wear", "turn", "have", "be", "cut", "drill"]
-            : ["take", "get", "make", "go", "come", "give", "want", "have", "be", "do"]
+        switch contentMode {
+        case .site:
+            return ["need", "put", "sign", "check", "wear", "turn", "have", "be", "cut", "drill"]
+        case .general:
+            return ["take", "get", "make", "go", "come", "give", "want", "have", "be", "do"]
+        case .spain:
+            return TutorBankStore.spainCoreLemmas
+        }
     }
 
     private var topics: [String] {
-        contentMode == .site
-            ? ["Safe Pass", "PPE", "Tools", "CCTV"]
-            : ["Home", "Food", "Travel", "Phone"]
+        switch contentMode {
+        case .site:
+            return ["Safe Pass", "PPE", "Tools", "CCTV"]
+        case .general:
+            return ["Home", "Food", "Travel", "Phone"]
+        case .spain:
+            return ["Aeropuerto", "Hostel", "Café", "Transporte"]
+        }
     }
+
+    private var spainModes: [Mode] { [.gap, .toQuestion, .toNegative, .tenseShift] }
 
     var body: some View {
         ScrollView {
@@ -47,14 +63,28 @@ struct TutorVerbFormsView: View {
                 }
                 .pickerStyle(.menu)
 
-                Picker("Tense", selection: $tense) {
-                    ForEach(GrammarTense.allCases) { Text($0.titleRU).tag($0) }
+                if isSpain {
+                    Picker("Время", selection: $esTense) {
+                        ForEach(SpanishVerbTense.allCases) { Text($0.titleRU).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .onChange(of: esTense) { _, _ in generate() }
+
+                    Picker("Лицо", selection: $person) {
+                        ForEach(SpanishVerbPatterns.drillPersons) { Text($0.title).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .onChange(of: person) { _, _ in generate() }
+                } else {
+                    Picker("Tense", selection: $tense) {
+                        ForEach(GrammarTense.allCases) { Text($0.titleRU).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .onChange(of: tense) { _, _ in generate() }
                 }
-                .pickerStyle(.segmented)
-                .onChange(of: tense) { _, _ in generate() }
 
                 Picker("Режим", selection: $mode) {
-                    ForEach(Mode.allCases) { Text($0.title).tag($0) }
+                    ForEach(spainModes) { Text($0.title(isSpain: isSpain)).tag($0) }
                 }
                 .pickerStyle(.menu)
                 .onChange(of: mode) { _, _ in generate() }
@@ -76,7 +106,7 @@ struct TutorVerbFormsView: View {
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
 
-                    TextField("Ответ", text: $answer)
+                    TextField(isSpain ? "Ответ ES" : "Ответ", text: $answer)
                         .textFieldStyle(.roundedBorder)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
@@ -105,7 +135,7 @@ struct TutorVerbFormsView: View {
             .onTapGesture { NavChrome.dismissKeyboard() }
         }
         .scrollDismissesKeyboard(.interactively)
-        .navigationTitle("Формы глагола")
+        .navigationTitle(isSpain ? "Спряжение" : "Формы глагола")
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(item: $whySeed) { TutorWhyView(initialQuestion: $0) }
         .onAppear {
@@ -118,6 +148,10 @@ struct TutorVerbFormsView: View {
 
     private func generate() {
         TutorBankStore.setMode(contentMode)
+        if isSpain {
+            generateSpain()
+            return
+        }
         guard let verb = TutorBankStore.verb(named: lemma) else {
             feedback = "Нет глагола \(lemma) в банке"
             item = nil
@@ -135,7 +169,6 @@ struct TutorVerbFormsView: View {
                 verb: verb, from: .statement, to: .negative, tense: tense, siteTopic: topic, subject: .they
             )
         case .tenseShift:
-            // Picker tense = TARGET (Present/Past/Future). Source = another tense.
             let target = tense
             let source: GrammarTense = {
                 switch target {
@@ -159,6 +192,36 @@ struct TutorVerbFormsView: View {
                 verbLemma: verb.lemma,
                 tense: target,
                 speechAct: .statement
+            )
+        }
+        answer = ""
+        feedback = nil
+        revealed = false
+    }
+
+    private func generateSpain() {
+        guard let verb = TutorBankStore.spanishVerb(named: lemma) else {
+            feedback = "Нет глагола \(lemma) в банке ES"
+            item = nil
+            return
+        }
+        switch mode {
+        case .gap:
+            item = SpanishVerbPatterns.fillGap(
+                verb: verb, person: person, tense: esTense, siteTopic: topic
+            )
+        case .toQuestion:
+            let other = SpanishVerbPatterns.drillPersons.filter { $0 != person }.randomElement() ?? .tu
+            item = SpanishVerbPatterns.personShift(
+                verb: verb, from: person, to: other, tense: esTense, siteTopic: topic
+            )
+        case .toNegative:
+            item = SpanishVerbPatterns.toNegative(
+                verb: verb, person: person, tense: esTense, siteTopic: topic
+            )
+        case .tenseShift:
+            item = SpanishVerbPatterns.tenseShift(
+                verb: verb, person: person, target: esTense, siteTopic: topic
             )
         }
         answer = ""

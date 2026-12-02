@@ -60,6 +60,19 @@ enum LearningBankStore {
         }
     }
 
+    /// España travel bank (ES text lives in `en` field, RU gloss) — parity with EN learning bank.
+    static func spainPhrases() -> [LearningBankEntry] {
+        PhraseBank.spainAll().map { p in
+            LearningBankEntry(
+                en: p.en,
+                ru: p.ru,
+                example: p.tipRu,
+                meta: p.tag,
+                type: .sentence
+            )
+        }
+    }
+
     private static func load(
         resource: String,
         type: LibraryItemType,

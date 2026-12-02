@@ -1,0 +1,914 @@
+[
+  {
+    "en": "Hola, ¿dónde está la cinta de equipaje?",
+    "ru": "Здравствуйте, где лента багажа?",
+    "tag": "airport",
+    "tip_ru": "cinta de equipaje = лента багажа"
+  },
+  {
+    "en": "La cinta número tres, a la derecha.",
+    "ru": "Лента номер три, направо.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Y la salida al parking de coches de alquiler?",
+    "ru": "А выход к парковке арендных машин?",
+    "tag": "airport",
+    "tip_ru": "coches de alquiler = аренда авто"
+  },
+  {
+    "en": "Siga las señales verdes. Está fuera, a la izquierda.",
+    "ru": "Идите по зелёным указателям. Снаружи слева.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias. ¿Cuánto tarda el taxi al centro?",
+    "ru": "Спасибо. Сколько ехать на такси до центра?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Unos veinticinco minutos, según el tráfico.",
+    "ru": "Минут двадцать пять, зависит от пробок.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perfecto. Que tenga buen día.",
+    "ru": "Отлично. Хорошего дня.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Igualmente. ¡Bienvenido a Valencia!",
+    "ru": "Взаимно. Добро пожаловать в Валенсию!",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Dónde está la cinta de equipaje?",
+    "ru": "Где лента багажа?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Siga las señales verdes.",
+    "ru": "Идите по зелёным указателям.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Cuánto tarda el taxi al centro?",
+    "ru": "Сколько ехать на такси до центра?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenas noches. Tengo una reserva a nombre de…",
+    "ru": "Добрый вечер. У меня бронь на имя…",
+    "tag": "airport",
+    "tip_ru": "reserva a nombre de = бронь на имя"
+  },
+  {
+    "en": "¿Me muestra el pasaporte y el permiso de conducir, por favor?",
+    "ru": "Покажите паспорт и права, пожалуйста.",
+    "tag": "airport",
+    "tip_ru": "permiso de conducir = права"
+  },
+  {
+    "en": "Aquí tiene. Son irlandeses.",
+    "ru": "Вот. Они ирландские.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perfecto. ¿Quiere cobertura completa?",
+    "ru": "Отлично. Нужна полная страховка?",
+    "tag": "airport",
+    "tip_ru": "cobertura = страховка/покрытие"
+  },
+  {
+    "en": "Sí, la cobertura completa, por favor.",
+    "ru": "Да, полную страховку, пожалуйста.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "El coche está en la zona B. Le acompaño con las llaves.",
+    "ru": "Машина в зоне B. Пройдём с ключами.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿A qué hora hay que devolverlo el lunes?",
+    "ru": "Во сколько сдавать в понедельник?",
+    "tag": "airport",
+    "tip_ru": "devolver = сдавать/возвращать"
+  },
+  {
+    "en": "Antes de las cinco de la tarde. Lleno de gasolina.",
+    "ru": "До пяти вечера. С полным баком.",
+    "tag": "airport",
+    "tip_ru": "lleno de gasolina = полный бак"
+  },
+  {
+    "en": "Tengo una reserva a nombre de…",
+    "ru": "У меня бронь на имя…",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Aquí tiene el permiso de conducir.",
+    "ru": "Вот права.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿A qué hora hay que devolverlo?",
+    "ru": "Во сколько сдавать?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Está libre?",
+    "ru": "Свободны?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. ¿Adónde vamos?",
+    "ru": "Да. Куда едем?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Al hostal cerca de Nuevo Centro, por favor.",
+    "ru": "В хостел рядом с Nuevo Centro, пожалуйста.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "De acuerdo. ¿Va con maletas?",
+    "ru": "Хорошо. С чемоданами?",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, una maleta grande.",
+    "ru": "Да, один большой чемодан.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Suba. ¿Prefiere autopista?",
+    "ru": "Садитесь. По трассе?",
+    "tag": "airport",
+    "tip_ru": "autopista = платная трасса"
+  },
+  {
+    "en": "La más rápida, da igual.",
+    "ru": "Как быстрее, без разницы.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Vale. Llegamos en media hora.",
+    "ru": "Ок. Будем через полчаса.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Al hostal cerca de Nuevo Centro, por favor.",
+    "ru": "В хостел у Nuevo Centro, пожалуйста.",
+    "tag": "airport",
+    "tip_ru": ""
+  },
+  {
+    "en": "Hola, vengo a hacer el check-in. Reserva a nombre de…",
+    "ru": "Здравствуйте, приехал на заселение. Бронь на имя…",
+    "tag": "hostel",
+    "tip_ru": "hacer el check-in = заселиться"
+  },
+  {
+    "en": "¿Me deja el pasaporte un momento?",
+    "ru": "Оставите паспорт на минуту?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Claro. ¿Hay parking para el coche de alquiler?",
+    "ru": "Конечно. Есть парковка для арендной машины?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, en la calle de detrás. Es de pago por la noche.",
+    "ru": "Да, на улице сзади. Платно за ночь.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿A qué hora es el desayuno?",
+    "ru": "Во сколько завтрак?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "De ocho a diez. La cocina está libre todo el día.",
+    "ru": "С восьми до десяти. Кухня весь день.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿El wifi?",
+    "ru": "Вайфай?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "La contraseña está en la tarjeta de la habitación.",
+    "ru": "Пароль на карточке номера.",
+    "tag": "hostel",
+    "tip_ru": "contraseña = пароль"
+  },
+  {
+    "en": "Vengo a hacer el check-in.",
+    "ru": "Приехал на заселение.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Hay parking para el coche?",
+    "ru": "Есть парковка для машины?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perdona, ¿puedo dejar la maleta después del check-out?",
+    "ru": "Извините, можно оставить чемодан после выселения?",
+    "tag": "hostel",
+    "tip_ru": "check-out = выселение"
+  },
+  {
+    "en": "Sí, en la consigna hasta las ocho de la tarde.",
+    "ru": "Да, в камере хранения до восьми вечера.",
+    "tag": "hostel",
+    "tip_ru": "consigna = камера хранения"
+  },
+  {
+    "en": "¿Me da otra toalla, por favor?",
+    "ru": "Дайте ещё полотенце, пожалуйста.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Claro. ¿Necesita más jabón?",
+    "ru": "Конечно. Нужно ещё мыло?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "No, gracias. ¿A qué hora hay que dejar la habitación?",
+    "ru": "Нет, спасибо. До которого часа освободить номер?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Antes de las once. Si quiere tarde, diga y vemos.",
+    "ru": "До одиннадцати. Если нужно позже — скажите, посмотрим.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perfecto. ¿Dónde puedo imprimir un documento?",
+    "ru": "Отлично. Где распечатать документ?",
+    "tag": "hostel",
+    "tip_ru": "imprimir = распечатать"
+  },
+  {
+    "en": "Hay una papelería a dos calles. Abre a las nueve.",
+    "ru": "Канцтовары через две улицы. Открывается в девять.",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Puedo dejar la maleta después del check-out?",
+    "ru": "Можно оставить чемодан после выселения?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿A qué hora hay que dejar la habitación?",
+    "ru": "До которого часа освободить номер?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Dónde puedo imprimir un documento?",
+    "ru": "Где распечатать документ?",
+    "tag": "hostel",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenos días. Vengo a recoger mi documento de identidad.",
+    "ru": "Доброе утро. Пришёл забрать удостоверение личности.",
+    "tag": "documents",
+    "tip_ru": "recoger = забрать"
+  },
+  {
+    "en": "¿Tiene cita previa?",
+    "ru": "Есть запись?",
+    "tag": "documents",
+    "tip_ru": "cita previa = предварительная запись"
+  },
+  {
+    "en": "Sí, para hoy a las… Aquí está la confirmación.",
+    "ru": "Да, на сегодня в… Вот подтверждение.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Pase al mostrador tres. ¿Trae el pasaporte?",
+    "ru": "Подойдите к стойке три. Паспорт с собой?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. ¿Necesita también el resguardo?",
+    "ru": "Да. Нужна ещё квитанция/талон?",
+    "tag": "documents",
+    "tip_ru": "resguardo = квитанция/талон"
+  },
+  {
+    "en": "Sí, el resguardo de la solicitud, por favor.",
+    "ru": "Да, талон заявления, пожалуйста.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Aquí tiene todo. ¿Cuánto tarda?",
+    "ru": "Вот всё. Сколько ждать?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Unos diez minutos. Espere en la sala.",
+    "ru": "Минут десять. Подождите в зале.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Vengo a recoger mi documento.",
+    "ru": "Пришёл забрать документ.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, tengo cita previa.",
+    "ru": "Да, есть запись.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Aquí está el resguardo.",
+    "ru": "Вот талон.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perdone, ¿me puede dar una copia sellada?",
+    "ru": "Извините, можете дать заверенную копию?",
+    "tag": "documents",
+    "tip_ru": "copia sellada = с печатью"
+  },
+  {
+    "en": "Sí. ¿Para qué la necesita?",
+    "ru": "Да. Для чего нужна?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Para el archivo personal. ¿Cuánto cuesta?",
+    "ru": "Для личного архива. Сколько стоит?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Tres euros. Pague en caja.",
+    "ru": "Три евро. Оплата в кассе.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Puedo pagar con tarjeta?",
+    "ru": "Можно картой?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. Traiga el ticket aquí después.",
+    "ru": "Да. Потом принесите чек сюда.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿El documento original ya está listo?",
+    "ru": "Оригинал документа уже готов?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. Firme aquí, por favor.",
+    "ru": "Да. Распишитесь здесь, пожалуйста.",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Me puede dar una copia sellada?",
+    "ru": "Можете дать копию с печатью?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿El documento ya está listo?",
+    "ru": "Документ уже готов?",
+    "tag": "documents",
+    "tip_ru": ""
+  },
+  {
+    "en": "Hola, una mesa para uno, por favor.",
+    "ru": "Здравствуйте, столик на одного, пожалуйста.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Pase. ¿Qué le pongo de beber?",
+    "ru": "Проходите. Что будете пить?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Un café con leche y un agua sin gas.",
+    "ru": "Кофе с молоком и воду без газа.",
+    "tag": "food",
+    "tip_ru": "sin gas = без газа"
+  },
+  {
+    "en": "¿Quiere algo de comer?",
+    "ru": "Что-нибудь поесть?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Un bocadillo de jamón, por favor.",
+    "ru": "Багет/сэндвич с хамоном, пожалуйста.",
+    "tag": "food",
+    "tip_ru": "bocadillo = сэндвич"
+  },
+  {
+    "en": "¿Para llevar o para tomar aquí?",
+    "ru": "С собой или здесь?",
+    "tag": "food",
+    "tip_ru": "para llevar = с собой"
+  },
+  {
+    "en": "Para tomar aquí.",
+    "ru": "Здесь.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Enseguida se lo traigo.",
+    "ru": "Сейчас принесу.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Una mesa para uno, por favor.",
+    "ru": "Столик на одного, пожалуйста.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Un café con leche, por favor.",
+    "ru": "Кофе с молоком, пожалуйста.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "La cuenta, por favor.",
+    "ru": "Счёт, пожалуйста.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Todo bien?",
+    "ru": "Всё хорошо было?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, muy rico. ¿Puedo pagar con tarjeta?",
+    "ru": "Да, очень вкусно. Можно картой?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. ¿Quiere ticket?",
+    "ru": "Да. Нужен чек?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, por favor. Y una pregunta: ¿esto lleva gluten?",
+    "ru": "Да, пожалуйста. И вопрос: тут есть глютен?",
+    "tag": "food",
+    "tip_ru": "lleva gluten = содержит глютен"
+  },
+  {
+    "en": "El pan sí. La ensalada no.",
+    "ru": "Хлеб — да. Салат — нет.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Entonces solo la ensalada la próxima vez. Gracias.",
+    "ru": "Тогда в следующий раз только салат. Спасибо.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "De nada. Que vaya bien.",
+    "ru": "Пожалуйста. Всего хорошего.",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Esto lleva gluten?",
+    "ru": "Тут есть глютен?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perdona, ¿cómo llego a Avenida de Pius XII?",
+    "ru": "Извините, как пройти на Avenida de Pius XII?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Siga todo recto dos manzanas y gire a la izquierda.",
+    "ru": "Прямо две квартала и налево.",
+    "tag": "city",
+    "tip_ru": "manzana = квартал"
+  },
+  {
+    "en": "¿Está lejos andando?",
+    "ru": "Далеко пешком?",
+    "tag": "city",
+    "tip_ru": "andando = пешком"
+  },
+  {
+    "en": "Diez minutos. Verá un centro comercial grande.",
+    "ru": "Десять минут. Увидите большой ТЦ.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Y el parking más cercano?",
+    "ru": "А ближайшая парковка?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Dentro del centro, entrada por la rampa.",
+    "ru": "Внутри ТЦ, въезд по рампе.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Muchas gracias.",
+    "ru": "Большое спасибо.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "De nada. ¡Suerte!",
+    "ru": "Не за что. Удачи!",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Cómo llego a…?",
+    "ru": "Как пройти к…?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Siga todo recto y gire a la izquierda.",
+    "ru": "Прямо и налево.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Aquí se puede aparcar?",
+    "ru": "Здесь можно парковаться?",
+    "tag": "city",
+    "tip_ru": "aparcar = парковаться"
+  },
+  {
+    "en": "Solo con ticket azul hasta las ocho.",
+    "ru": "Только с синим талоном до восьми.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Dónde compro el ticket?",
+    "ru": "Где купить талон?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "En la máquina de la esquina. Admite tarjeta.",
+    "ru": "В автомате на углу. Принимает карту.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Si me paso de tiempo, ¿hay multa?",
+    "ru": "Если просрочу, будет штраф?",
+    "tag": "city",
+    "tip_ru": "multa = штраф"
+  },
+  {
+    "en": "Sí. Mejor ponga dos horas.",
+    "ru": "Да. Лучше поставьте на два часа.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Vale, gracias. ¿Es zona segura por la noche?",
+    "ru": "Ок, спасибо. Ночью район нормальный?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, hay mucha gente. Tranquilo.",
+    "ru": "Да, много людей. Спокойно.",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Hola, me duele la cabeza. ¿Qué me recomienda?",
+    "ru": "Здравствуйте, болит голова. Что посоветуете?",
+    "tag": "help",
+    "tip_ru": "me duele = у меня болит"
+  },
+  {
+    "en": "¿Tiene fiebre o solo dolor?",
+    "ru": "Температура или только боль?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Solo dolor. También un poco de estómago.",
+    "ru": "Только боль. И немного желудок.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puede tomar paracetamol. ¿Alergia a algún medicamento?",
+    "ru": "Можно парацетамол. Аллергия на лекарства?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "No. ¿Hace falta receta?",
+    "ru": "Нет. Нужен рецепт?",
+    "tag": "help",
+    "tip_ru": "receta = рецепт"
+  },
+  {
+    "en": "No, para esto no. Son tres euros.",
+    "ru": "Нет, для этого не нужен. Три евро.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Con agua, verdad?",
+    "ru": "С водой, да?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. Si empeora, vaya al médico.",
+    "ru": "Да. Если хуже — к врачу.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Me duele la cabeza. ¿Qué me recomienda?",
+    "ru": "Болит голова. Что посоветуете?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Hace falta receta?",
+    "ru": "Нужен рецепт?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Alergia a algún medicamento?",
+    "ru": "Аллергия на лекарства?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "¡Perdone! He perdido mi teléfono.",
+    "ru": "Извините! Я потерял телефон.",
+    "tag": "help",
+    "tip_ru": "he perdido = я потерял"
+  },
+  {
+    "en": "¿Dónde lo vio por última vez?",
+    "ru": "Где видели в последний раз?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "En el hostal o en el taxi. No estoy seguro.",
+    "ru": "В хостеле или в такси. Не уверен.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puede llamar a la policía local o al hostal.",
+    "ru": "Можете позвонить в местную полицию или в хостел.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "También bloqueé la tarjeta del banco.",
+    "ru": "Я ещё заблокировал банковскую карту.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Muy bien. ¿Necesita wifi o un teléfono?",
+    "ru": "Хорошо. Нужен вайфай или телефон?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Wifi, por favor. ¿El número de emergencias?",
+    "ru": "Вайфай, пожалуйста. Номер экстренных?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "El 112. Y policía local 092.",
+    "ru": "112. Местная полиция 092.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "He perdido mi teléfono.",
+    "ru": "Я потерял телефон.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Bloqueé la tarjeta del banco.",
+    "ru": "Заблокировал карту банка.",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿El número de emergencias?",
+    "ru": "Номер экстренных?",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Hola",
+    "ru": "Здравствуйте / привет",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenos días",
+    "ru": "Доброе утро",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenas tardes",
+    "ru": "Добрый день/вечер",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenas noches",
+    "ru": "Доброй ночи / добрый вечер",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Por favor",
+    "ru": "Пожалуйста",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias",
+    "ru": "Спасибо",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "De nada",
+    "ru": "Не за что",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Perdone / Perdona",
+    "ru": "Извините",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "No hablo español muy bien",
+    "ru": "Я плохо говорю по-испански",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Habla inglés?",
+    "ru": "Вы говорите по-английски?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Más despacio, por favor",
+    "ru": "Помедленнее, пожалуйста",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "No entiendo",
+    "ru": "Не понимаю",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Cuánto cuesta?",
+    "ru": "Сколько стоит?",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "La cuenta, por favor",
+    "ru": "Счёт, пожалуйста",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Dónde está el baño?",
+    "ru": "Где туалет?",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Necesito ayuda",
+    "ru": "Мне нужна помощь",
+    "tag": "help",
+    "tip_ru": ""
+  },
+  {
+    "en": "Estoy perdido",
+    "ru": "Я заблудился",
+    "tag": "city",
+    "tip_ru": ""
+  },
+  {
+    "en": "Una cerveza, por favor",
+    "ru": "Пиво, пожалуйста",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sin cebolla, por favor",
+    "ru": "Без лука, пожалуйста",
+    "tag": "food",
+    "tip_ru": ""
+  },
+  {
+    "en": "La factura, por favor",
+    "ru": "Счёт/фактуру, пожалуйста",
+    "tag": "food",
+    "tip_ru": "factura = счёт для отчётности"
+  }
+]

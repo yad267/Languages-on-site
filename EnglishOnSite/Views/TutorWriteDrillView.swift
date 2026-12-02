@@ -17,9 +17,14 @@ struct TutorWriteDrillView: View {
     @State private var advanceTask: Task<Void, Never>?
 
     private var topics: [String] {
-        contentMode == .site
-            ? ["Safe Pass", "PPE", "Containment", "Tools", "CCTV"]
-            : ["Home", "Food", "Travel", "Shopping", "Phone"]
+        switch contentMode {
+        case .site:
+            return ["Safe Pass", "PPE", "Containment", "Tools", "CCTV"]
+        case .general:
+            return ["Home", "Food", "Travel", "Shopping", "Phone"]
+        case .spain:
+            return ["Aeropuerto", "Hostel", "Café", "Transporte"]
+        }
     }
 
     private var current: GrammarAssignment? {
@@ -57,7 +62,7 @@ struct TutorWriteDrillView: View {
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
 
-                        TextField("Ответ EN", text: $answer)
+                        TextField(contentMode == .spain ? "Ответ ES" : "Ответ EN", text: $answer)
                             .textFieldStyle(.roundedBorder)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
@@ -138,17 +143,22 @@ struct TutorWriteDrillView: View {
         advanceTask?.cancel()
         TutorBankStore.setMode(contentMode)
         finished = false
-        let lemmas = contentMode == .site
-            ? ["need", "put", "sign", "check", "wear", "turn", "cut"]
-            : ["take", "get", "make", "go", "come", "give", "want"]
-        let verbs = lemmas.compactMap { TutorBankStore.verb(named: $0) }
-        items = GrammarPatterns.worksheet(
-            verbs: verbs,
-            siteTopic: topic,
-            count: 8,
-            includePhrasal: true,
-            includeOpposite: false
-        )
+        if contentMode == .spain {
+            let verbs = TutorBankStore.spainCoreLemmas.compactMap { TutorBankStore.spanishVerb(named: $0) }
+            items = SpanishVerbPatterns.worksheet(verbs: verbs, siteTopic: topic, count: 8)
+        } else {
+            let lemmas = contentMode == .site
+                ? ["need", "put", "sign", "check", "wear", "turn", "cut"]
+                : ["take", "get", "make", "go", "come", "give", "want"]
+            let verbs = lemmas.compactMap { TutorBankStore.verb(named: $0) }
+            items = GrammarPatterns.worksheet(
+                verbs: verbs,
+                siteTopic: topic,
+                count: 8,
+                includePhrasal: true,
+                includeOpposite: false
+            )
+        }
         index = 0
         answer = ""
         feedback = nil

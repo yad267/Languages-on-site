@@ -19,6 +19,7 @@ struct SitePhrase: Codable, Identifiable, Hashable {
 
 enum PhraseBank {
     private static var cached: [SitePhrase]?
+    private static var spainCached: [SitePhrase]?
 
     static func all() -> [SitePhrase] {
         if let cached { return cached }
@@ -29,6 +30,19 @@ enum PhraseBank {
             return []
         }
         cached = decoded
+        return decoded
+    }
+
+    /// Spain travel bank (ES in `en` field, RU gloss).
+    static func spainAll() -> [SitePhrase] {
+        if let spainCached { return spainCached }
+        guard let url = Bundle.main.url(forResource: "SpainPhraseBank", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let decoded = try? JSONDecoder().decode([SitePhrase].self, from: data) else {
+            spainCached = []
+            return []
+        }
+        spainCached = decoded
         return decoded
     }
 
@@ -47,13 +61,25 @@ enum PhraseBank {
                 out.append(SitePhrase(en: say.en, ru: say.ru, tag: tag, tipRu: ""))
             }
         }
+        // Spain section lessons (ES↔RU) for translator offline hits.
+        for section in SectionLessonStore.sections(track: .spain) {
+            for lesson in SectionLessonStore.lessons(sectionId: section.id, track: .spain) {
+                let tag = lesson.tags.first ?? "spain"
+                for line in lesson.lines {
+                    out.append(SitePhrase(en: line.en, ru: line.ru, tag: tag, tipRu: line.tipRu ?? ""))
+                }
+                for say in lesson.sayToday {
+                    out.append(SitePhrase(en: say.en, ru: say.ru, tag: tag, tipRu: ""))
+                }
+            }
+        }
         return out
     }
 
     static func searchBank(normalized: String) -> SitePhrase? {
         let q = normalize(normalized)
         guard !q.isEmpty else { return nil }
-        let pool = all() + phrasesFromLessons()
+        let pool = all() + spainAll() + phrasesFromLessons()
 
         if let exact = pool.first(where: { normalize($0.en) == q || normalize($0.ru) == q }) {
             return exact
@@ -69,7 +95,7 @@ enum PhraseBank {
             return near
         }
 
-        // Token overlap for EN
+        // Token overlap for foreign (EN/ES)
         let qTokens = Set(q.split(separator: " ").map(String.init).filter { $0.count > 2 })
         guard !qTokens.isEmpty else { return nil }
         var best: (SitePhrase, Int)?
@@ -83,10 +109,15 @@ enum PhraseBank {
         return best?.0
     }
 
+    /// Keep Spanish orthography matchable: fold accents, keep ñ as n for fuzzy hit.
     static func normalize(_ text: String) -> String {
         text
             .lowercased()
             .replacingOccurrences(of: "’", with: "'")
+            .folding(options: .diacriticInsensitive, locale: Locale(identifier: "es_ES"))
+            .replacingOccurrences(of: "ñ", with: "n")
+            .replacingOccurrences(of: "¿", with: "")
+            .replacingOccurrences(of: "¡", with: "")
             .replacingOccurrences(of: "[^a-zа-яё0-9'\\s]", with: " ", options: .regularExpression)
             .replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
             .trimmingCharacters(in: .whitespacesAndNewlines)

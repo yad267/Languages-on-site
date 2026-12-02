@@ -44,6 +44,12 @@ struct LibraryView: View {
     var body: some View {
         List {
             Section {
+                LearningModePicker(mode: Bindable(settings).learningMode)
+            } header: {
+                Text("Режим")
+            }
+
+            Section {
                 Picker("Фильтр", selection: $filter) {
                     ForEach(LibraryFilter.allCases) { f in
                         Text(f.title).tag(f)
@@ -54,7 +60,12 @@ struct LibraryView: View {
                 NavigationLink {
                     LearningBankView()
                 } label: {
-                    Label("Учить: слова / фразовые / предложения", systemImage: "text.book.closed")
+                    Label(
+                        settings.learningMode.prefersSpanishForeign
+                            ? "Учить: фразы España (ES↔RU)"
+                            : "Учить: слова / фразовые / предложения",
+                        systemImage: "text.book.closed"
+                    )
                         .font(.headline)
                         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                 }
@@ -187,14 +198,16 @@ struct LibraryView: View {
             }
         }
         speaker?.updateSettings(settings)
+        // speakEN → foreignVoiceLang (ES on España track, EN otherwise).
         speaker?.speakEN(item.en)
         Task { await ensureAudio(item) }
     }
 
     private func ensureAudio(_ item: LibraryItem) async {
-        await ElevenLabsTTS.shared.prefetchToDisk(text: item.en, lang: .en, settings: settings)
-        let params = settings.elVoiceParams(for: .en)
-        let voice = SiteVoiceLang.en.voiceId
+        let lang = settings.foreignVoiceLang
+        await ElevenLabsTTS.shared.prefetchToDisk(text: item.en, lang: lang, settings: settings)
+        let params = settings.elVoiceParams(for: lang)
+        let voice = lang.voiceId
         let cache = ElevenLabsAudioCache.fileURL(text: item.en, voice: voice, params: params)
         let preferred = item.audioFileName ?? "\(item.id.uuidString).mp3"
         if let name = LibraryAudioStore.bindFromCacheURL(cache, preferredName: preferred) {
