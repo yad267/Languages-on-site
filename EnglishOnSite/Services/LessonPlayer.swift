@@ -13,9 +13,9 @@ final class LessonPlayer {
     enum SpeakingLanguage {
         case en, ru
 
-        var site: SiteVoiceLang {
+        func site(settings: AppSettings) -> SiteVoiceLang {
             switch self {
-            case .en: return .en
+            case .en: return settings.foreignVoiceLang
             case .ru: return .ru
             }
         }
@@ -257,6 +257,48 @@ final class LessonPlayer {
         }
     }
 
+    /// Tap a dialogue row: jump to that line (forward or back) and play it.
+    func selectAndPlayDialogueLine(at index: Int) {
+        guard let lesson, lesson.lines.indices.contains(index) else { return }
+        hardStopSpeaking()
+        mode = .lesson
+        practiceMessage = nil
+        feedbackQueue = []
+        currentIndex = index
+        isRepeating = false
+        speakingLanguage = .en
+        isPaused = false
+        isPlaying = true
+        statusText = "Играет"
+        guard configureSession() else {
+            isPlaying = false
+            statusText = "Готов"
+            return
+        }
+        speakCurrentSegment()
+    }
+
+    /// Tap a «Скажи сегодня» row: jump to that phrase and play it.
+    func selectAndPlaySayToday(at index: Int) {
+        guard let lesson, lesson.sayToday.indices.contains(index) else { return }
+        hardStopSpeaking()
+        mode = .sayToday
+        practiceMessage = nil
+        feedbackQueue = []
+        sayTodayIndex = index
+        isRepeating = false
+        speakingLanguage = .en
+        isPaused = false
+        isPlaying = true
+        statusText = "Играет"
+        guard configureSession() else {
+            isPlaying = false
+            statusText = "Готов"
+            return
+        }
+        speakCurrentSegment()
+    }
+
     func repeatCurrentPhrase() {
         guard lesson != nil else { return }
         guard configureSession() else { return }
@@ -385,9 +427,10 @@ final class LessonPlayer {
             lineId = line.id
         }
 
-        // Dialogue / say_today: EN only, voice by role (supervisor vs worker).
+        // Dialogue / say_today: foreign only (EN or ES), voice by role.
         speakingLanguage = .en
         let text = textEN
+        let foreignLang = settings.foreignVoiceLang
         let voiceId: String = {
             guard let lesson else { return ElevenLabsConfig.voiceIdEnWorker }
             if mode == .sayToday { return ElevenLabsConfig.voiceIdEnWorker }
@@ -406,7 +449,7 @@ final class LessonPlayer {
             await self.tts.speak(
                 text: text,
                 voiceId: voiceId,
-                lang: .en,
+                lang: foreignLang,
                 settings: self.settings,
                 sync: sync
             )
@@ -426,7 +469,7 @@ final class LessonPlayer {
             return
         }
         let text = feedbackQueue[feedbackCursor]
-        let lang: SiteVoiceLang = feedbackCursor == 0 ? .ru : .en
+        let lang: SiteVoiceLang = feedbackCursor == 0 ? .ru : settings.foreignVoiceLang
         suppressAdvance = false
         speakTask = Task { @MainActor in
             await self.tts.speak(text: text, lang: lang, settings: self.settings)

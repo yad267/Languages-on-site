@@ -1,0 +1,1223 @@
+{
+  "version": 1,
+  "track": "spain",
+  "sections": [
+    {
+      "id": "spain-airport",
+      "title_ru": "Аэропорт",
+      "title_en": "Aeropuerto",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-airport-01",
+        "spain-airport-02",
+        "spain-airport-03"
+      ],
+      "lesson_count": 3
+    },
+    {
+      "id": "spain-hostel",
+      "title_ru": "Хостел",
+      "title_en": "Hostal / hostel",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-hostel-01",
+        "spain-hostel-02"
+      ],
+      "lesson_count": 2
+    },
+    {
+      "id": "spain-docs",
+      "title_ru": "Документы / ДП",
+      "title_en": "Documentos / ID",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-docs-01",
+        "spain-docs-02"
+      ],
+      "lesson_count": 2
+    },
+    {
+      "id": "spain-food",
+      "title_ru": "Еда и кафе",
+      "title_en": "Comida y café",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-food-01",
+        "spain-food-02"
+      ],
+      "lesson_count": 2
+    },
+    {
+      "id": "spain-city",
+      "title_ru": "Город и дорога",
+      "title_en": "Ciudad y camino",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-city-01",
+        "spain-city-02"
+      ],
+      "lesson_count": 2
+    },
+    {
+      "id": "spain-help",
+      "title_ru": "Помощь",
+      "title_en": "Ayuda",
+      "track": "spain",
+      "lesson_ids": [
+        "spain-help-01",
+        "spain-help-02"
+      ],
+      "lesson_count": 2
+    }
+  ],
+  "lessons": [
+    {
+      "id": "spain-airport-01",
+      "title_ru": "Прилёт · где выход",
+      "title_en": "Llegada · salidas",
+      "tags": [
+        "spain",
+        "airport",
+        "dialogue"
+      ],
+      "scene_ru": "Валенсия, аэропорт. Нужно найти выход и багаж.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Hola, ¿dónde está la cinta de equipaje?",
+          "ru": "Здравствуйте, где лента багажа?",
+          "role": "traveler",
+          "tip_ru": "cinta de equipaje = лента багажа",
+          "practice": true
+        },
+        {
+          "en": "La cinta número tres, a la derecha.",
+          "ru": "Лента номер три, направо.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Y la salida al parking de coches de alquiler?",
+          "ru": "А выход к парковке арендных машин?",
+          "role": "traveler",
+          "tip_ru": "coches de alquiler = аренда авто",
+          "practice": true
+        },
+        {
+          "en": "Siga las señales verdes. Está fuera, a la izquierda.",
+          "ru": "Идите по зелёным указателям. Снаружи слева.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Gracias. ¿Cuánto tarda el taxi al centro?",
+          "ru": "Спасибо. Сколько ехать на такси до центра?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Unos veinticinco minutos, según el tráfico.",
+          "ru": "Минут двадцать пять, зависит от пробок.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Perfecto. Que tenga buen día.",
+          "ru": "Отлично. Хорошего дня.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Igualmente. ¡Bienvenido a Valencia!",
+          "ru": "Взаимно. Добро пожаловать в Валенсию!",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Dónde está la cinta de equipaje?",
+          "ru": "Где лента багажа?"
+        },
+        {
+          "en": "Siga las señales verdes.",
+          "ru": "Идите по зелёным указателям."
+        },
+        {
+          "en": "¿Cuánto tarda el taxi al centro?",
+          "ru": "Сколько ехать на такси до центра?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 0
+    },
+    {
+      "id": "spain-airport-02",
+      "title_ru": "Аренда авто · стойка",
+      "title_en": "Alquiler de coche · mostrador",
+      "tags": [
+        "spain",
+        "airport",
+        "car",
+        "dialogue"
+      ],
+      "scene_ru": "Стойка аренды в аэропорту VLC.",
+      "your_role": "traveler",
+      "partner_role": "agent",
+      "lines": [
+        {
+          "en": "Buenas noches. Tengo una reserva a nombre de…",
+          "ru": "Добрый вечер. У меня бронь на имя…",
+          "role": "traveler",
+          "tip_ru": "reserva a nombre de = бронь на имя",
+          "practice": true
+        },
+        {
+          "en": "¿Me muestra el pasaporte y el permiso de conducir, por favor?",
+          "ru": "Покажите паспорт и права, пожалуйста.",
+          "role": "agent",
+          "tip_ru": "permiso de conducir = права",
+          "practice": false
+        },
+        {
+          "en": "Aquí tiene. Son irlandeses.",
+          "ru": "Вот. Они ирландские.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Perfecto. ¿Quiere cobertura completa?",
+          "ru": "Отлично. Нужна полная страховка?",
+          "role": "agent",
+          "tip_ru": "cobertura = страховка/покрытие",
+          "practice": false
+        },
+        {
+          "en": "Sí, la cobertura completa, por favor.",
+          "ru": "Да, полную страховку, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El coche está en la zona B. Le acompaño con las llaves.",
+          "ru": "Машина в зоне B. Пройдём с ключами.",
+          "role": "agent",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿A qué hora hay que devolverlo el lunes?",
+          "ru": "Во сколько сдавать в понедельник?",
+          "role": "traveler",
+          "tip_ru": "devolver = сдавать/возвращать",
+          "practice": true
+        },
+        {
+          "en": "Antes de las cinco de la tarde. Lleno de gasolina.",
+          "ru": "До пяти вечера. С полным баком.",
+          "role": "agent",
+          "tip_ru": "lleno de gasolina = полный бак",
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Tengo una reserva a nombre de…",
+          "ru": "У меня бронь на имя…"
+        },
+        {
+          "en": "Aquí tiene el permiso de conducir.",
+          "ru": "Вот права."
+        },
+        {
+          "en": "¿A qué hora hay que devolverlo?",
+          "ru": "Во сколько сдавать?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 1
+    },
+    {
+      "id": "spain-airport-03",
+      "title_ru": "Такси · цена и адрес",
+      "title_en": "Taxi · precio y dirección",
+      "tags": [
+        "spain",
+        "airport",
+        "taxi",
+        "dialogue"
+      ],
+      "scene_ru": "Очередь такси у аэропорта.",
+      "your_role": "traveler",
+      "partner_role": "driver",
+      "lines": [
+        {
+          "en": "¿Está libre?",
+          "ru": "Свободны?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. ¿Adónde vamos?",
+          "ru": "Да. Куда едем?",
+          "role": "driver",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Al hostal cerca de Nuevo Centro, por favor.",
+          "ru": "В хостел рядом с Nuevo Centro, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "De acuerdo. ¿Va con maletas?",
+          "ru": "Хорошо. С чемоданами?",
+          "role": "driver",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, una maleta grande.",
+          "ru": "Да, один большой чемодан.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Suba. ¿Prefiere autopista?",
+          "ru": "Садитесь. По трассе?",
+          "role": "driver",
+          "tip_ru": "autopista = платная трасса",
+          "practice": false
+        },
+        {
+          "en": "La más rápida, da igual.",
+          "ru": "Как быстрее, без разницы.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Vale. Llegamos en media hora.",
+          "ru": "Ок. Будем через полчаса.",
+          "role": "driver",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Está libre?",
+          "ru": "Свободны?"
+        },
+        {
+          "en": "Al hostal cerca de Nuevo Centro, por favor.",
+          "ru": "В хостел у Nuevo Centro, пожалуйста."
+        },
+        {
+          "en": "La más rápida, da igual.",
+          "ru": "Как быстрее, без разницы."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 2
+    },
+    {
+      "id": "spain-hostel-01",
+      "title_ru": "Заселение",
+      "title_en": "Check-in",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue"
+      ],
+      "scene_ru": "Ресепшен хостела вечером после прилёта.",
+      "your_role": "traveler",
+      "partner_role": "receptionist",
+      "lines": [
+        {
+          "en": "Hola, vengo a hacer el check-in. Reserva a nombre de…",
+          "ru": "Здравствуйте, приехал на заселение. Бронь на имя…",
+          "role": "traveler",
+          "tip_ru": "hacer el check-in = заселиться",
+          "practice": true
+        },
+        {
+          "en": "¿Me deja el pasaporte un momento?",
+          "ru": "Оставите паспорт на минуту?",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Claro. ¿Hay parking para el coche de alquiler?",
+          "ru": "Конечно. Есть парковка для арендной машины?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, en la calle de detrás. Es de pago por la noche.",
+          "ru": "Да, на улице сзади. Платно за ночь.",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿A qué hora es el desayuno?",
+          "ru": "Во сколько завтрак?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "De ocho a diez. La cocina está libre todo el día.",
+          "ru": "С восьми до десяти. Кухня весь день.",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿El wifi?",
+          "ru": "Вайфай?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "La contraseña está en la tarjeta de la habitación.",
+          "ru": "Пароль на карточке номера.",
+          "role": "receptionist",
+          "tip_ru": "contraseña = пароль",
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Vengo a hacer el check-in.",
+          "ru": "Приехал на заселение."
+        },
+        {
+          "en": "¿Hay parking para el coche?",
+          "ru": "Есть парковка для машины?"
+        },
+        {
+          "en": "¿A qué hora es el desayuno?",
+          "ru": "Во сколько завтрак?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 0
+    },
+    {
+      "id": "spain-hostel-02",
+      "title_ru": "Вопросы в хостеле",
+      "title_en": "Preguntas en el hostal",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue"
+      ],
+      "scene_ru": "Утро в хостеле: ключи, полотенца, хранение.",
+      "your_role": "traveler",
+      "partner_role": "receptionist",
+      "lines": [
+        {
+          "en": "Perdona, ¿puedo dejar la maleta después del check-out?",
+          "ru": "Извините, можно оставить чемодан после выселения?",
+          "role": "traveler",
+          "tip_ru": "check-out = выселение",
+          "practice": true
+        },
+        {
+          "en": "Sí, en la consigna hasta las ocho de la tarde.",
+          "ru": "Да, в камере хранения до восьми вечера.",
+          "role": "receptionist",
+          "tip_ru": "consigna = камера хранения",
+          "practice": false
+        },
+        {
+          "en": "¿Me da otra toalla, por favor?",
+          "ru": "Дайте ещё полотенце, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Claro. ¿Necesita más jabón?",
+          "ru": "Конечно. Нужно ещё мыло?",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No, gracias. ¿A qué hora hay que dejar la habitación?",
+          "ru": "Нет, спасибо. До которого часа освободить номер?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Antes de las once. Si quiere tarde, diga y vemos.",
+          "ru": "До одиннадцати. Если нужно позже — скажите, посмотрим.",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Perfecto. ¿Dónde puedo imprimir un documento?",
+          "ru": "Отлично. Где распечатать документ?",
+          "role": "traveler",
+          "tip_ru": "imprimir = распечатать",
+          "practice": true
+        },
+        {
+          "en": "Hay una papelería a dos calles. Abre a las nueve.",
+          "ru": "Канцтовары через две улицы. Открывается в девять.",
+          "role": "receptionist",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Puedo dejar la maleta después del check-out?",
+          "ru": "Можно оставить чемодан после выселения?"
+        },
+        {
+          "en": "¿A qué hora hay que dejar la habitación?",
+          "ru": "До которого часа освободить номер?"
+        },
+        {
+          "en": "¿Dónde puedo imprimir un documento?",
+          "ru": "Где распечатать документ?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 1
+    },
+    {
+      "id": "spain-docs-01",
+      "title_ru": "В офисе документов",
+      "title_en": "En la oficina de documentos",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue"
+      ],
+      "scene_ru": "Офис «Документ» / выдача ID в Валенсии.",
+      "your_role": "traveler",
+      "partner_role": "clerk",
+      "lines": [
+        {
+          "en": "Buenos días. Vengo a recoger mi documento de identidad.",
+          "ru": "Доброе утро. Пришёл забрать удостоверение личности.",
+          "role": "traveler",
+          "tip_ru": "recoger = забрать",
+          "practice": true
+        },
+        {
+          "en": "¿Tiene cita previa?",
+          "ru": "Есть запись?",
+          "role": "clerk",
+          "tip_ru": "cita previa = предварительная запись",
+          "practice": false
+        },
+        {
+          "en": "Sí, para hoy a las… Aquí está la confirmación.",
+          "ru": "Да, на сегодня в… Вот подтверждение.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Pase al mostrador tres. ¿Trae el pasaporte?",
+          "ru": "Подойдите к стойке три. Паспорт с собой?",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí. ¿Necesita también el resguardo?",
+          "ru": "Да. Нужна ещё квитанция/талон?",
+          "role": "traveler",
+          "tip_ru": "resguardo = квитанция/талон",
+          "practice": true
+        },
+        {
+          "en": "Sí, el resguardo de la solicitud, por favor.",
+          "ru": "Да, талон заявления, пожалуйста.",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Aquí tiene todo. ¿Cuánto tarda?",
+          "ru": "Вот всё. Сколько ждать?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Unos diez minutos. Espere en la sala.",
+          "ru": "Минут десять. Подождите в зале.",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Vengo a recoger mi documento.",
+          "ru": "Пришёл забрать документ."
+        },
+        {
+          "en": "Sí, tengo cita previa.",
+          "ru": "Да, есть запись."
+        },
+        {
+          "en": "Aquí está el resguardo.",
+          "ru": "Вот талон."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 0
+    },
+    {
+      "id": "spain-docs-02",
+      "title_ru": "Уточнения и копия",
+      "title_en": "Aclaraciones y copia",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue"
+      ],
+      "scene_ru": "Нужна копия или уточнение на стойке.",
+      "your_role": "traveler",
+      "partner_role": "clerk",
+      "lines": [
+        {
+          "en": "Perdone, ¿me puede dar una copia sellada?",
+          "ru": "Извините, можете дать заверенную копию?",
+          "role": "traveler",
+          "tip_ru": "copia sellada = с печатью",
+          "practice": true
+        },
+        {
+          "en": "Sí. ¿Para qué la necesita?",
+          "ru": "Да. Для чего нужна?",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Para el archivo personal. ¿Cuánto cuesta?",
+          "ru": "Для личного архива. Сколько стоит?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tres euros. Pague en caja.",
+          "ru": "Три евро. Оплата в кассе.",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Puedo pagar con tarjeta?",
+          "ru": "Можно картой?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. Traiga el ticket aquí después.",
+          "ru": "Да. Потом принесите чек сюда.",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿El documento original ya está listo?",
+          "ru": "Оригинал документа уже готов?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. Firme aquí, por favor.",
+          "ru": "Да. Распишитесь здесь, пожалуйста.",
+          "role": "clerk",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Me puede dar una copia sellada?",
+          "ru": "Можете дать копию с печатью?"
+        },
+        {
+          "en": "¿Puedo pagar con tarjeta?",
+          "ru": "Можно картой?"
+        },
+        {
+          "en": "¿El documento ya está listo?",
+          "ru": "Документ уже готов?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 1
+    },
+    {
+      "id": "spain-food-01",
+      "title_ru": "Заказ в кафе",
+      "title_en": "Pedir en un café",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue"
+      ],
+      "scene_ru": "Небольшое кафе в Валенсии.",
+      "your_role": "traveler",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "Hola, una mesa para uno, por favor.",
+          "ru": "Здравствуйте, столик на одного, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Pase. ¿Qué le pongo de beber?",
+          "ru": "Проходите. Что будете пить?",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Un café con leche y un agua sin gas.",
+          "ru": "Кофе с молоком и воду без газа.",
+          "role": "traveler",
+          "tip_ru": "sin gas = без газа",
+          "practice": true
+        },
+        {
+          "en": "¿Quiere algo de comer?",
+          "ru": "Что-нибудь поесть?",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Un bocadillo de jamón, por favor.",
+          "ru": "Багет/сэндвич с хамоном, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": "bocadillo = сэндвич",
+          "practice": true
+        },
+        {
+          "en": "¿Para llevar o para tomar aquí?",
+          "ru": "С собой или здесь?",
+          "role": "waiter",
+          "tip_ru": "para llevar = с собой",
+          "practice": false
+        },
+        {
+          "en": "Para tomar aquí.",
+          "ru": "Здесь.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Enseguida se lo traigo.",
+          "ru": "Сейчас принесу.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Una mesa para uno, por favor.",
+          "ru": "Столик на одного, пожалуйста."
+        },
+        {
+          "en": "Un café con leche, por favor.",
+          "ru": "Кофе с молоком, пожалуйста."
+        },
+        {
+          "en": "Para tomar aquí.",
+          "ru": "Здесь."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 0
+    },
+    {
+      "id": "spain-food-02",
+      "title_ru": "Счёт и аллергии",
+      "title_en": "La cuenta y alergias",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue"
+      ],
+      "scene_ru": "Конец обеда: счёт, картой, без глютена.",
+      "your_role": "traveler",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "La cuenta, por favor.",
+          "ru": "Счёт, пожалуйста.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Todo bien?",
+          "ru": "Всё хорошо было?",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, muy rico. ¿Puedo pagar con tarjeta?",
+          "ru": "Да, очень вкусно. Можно картой?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. ¿Quiere ticket?",
+          "ru": "Да. Нужен чек?",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, por favor. Y una pregunta: ¿esto lleva gluten?",
+          "ru": "Да, пожалуйста. И вопрос: тут есть глютен?",
+          "role": "traveler",
+          "tip_ru": "lleva gluten = содержит глютен",
+          "practice": true
+        },
+        {
+          "en": "El pan sí. La ensalada no.",
+          "ru": "Хлеб — да. Салат — нет.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Entonces solo la ensalada la próxima vez. Gracias.",
+          "ru": "Тогда в следующий раз только салат. Спасибо.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "De nada. Que vaya bien.",
+          "ru": "Пожалуйста. Всего хорошего.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "La cuenta, por favor.",
+          "ru": "Счёт, пожалуйста."
+        },
+        {
+          "en": "¿Puedo pagar con tarjeta?",
+          "ru": "Можно картой?"
+        },
+        {
+          "en": "¿Esto lleva gluten?",
+          "ru": "Тут есть глютен?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 1
+    },
+    {
+      "id": "spain-city-01",
+      "title_ru": "Спросить дорогу",
+      "title_en": "Pedir indicaciones",
+      "tags": [
+        "spain",
+        "city",
+        "dialogue"
+      ],
+      "scene_ru": "На улице рядом с Nuevo Centro.",
+      "your_role": "traveler",
+      "partner_role": "local",
+      "lines": [
+        {
+          "en": "Perdona, ¿cómo llego a Avenida de Pius XII?",
+          "ru": "Извините, как пройти на Avenida de Pius XII?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Siga todo recto dos manzanas y gire a la izquierda.",
+          "ru": "Прямо две квартала и налево.",
+          "role": "local",
+          "tip_ru": "manzana = квартал",
+          "practice": false
+        },
+        {
+          "en": "¿Está lejos andando?",
+          "ru": "Далеко пешком?",
+          "role": "traveler",
+          "tip_ru": "andando = пешком",
+          "practice": true
+        },
+        {
+          "en": "Diez minutos. Verá un centro comercial grande.",
+          "ru": "Десять минут. Увидите большой ТЦ.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Y el parking más cercano?",
+          "ru": "А ближайшая парковка?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Dentro del centro, entrada por la rampa.",
+          "ru": "Внутри ТЦ, въезд по рампе.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Muchas gracias.",
+          "ru": "Большое спасибо.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "De nada. ¡Suerte!",
+          "ru": "Не за что. Удачи!",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Cómo llego a…?",
+          "ru": "Как пройти к…?"
+        },
+        {
+          "en": "Siga todo recto y gire a la izquierda.",
+          "ru": "Прямо и налево."
+        },
+        {
+          "en": "¿Está lejos andando?",
+          "ru": "Далеко пешком?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 0
+    },
+    {
+      "id": "spain-city-02",
+      "title_ru": "Парковка и штраф",
+      "title_en": "Parking y multa",
+      "tags": [
+        "spain",
+        "city",
+        "car",
+        "dialogue"
+      ],
+      "scene_ru": "Парковка в городе, вопрос про оплату.",
+      "your_role": "traveler",
+      "partner_role": "local",
+      "lines": [
+        {
+          "en": "¿Aquí se puede aparcar?",
+          "ru": "Здесь можно парковаться?",
+          "role": "traveler",
+          "tip_ru": "aparcar = парковаться",
+          "practice": true
+        },
+        {
+          "en": "Solo con ticket azul hasta las ocho.",
+          "ru": "Только с синим талоном до восьми.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Dónde compro el ticket?",
+          "ru": "Где купить талон?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "En la máquina de la esquina. Admite tarjeta.",
+          "ru": "В автомате на углу. Принимает карту.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si me paso de tiempo, ¿hay multa?",
+          "ru": "Если просрочу, будет штраф?",
+          "role": "traveler",
+          "tip_ru": "multa = штраф",
+          "practice": true
+        },
+        {
+          "en": "Sí. Mejor ponga dos horas.",
+          "ru": "Да. Лучше поставьте на два часа.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Vale, gracias. ¿Es zona segura por la noche?",
+          "ru": "Ок, спасибо. Ночью район нормальный?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, hay mucha gente. Tranquilo.",
+          "ru": "Да, много людей. Спокойно.",
+          "role": "local",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Aquí se puede aparcar?",
+          "ru": "Здесь можно парковаться?"
+        },
+        {
+          "en": "¿Dónde compro el ticket?",
+          "ru": "Где купить талон?"
+        },
+        {
+          "en": "Si me paso de tiempo, ¿hay multa?",
+          "ru": "Если просрочу, будет штраф?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 1
+    },
+    {
+      "id": "spain-help-01",
+      "title_ru": "Аптека и симптомы",
+      "title_en": "Farmacia",
+      "tags": [
+        "spain",
+        "help",
+        "pharmacy",
+        "dialogue"
+      ],
+      "scene_ru": "Аптека: голова, желудок, безрецептурное.",
+      "your_role": "traveler",
+      "partner_role": "pharmacist",
+      "lines": [
+        {
+          "en": "Hola, me duele la cabeza. ¿Qué me recomienda?",
+          "ru": "Здравствуйте, болит голова. Что посоветуете?",
+          "role": "traveler",
+          "tip_ru": "me duele = у меня болит",
+          "practice": true
+        },
+        {
+          "en": "¿Tiene fiebre o solo dolor?",
+          "ru": "Температура или только боль?",
+          "role": "pharmacist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Solo dolor. También un poco de estómago.",
+          "ru": "Только боль. И немного желудок.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puede tomar paracetamol. ¿Alergia a algún medicamento?",
+          "ru": "Можно парацетамол. Аллергия на лекарства?",
+          "role": "pharmacist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No. ¿Hace falta receta?",
+          "ru": "Нет. Нужен рецепт?",
+          "role": "traveler",
+          "tip_ru": "receta = рецепт",
+          "practice": true
+        },
+        {
+          "en": "No, para esto no. Son tres euros.",
+          "ru": "Нет, для этого не нужен. Три евро.",
+          "role": "pharmacist",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Con agua, verdad?",
+          "ru": "С водой, да?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. Si empeora, vaya al médico.",
+          "ru": "Да. Если хуже — к врачу.",
+          "role": "pharmacist",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Me duele la cabeza. ¿Qué me recomienda?",
+          "ru": "Болит голова. Что посоветуете?"
+        },
+        {
+          "en": "¿Hace falta receta?",
+          "ru": "Нужен рецепт?"
+        },
+        {
+          "en": "¿Alergia a algún medicamento?",
+          "ru": "Аллергия на лекарства?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 0
+    },
+    {
+      "id": "spain-help-02",
+      "title_ru": "Потерял / срочно",
+      "title_en": "Perdí algo / urgente",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue"
+      ],
+      "scene_ru": "Потерял телефон или карту — короткие фразы.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "¡Perdone! He perdido mi teléfono.",
+          "ru": "Извините! Я потерял телефон.",
+          "role": "traveler",
+          "tip_ru": "he perdido = я потерял",
+          "practice": true
+        },
+        {
+          "en": "¿Dónde lo vio por última vez?",
+          "ru": "Где видели в последний раз?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "En el hostal o en el taxi. No estoy seguro.",
+          "ru": "В хостеле или в такси. Не уверен.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puede llamar a la policía local o al hostal.",
+          "ru": "Можете позвонить в местную полицию или в хостел.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "También bloqueé la tarjeta del banco.",
+          "ru": "Я ещё заблокировал банковскую карту.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Muy bien. ¿Necesita wifi o un teléfono?",
+          "ru": "Хорошо. Нужен вайфай или телефон?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Wifi, por favor. ¿El número de emergencias?",
+          "ru": "Вайфай, пожалуйста. Номер экстренных?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El 112. Y policía local 092.",
+          "ru": "112. Местная полиция 092.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "He perdido mi teléfono.",
+          "ru": "Я потерял телефон."
+        },
+        {
+          "en": "Bloqueé la tarjeta del banco.",
+          "ru": "Заблокировал карту банка."
+        },
+        {
+          "en": "¿El número de emergencias?",
+          "ru": "Номер экстренных?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 1
+    }
+  ]
+}

@@ -13,6 +13,8 @@ final class SpeechSpeaker {
 
     /// Short status for UI («системный голос» / «EL ошибка: HTTP …»).
     private(set) var statusNote: String = ""
+    /// True while a speakSequence is draining (TTS playing). UI must not open mic.
+    var isSpeaking: Bool { active }
 
     init(settings: AppSettings) {
         self.settings = settings
@@ -61,7 +63,7 @@ final class SpeechSpeaker {
         var first = true
         while active, !queue.isEmpty {
             let (text, isEN) = queue.removeFirst()
-            let lang: SiteVoiceLang = isEN ? .en : .ru
+            let lang: SiteVoiceLang = isEN ? settings.foreignVoiceLang : .ru
             let started = first ? onFirstStarted : nil
             first = false
             await ElevenLabsTTS.shared.speak(

@@ -1,0 +1,18 @@
+{
+  "_comment": "Вставь в ноду Create Agent → JSON Body (n8n.yad26ai.uk: $env в jsonBody НЕ работает). Machine = Languages-on-site (не finuchet-kolya: у finuchet repos=[] → Unable To Complete Request).",
+  "prompt": {
+    "text": "={{ $json.promptText }}",
+    "images": "={{ $json.images }}"
+  },
+  "name": "TG Languages on site",
+  "env": {
+    "type": "machine",
+    "name": "Languages-on-site"
+  },
+  "repos": [
+    {
+      "url": "https://github.com/yad267/Languages-on-site"
+    }
+  ],
+  "mode": "agent"
+}
