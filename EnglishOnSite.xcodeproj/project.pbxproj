@@ -768,7 +768,8 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				82EE3E4D3BDB4C3D9B45D318 /* SettingsView.swift in Sources */,
 				FC768F53D4014E7093A8E29F /* TranslateView.swift in Sources */,
 			
-				L9ESPPRACTBUILD01 /* SpainPhrasePracticeView.swift in Sources */,);
+				L9ESPPRACTBUILD01 /* SpainPhrasePracticeView.swift in Sources */,
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7F2F12D87C7441B08C484A94 /* Sources */ = {
