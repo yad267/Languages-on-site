@@ -1,0 +1,18 @@
+{
+  "_comment": "Create Agent JSON Body для Multi-router (live). Дефолт Languages-on-site. Не finuchet-kolya (repos=[] → Unable To Complete Request).",
+  "prompt": {
+    "text": "={{ JSON.stringify($json.promptText) }}",
+    "images": "={{ JSON.stringify($json.images || []) }}"
+  },
+  "name": "={{ $json.agentName || \"TG Languages on site\" }}",
+  "env": {
+    "type": "machine",
+    "name": "={{ $json.machineName || \"Languages-on-site\" }}"
+  },
+  "repos": [
+    {
+      "url": "={{ $json.repoUrl || \"https://github.com/yad267/Languages-on-site\" }}"
+    }
+  ],
+  "mode": "agent"
+}
