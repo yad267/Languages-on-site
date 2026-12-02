@@ -22,13 +22,13 @@ struct SiteTutorView: View {
     private var isSpain: Bool { settings.learningMode == .spain }
 
     private var tutorHeroTitle: String {
-        if isSpain { return "España · учить ES наравне с EN" }
+        if isSpain { return "España · репетитор на испанском" }
         return contentMode == .site ? "Чем займёмся на объекте?" : "Обычный английский — быт, еда, поездки"
     }
 
     private var tutorHeroSubtitle: String {
         if isSpain {
-            return "Фразы и уроки ES↔RU — вкладки Уроки / Мои фразы. Репетитор-AI ниже пока на EN-банках."
+            return "A1–A2 · Валенсия · ES↔RU · Поговорить / Говорить / Пары на испанском"
         }
         return contentMode == .site
             ? "A1–A2 · Ireland site · задача → речь → правка"
@@ -53,6 +53,10 @@ struct SiteTutorView: View {
                 "Home", "Food", "Travel", "Work office", "Shopping", "Feelings", "Phone",
                 "Friends", "Daily routine", "Weather",
             ]
+        case .spain:
+            return [
+                "Aeropuerto", "Hostel", "Documentos", "Comida", "Ciudad", "Farmacia",
+            ]
         }
     }
 
@@ -76,49 +80,57 @@ struct SiteTutorView: View {
 
                     modeButton(
                         title: "Поговорить",
-                        subtitle: contentMode == .site
-                            ? "AI site-buddy · сразу даёт фразу"
-                            : "Бытовые темы · без Safe Pass / tray",
+                        subtitle: isSpain
+                            ? "AI travel-buddy · фраза на испанском"
+                            : (contentMode == .site
+                               ? "AI site-buddy · сразу даёт фразу"
+                               : "Бытовые темы · без Safe Pass / tray"),
                         systemImage: "bubble.left.and.bubble.right.fill",
                         accent: Color.accentColor
                     ) { path.append(Route.talk(topic: nil)) }
 
                     modeButton(
                         title: "Упражнения",
-                        subtitle: "Говорить · Писать · Пары · Лесенка · Формы · поиск",
+                        subtitle: isSpain
+                            ? "Говорить ES · Пары ES↔RU"
+                            : "Говорить · Писать · Пары · Лесенка · Формы · поиск",
                         systemImage: "square.grid.2x2.fill",
                         accent: .teal
                     ) { path.append(Route.exercises) }
 
-                    modeButton(
-                        title: "Phrasal · лесенка",
-                        subtitle: "Пропуск → перевод → своё · тап слушать",
-                        systemImage: "stairs",
-                        accent: .mint
-                    ) { path.append(Route.phrasalLadder) }
+                    if !isSpain {
+                        modeButton(
+                            title: "Phrasal · лесенка",
+                            subtitle: "Пропуск → перевод → своё · тап слушать",
+                            systemImage: "stairs",
+                            accent: .mint
+                        ) { path.append(Route.phrasalLadder) }
+                    }
 
                     modeButton(
                         title: "Пары",
-                        subtitle: "Фразовые глаголы · Наоборот",
+                        subtitle: isSpain ? "Фразы ES↔RU · тап слушать" : "Фразовые глаголы · Наоборот",
                         systemImage: "rectangle.on.rectangle.angled",
                         accent: .pink
                     ) { path.append(Route.pairsHub) }
 
-                    modeButton(
-                        title: "Лист на печать",
-                        subtitle: contentMode == .site
-                            ? "Рукопись A4 · фото → проверка"
-                            : "Бытовые глаголы / phrasal · A4",
-                        systemImage: "printer.fill",
-                        accent: .orange
-                    ) { path.append(Route.printSheet) }
+                    if !isSpain {
+                        modeButton(
+                            title: "Лист на печать",
+                            subtitle: contentMode == .site
+                                ? "Рукопись A4 · фото → проверка"
+                                : "Бытовые глаголы / phrasal · A4",
+                            systemImage: "printer.fill",
+                            accent: .orange
+                        ) { path.append(Route.printSheet) }
 
-                    modeButton(
-                        title: "Roleplay",
-                        subtitle: "Импорт диалога · Loop Mode",
-                        systemImage: "person.2.wave.2",
-                        accent: .indigo
-                    ) { path.append(Route.roleplay) }
+                        modeButton(
+                            title: "Roleplay",
+                            subtitle: "Импорт диалога · Loop Mode",
+                            systemImage: "person.2.wave.2",
+                            accent: .indigo
+                        ) { path.append(Route.roleplay) }
+                    }
 
                     Text("Темы")
                         .font(.caption.weight(.bold))

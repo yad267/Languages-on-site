@@ -3,6 +3,7 @@ import Foundation
 enum TutorContentMode: String, CaseIterable, Identifiable {
     case site
     case general
+    case spain
 
     var id: String { rawValue }
 
@@ -10,8 +11,12 @@ enum TutorContentMode: String, CaseIterable, Identifiable {
         switch self {
         case .site: return "На объекте"
         case .general: return "Обычный EN"
+        case .spain: return "España"
         }
     }
+
+    /// Foreign practise side is Spanish (ES in `en` fields).
+    var prefersSpanishForeign: Bool { self == .spain }
 }
 
 struct VerbEntry: Codable, Identifiable, Hashable {
@@ -100,7 +105,7 @@ struct OppositeEntry: Codable, Identifiable, Hashable {
     }
 }
 
-/// Bundle banks + user-added verbs. Mode `.site` | `.general` switches active banks.
+/// Bundle banks + user-added verbs. Mode `.site` | `.general` | `.spain` switches active banks.
 @MainActor
 enum TutorBankStore {
     private static let extraVerbsKey = "tutorExtraVerbs_v1"
@@ -132,6 +137,11 @@ enum TutorBankStore {
             verbs = loadJSON("verbs_general_v1", key: "verbs") + loadExtraVerbs(key: extraVerbsGeneralKey)
             phrasals = loadJSON("phrasals_general_v1", key: "phrasals")
             opposites = loadJSON("opposites_general_v1", key: "opposites")
+        case .spain:
+            // No EN verb/phrasal JSON — pairs/speak seed from SpainPhraseBank.
+            verbs = []
+            phrasals = []
+            opposites = []
         }
         var seen = Set<String>()
         verbs = verbs.filter { v in
@@ -144,7 +154,26 @@ enum TutorBankStore {
     }
 
     static func ensureLoaded() {
+        if contentMode == .spain { return }
         if verbs.isEmpty && phrasals.isEmpty { reload() }
+    }
+
+    /// ES↔RU travel pairs for Speak / Пары (ES text in `en` field).
+    static func spainPhrasePairs() -> [PhrasalEntry] {
+        PhraseBank.spainAll().map { p in
+            PhrasalEntry(
+                en: p.en,
+                ru: p.ru,
+                exampleEn: p.en,
+                exampleRu: p.ru,
+                root: p.tag,
+                tier: 1
+            )
+        }
+    }
+
+    static func spainSpeakDeck() -> [(en: String, ru: String)] {
+        PhraseBank.spainAll().map { ($0.en, $0.ru) }
     }
 
     /// B10: core-first for drills / pairs (tier ≤ 1).
@@ -169,6 +198,11 @@ enum TutorBankStore {
     /// still missing from either bank so the pool stays complete.
     /// Used by unseeded TutorPairsView (Репетитор → Пары · Фразовые / Наоборот).
     static var pairsPhrasals: [PhrasalEntry] {
+        if contentMode == .spain {
+            let spain = spainPhrasePairs()
+            cachedPairsPhrasals = spain
+            return spain
+        }
         ensureLoaded()
         if let cachedPairsPhrasals, !cachedPairsPhrasals.isEmpty { return cachedPairsPhrasals }
         let siteRaw: [PhrasalEntry] = loadJSON("phrasals_bank_v1", key: "phrasals")

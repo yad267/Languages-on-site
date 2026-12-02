@@ -489,9 +489,14 @@ struct TutorTalkView: View {
     }
 
     private var talkTopicChips: [String] {
-        contentMode == .site
-            ? Array((["Safe Pass", "PPE", "Tools"] + TutorTopicBank.makeChips()).prefix(8))
-            : ["Home", "Food", "Travel", "Shopping", "Feelings", "Phone", "Friends"]
+        switch contentMode {
+        case .site:
+            return Array((["Safe Pass", "PPE", "Tools"] + TutorTopicBank.makeChips()).prefix(8))
+        case .general:
+            return ["Home", "Food", "Travel", "Shopping", "Feelings", "Phone", "Friends"]
+        case .spain:
+            return ["Aeropuerto", "Hostel", "Documentos", "Comida", "Ciudad", "Farmacia"]
+        }
     }
 
     // MARK: - Actions

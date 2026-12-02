@@ -6,6 +6,8 @@ struct TutorSpeakDrillView: View {
 
     /// Optional deck from phrasal search «Погнал».
     var seedPhrases: [(en: String, ru: String)]? = nil
+    /// When `.spain`, deck comes from SpainPhraseBank (not EN phrasals).
+    var contentMode: TutorContentMode = .site
 
     @State private var phrases: [(en: String, ru: String)] = []
     @State private var index = 0
@@ -116,12 +118,13 @@ struct TutorSpeakDrillView: View {
             .background(.ultraThinMaterial)
             .safeAreaPadding(.bottom, 12)
         }
-        .navigationTitle("Говорить")
+        .navigationTitle(contentMode == .spain ? "Говорить · ES" : "Говорить")
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(item: $whySeed) { seed in
             TutorWhyView(initialQuestion: seed)
         }
         .onAppear {
+            TutorBankStore.setMode(contentMode)
             #if DEBUG
             let fails = PhraseSimilarity.selfCheckFailures()
             if !fails.isEmpty {
@@ -141,8 +144,7 @@ struct TutorSpeakDrillView: View {
                     let raw = "Turn off turn off turn off"
                     let shown = PhraseSimilarity.correctOnlyDisplay(recognized: raw, expected: "turn off")
                     let ok = PhraseSimilarity.passes(recognized: raw, expected: "turn off")
-                    evaluate(raw, expected: "turn off")
-                    Self.writeSmokeResult(caseName: "turnOffRepeat", heard: shown, passed: ok)
+                    evaluate(raw, expected: "turn off")                    Self.writeSmokeResult(caseName: "turnOffRepeat", heard: shown, passed: ok)
                 }
                 return
             }
@@ -180,11 +182,7 @@ struct TutorSpeakDrillView: View {
             speaker = SpeechSpeaker(settings: settings)
             TutorBankStore.ensureLoaded()
             if phrases.isEmpty {
-                if let seedPhrases, !seedPhrases.isEmpty {
-                    phrases = seedPhrases
-                } else {
-                    phrases = Self.buildDeck()
-                }
+                phrases = resolvedDeck()
             }
             guard !didAutoStart, !phrases.isEmpty else { return }
             didAutoStart = true
@@ -366,11 +364,7 @@ struct TutorSpeakDrillView: View {
         speaker?.stop()
         if index + 1 >= phrases.count {
             index = 0
-            if let seedPhrases, !seedPhrases.isEmpty {
-                phrases = seedPhrases.shuffled()
-            } else {
-                phrases = Self.buildDeck()
-            }
+            phrases = resolvedDeck().shuffled()
         } else {
             index += 1
         }
@@ -394,6 +388,16 @@ struct TutorSpeakDrillView: View {
         try? line.write(to: url, atomically: true, encoding: .utf8)
     }
     #endif
+
+    private func resolvedDeck() -> [(en: String, ru: String)] {
+        if let seedPhrases, !seedPhrases.isEmpty {
+            return seedPhrases
+        }
+        if contentMode == .spain {
+            return Array(TutorBankStore.spainSpeakDeck().shuffled().prefix(12))
+        }
+        return Self.buildDeck()
+    }
 
     private static func buildDeck() -> [(en: String, ru: String)] {
         TutorBankStore.ensureLoaded()

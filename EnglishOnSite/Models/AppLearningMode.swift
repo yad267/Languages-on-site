@@ -51,7 +51,8 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
     var tutorMode: TutorContentMode {
         switch self {
         case .onSite: return .site
-        case .regular, .spain: return .general
+        case .regular: return .general
+        case .spain: return .spain
         }
     }
 
@@ -59,6 +60,7 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
         switch mode {
         case .site: return .onSite
         case .general: return .regular
+        case .spain: return .spain
         }
     }
 }

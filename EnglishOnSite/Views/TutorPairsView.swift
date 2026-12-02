@@ -527,14 +527,14 @@ struct TutorPairsView: View {
         matchTask?.cancel()
         matchTask = Task { @MainActor in
             let first = playList.first ?? enA
-            if !ElevenLabsTTS.shared.isCached(text: first, lang: .en, settings: settings) {
+            if !ElevenLabsTTS.shared.isCached(text: first, lang: settings.foreignVoiceLang, settings: settings) {
                 warmingPairId = pairId
-                await ElevenLabsTTS.shared.prefetchToDisk(text: first, lang: .en, settings: settings)
+                await ElevenLabsTTS.shared.prefetchToDisk(text: first, lang: settings.foreignVoiceLang, settings: settings)
             }
             for w in playList.dropFirst() {
-                if !ElevenLabsTTS.shared.isCached(text: w, lang: .en, settings: settings) {
+                if !ElevenLabsTTS.shared.isCached(text: w, lang: settings.foreignVoiceLang, settings: settings) {
                     Task { @MainActor in
-                        await ElevenLabsTTS.shared.prefetchToDisk(text: w, lang: .en, settings: settings)
+                        await ElevenLabsTTS.shared.prefetchToDisk(text: w, lang: settings.foreignVoiceLang, settings: settings)
                     }
                 }
             }
@@ -704,7 +704,7 @@ struct TutorPairsView: View {
         lastPlayedEN = word
 
         let settings = self.settings
-        if ElevenLabsTTS.shared.isCached(text: word, lang: .en, settings: settings) {
+        if ElevenLabsTTS.shared.isCached(text: word, lang: settings.foreignVoiceLang, settings: settings) {
             speaker?.speakEN(word) {
                 guard epoch == self.playEpoch else { return }
                 self.captureTTSNote()
@@ -714,7 +714,7 @@ struct TutorPairsView: View {
 
         warmingTileIds.insert(tile.id)
         Task { @MainActor in
-            await ElevenLabsTTS.shared.prefetchToDisk(text: word, lang: .en, settings: settings)
+            await ElevenLabsTTS.shared.prefetchToDisk(text: word, lang: settings.foreignVoiceLang, settings: settings)
             warmingTileIds.remove(tile.id)
             guard epoch == playEpoch else { return }
             speaker?.speakEN(word) {
@@ -742,7 +742,7 @@ struct TutorPairsView: View {
             await withTaskGroup(of: Void.self) { group in
                 for w in words.prefix(10) {
                     group.addTask { @MainActor in
-                        await ElevenLabsTTS.shared.prefetchToDisk(text: w, lang: .en, settings: settings)
+                        await ElevenLabsTTS.shared.prefetchToDisk(text: w, lang: settings.foreignVoiceLang, settings: settings)
                     }
                 }
             }
