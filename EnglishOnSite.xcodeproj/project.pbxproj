@@ -51,6 +51,10 @@
 		G1PHRASGENBUILD0001 /* phrasals_general_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = G1PHRASGENFILE0001 /* phrasals_general_v1.json */; };
 		G2OPPGENBUILD000002 /* opposites_general_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = G2OPPGENFILE000002 /* opposites_general_v1.json */; };
 		G3VERBGENBUILD00003 /* verbs_general_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = G3VERBGENFILE00003 /* verbs_general_v1.json */; };
+		S1ESVERBJSONBLD001 /* verbs_spain_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = S1ESVERBJSONFIL001 /* verbs_spain_v1.json */; };
+		S1ESVERBPATBLD001 /* SpanishVerbPatterns.swift in Sources */ = {isa = PBXBuildFile; fileRef = S1ESVERBPATFIL001 /* SpanishVerbPatterns.swift */; };
+		S1ESSENTBLD000001 /* TutorSpanishSentenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = S1ESSENTFIL000001 /* TutorSpanishSentenceView.swift */; };
+		S1ESLADDERBLD0001 /* TutorSpanishLadderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = S1ESLADDERFIL0001 /* TutorSpanishLadderView.swift */; };
 		G4SEARCHBUILD000004 /* TutorPhrasalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G4SEARCHFILE000004 /* TutorPhrasalSearchView.swift */; };
 		A2TUTOR04PAIRSBUILD004 /* TutorPairsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2TUTOR04PAIRSFILE004 /* TutorPairsView.swift */; };
 		A2TUTOR03WHYBUILD00003 /* TutorWhyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2TUTOR03WHYFILE00003 /* TutorWhyView.swift */; };
@@ -183,6 +187,10 @@
 		G1PHRASGENFILE0001 /* phrasals_general_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = phrasals_general_v1.json; sourceTree = "<group>"; };
 		G2OPPGENFILE000002 /* opposites_general_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = opposites_general_v1.json; sourceTree = "<group>"; };
 		G3VERBGENFILE00003 /* verbs_general_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = verbs_general_v1.json; sourceTree = "<group>"; };
+		S1ESVERBJSONFIL001 /* verbs_spain_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = verbs_spain_v1.json; sourceTree = "<group>"; };
+		S1ESVERBPATFIL001 /* SpanishVerbPatterns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpanishVerbPatterns.swift; sourceTree = "<group>"; };
+		S1ESSENTFIL000001 /* TutorSpanishSentenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorSpanishSentenceView.swift; sourceTree = "<group>"; };
+		S1ESLADDERFIL0001 /* TutorSpanishLadderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorSpanishLadderView.swift; sourceTree = "<group>"; };
 		G4SEARCHFILE000004 /* TutorPhrasalSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorPhrasalSearchView.swift; sourceTree = "<group>"; };
 		B14PHRASALHUBFILE001 /* PhrasalHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasalHubView.swift; sourceTree = "<group>"; };
 		B17ADDPHRASEFILE001 /* AddMyPhraseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMyPhraseView.swift; sourceTree = "<group>"; };
@@ -324,6 +332,7 @@
 				G1PHRASGENFILE0001 /* phrasals_general_v1.json */,
 				G2OPPGENFILE000002 /* opposites_general_v1.json */,
 				G3VERBGENFILE00003 /* verbs_general_v1.json */,
+				S1ESVERBJSONFIL001 /* verbs_spain_v1.json */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -387,6 +396,8 @@
 				C8PRINTFILE0000008 /* TutorPrintSheetView.swift */,
 				C7VBANKFILE0000007 /* TutorVerbBankView.swift */,
 				C6VFORMFILE0000006 /* TutorVerbFormsView.swift */,
+				S1ESSENTFIL000001 /* TutorSpanishSentenceView.swift */,
+				S1ESLADDERFIL0001 /* TutorSpanishLadderView.swift */,
 				C5WRITEFILE0000005 /* TutorWriteDrillView.swift */,
 				C4SPEAKFILE0000004 /* TutorSpeakDrillView.swift */,
 				C6PHRSENTFILE00006 /* TutorPhrasalSentenceView.swift */,
@@ -461,6 +472,7 @@ G4SEARCHFILE000004 /* TutorPhrasalSearchView.swift */,
 				B6B155691E544A309C30313F /* ElevenLabsTTS.swift */,
 				A1E05C01B2C34D5E8F901234 /* EosSyncService.swift */,
 				C2GRAMMARFILE00002 /* GrammarPatterns.swift */,
+				S1ESVERBPATFIL001 /* SpanishVerbPatterns.swift */,
 								B17LANGDETECTFILE01 /* LanguageDetect.swift */,
 				B17CANONFILE000001 /* MyPhraseCanonService.swift */,
 C1BANKSTOREFILE001 /* TutorBankStore.swift */,
@@ -651,6 +663,7 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				G1PHRASGENBUILD0001 /* phrasals_general_v1.json in Resources */,
 				G2OPPGENBUILD000002 /* opposites_general_v1.json in Resources */,
 				G3VERBGENBUILD00003 /* verbs_general_v1.json in Resources */,
+				S1ESVERBJSONBLD001 /* verbs_spain_v1.json in Resources */,
 				F201A2B3C4D5E6F708090A12 /* lesson-0-1-safe-pass.json in Resources */,
 				F201A2B3C4D5E6F708090A22 /* lesson-0-2-induction.json in Resources */,
 				F201A2B3C4D5E6F708090A32 /* lesson-0-3-ppe.json in Resources */,
@@ -686,7 +699,10 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				2DFDFC2FA0B94A3EBA9565FC /* ElevenLabsTTS.swift in Sources */,
 				A1E05C02B2C34D5E8F901234 /* EosSyncService.swift in Sources */,
 				C2GRAMMARBUILD00002 /* GrammarPatterns.swift in Sources */,
+				S1ESVERBPATBLD001 /* SpanishVerbPatterns.swift in Sources */,
 				C1BANKSTOREBUILD001 /* TutorBankStore.swift in Sources */,
+				S1ESSENTBLD000001 /* TutorSpanishSentenceView.swift in Sources */,
+				S1ESLADDERBLD0001 /* TutorSpanishLadderView.swift in Sources */,
 				D1LESSONSCONFIGBUILD1 /* LessonsConfig.swift in Sources */,
 				F112A2B3C4D5E6F708090A1C /* ElevenLabsAudioCache.swift in Sources */,
 				49D56FF2D596450A8831F8EB /* ElevenLabsConfig.swift in Sources */,

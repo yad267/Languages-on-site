@@ -11,6 +11,7 @@ struct SiteTutorView: View {
         case pairsPhrasal
         case pairsHub
         case phrasalLadder
+        case spanishLadder
         case printSheet
         case roleplay
     }
@@ -28,7 +29,7 @@ struct SiteTutorView: View {
 
     private var tutorHeroSubtitle: String {
         if isSpain {
-            return "A1–A2 · Валенсия · ES↔RU · Поговорить / Говорить / Пары на испанском"
+            return "A1–A2 · Валенсия · спряжение глаголов вместо phrasal · ES↔RU"
         }
         return contentMode == .site
             ? "A1–A2 · Ireland site · задача → речь → правка"
@@ -92,13 +93,20 @@ struct SiteTutorView: View {
                     modeButton(
                         title: "Упражнения",
                         subtitle: isSpain
-                            ? "Говорить ES · Пары ES↔RU"
+                            ? "Говорить · Писать · Спряжение · Лесенка"
                             : "Говорить · Писать · Пары · Лесенка · Формы · поиск",
                         systemImage: "square.grid.2x2.fill",
                         accent: .teal
                     ) { path.append(Route.exercises) }
 
-                    if !isSpain {
+                    if isSpain {
+                        modeButton(
+                            title: "Глагол · лесенка",
+                            subtitle: "Спряжение → перевод → своя форма",
+                            systemImage: "stairs",
+                            accent: .mint
+                        ) { path.append(Route.spanishLadder) }
+                    } else {
                         modeButton(
                             title: "Phrasal · лесенка",
                             subtitle: "Пропуск → перевод → своё · тап слушать",
@@ -109,7 +117,7 @@ struct SiteTutorView: View {
 
                     modeButton(
                         title: "Пары",
-                        subtitle: isSpain ? "Фразы ES↔RU · тап слушать" : "Фразовые глаголы · Наоборот",
+                        subtitle: isSpain ? "Форма ↔ лицо·infinitivo" : "Фразовые глаголы · Наоборот",
                         systemImage: "rectangle.on.rectangle.angled",
                         accent: .pink
                     ) { path.append(Route.pairsHub) }
@@ -168,7 +176,7 @@ struct SiteTutorView: View {
                 case .exercises:
                     TutorExercisesHubView(contentMode: contentMode)
                 case .speakDrill:
-                    TutorSpeakDrillView()
+                    TutorSpeakDrillView(contentMode: contentMode)
                 case .pairsOpposites:
                     TutorPairsView(mode: .opposites)
                 case .pairsPhrasal:
@@ -177,6 +185,8 @@ struct SiteTutorView: View {
                     RepeaterPairsChooserView()
                 case .phrasalLadder:
                     TutorPhrasalLadderView(contentMode: contentMode)
+                case .spanishLadder:
+                    TutorSpanishLadderView()
                 case .printSheet:
                     TutorPrintSheetView(contentMode: contentMode)
                 case .roleplay:

@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// Меню упражнений B1–B4 + поиск phrasal + словарь / глаголы.
+/// España: same layout as EN, but conjugation drills replace phrasal verbs.
 struct TutorExercisesHubView: View {
     var contentMode: TutorContentMode = .site
 
@@ -14,31 +15,64 @@ struct TutorExercisesHubView: View {
                 } label: {
                     label(
                         isSpain ? "Говорить · ES" : "Говорить",
-                        isSpain ? "Фраза ES + RU · STT ≥75%" : "Фраза EN + RU · STT ≥75%",
+                        isSpain ? "Спряжение + фразы · STT ≥75%" : "Фраза EN + RU · STT ≥75%",
                         "mic.fill"
                     )
                 }
-                if !isSpain {
-                    NavigationLink {
-                        TutorWriteDrillView(contentMode: contentMode)
-                    } label: {
-                        label("Писать в телефоне", "Gap / translate / transform", "keyboard")
-                    }
+                NavigationLink {
+                    TutorWriteDrillView(contentMode: contentMode)
+                } label: {
+                    label(
+                        isSpain ? "Писать · спряжение" : "Писать в телефоне",
+                        isSpain ? "Gap / лицо / время / negativo" : "Gap / translate / transform",
+                        "keyboard"
+                    )
                 }
                 NavigationLink {
                     if isSpain {
-                        TutorPairsView(mode: .phrasal, seedPhrasals: Array(TutorBankStore.spainPhrasePairs().shuffled().prefix(15)))
+                        TutorPairsView(
+                            mode: .phrasal,
+                            seedPhrasals: Array(TutorBankStore.spainConjugationPairs().shuffled().prefix(15))
+                        )
                     } else {
                         TutorPairsChooserView()
                     }
                 } label: {
                     label(
                         "Пары",
-                        isSpain ? "ES↔RU из SpainPhraseBank" : "Phrasal или Наоборот",
+                        isSpain ? "Форма ↔ лицо·infinitivo (не phrasal)" : "Phrasal или Наоборот",
                         "rectangle.on.rectangle.angled"
                     )
                 }
-                if !isSpain {
+                if isSpain {
+                    NavigationLink {
+                        TutorSpanishSentenceView()
+                    } label: {
+                        label(
+                            "Глагол · предложение",
+                            "Вставь форму ser/estar/tener…",
+                            "text.badge.plus"
+                        )
+                    }
+                    NavigationLink {
+                        TutorSpanishLadderView()
+                    } label: {
+                        label(
+                            "Глагол · лесенка",
+                            "Спряжение → перевод → своя форма",
+                            "stairs"
+                        )
+                    }
+                    NavigationLink {
+                        TutorVerbFormsView(contentMode: contentMode)
+                    } label: {
+                        label(
+                            "Спряжение",
+                            "ser / estar / tener · presente & pretérito",
+                            "textformat.abc"
+                        )
+                    }
+                } else {
                     NavigationLink {
                         TutorPhrasalSentenceView(contentMode: contentMode)
                     } label: {
@@ -66,7 +100,22 @@ struct TutorExercisesHubView: View {
                     }
                 }
             }
-            if !isSpain {
+            if isSpain {
+                Section {
+                    NavigationLink {
+                        TutorSpanishVerbBankView()
+                    } label: {
+                        label("Глаголы ES", "Банк спряжений ser/estar/tener…", "plus.circle")
+                    }
+                    NavigationLink {
+                        SpainPhrasePracticeView()
+                    } label: {
+                        label("Фразы España · слушать", "Travel bank (не phrasal)", "speaker.wave.2")
+                    }
+                } header: {
+                    Text(contentMode.titleRU)
+                }
+            } else {
                 Section {
                     NavigationLink {
                         TutorPhrasalSearchView()
@@ -87,14 +136,6 @@ struct TutorExercisesHubView: View {
                     } label: {
                         label("Глаголы", "Банк + Add lemma", "plus.circle")
                     }
-                } header: {
-                    Text(contentMode.titleRU)
-                }
-            } else {
-                Section {
-                    Text("España: Говорить и Пары на ES. EN phrasal / глаголы скрыты, чтобы не смешивать языки.")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
                 } header: {
                     Text(contentMode.titleRU)
                 }
@@ -142,8 +183,7 @@ struct TutorPairsChooserView: View {
     }
 }
 
-/// Репетитор → Пары: only phrasal + flipped sides (no opposites).
-/// Same Смешанный / get·take·put… chips and put 1 / put 2 pages as tab «Фразовые».
+/// Репетитор → Пары: EN phrasal / España conjugation (no Spanish phrasals).
 struct RepeaterPairsChooserView: View {
     @Environment(AppSettings.self) private var settings
 
@@ -155,15 +195,15 @@ struct RepeaterPairsChooserView: View {
                 NavigationLink {
                     TutorPairsView(
                         mode: .phrasal,
-                        seedPhrasals: Array(TutorBankStore.spainPhrasePairs().shuffled().prefix(15))
+                        seedPhrasals: Array(TutorBankStore.spainConjugationPairs().shuffled().prefix(15))
                     )
                 } label: {
-                    Label("Фразы ES↔RU", systemImage: "arrow.left.arrow.right")
+                    Label("Спряжение · пары", systemImage: "arrow.left.arrow.right")
                 }
                 NavigationLink {
                     SpainPhrasePracticeView()
                 } label: {
-                    Label("Банк España · слушать", systemImage: "speaker.wave.2")
+                    Label("Фразы España · слушать", systemImage: "speaker.wave.2")
                 }
             } else {
                 NavigationLink {
@@ -193,6 +233,37 @@ struct RepeaterPairsChooserView: View {
             if !isSpain {
                 TutorBankStore.primePairsPhrasals()
             }
+        }
+    }
+}
+
+/// Read-only ES conjugation bank (España stand-in for TutorVerbBankView).
+struct TutorSpanishVerbBankView: View {
+    @State private var verbs: [SpanishVerbEntry] = []
+
+    var body: some View {
+        List {
+            Section("Банк (\(verbs.count))") {
+                ForEach(verbs) { v in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("\(v.lemma) · \(v.type)")
+                            .font(.headline)
+                        Text("yo \(v.yo) · tú \(v.tu) · él \(v.el)")
+                            .font(.subheadline)
+                        Text("pret: \(v.pretYo) / \(v.pretTu) / \(v.pretEl) · pp \(v.pp)")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                        Text(v.ru).font(.caption).foregroundStyle(.secondary)
+                    }
+                    .padding(.vertical, 2)
+                }
+            }
+        }
+        .navigationTitle("Глаголы ES")
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            TutorBankStore.setMode(.spain)
+            verbs = TutorBankStore.spanishVerbs.sorted { $0.lemma < $1.lemma }
         }
     }
 }

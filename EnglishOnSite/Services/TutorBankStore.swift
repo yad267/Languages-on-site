@@ -114,6 +114,8 @@ enum TutorBankStore {
     private(set) static var contentMode: TutorContentMode = .site
 
     private(set) static var verbs: [VerbEntry] = []
+    /// España conjugation bank (no phrasals — Spanish uses verb forms instead).
+    private(set) static var spanishVerbs: [SpanishVerbEntry] = []
     private(set) static var phrasals: [PhrasalEntry] = []
     private(set) static var opposites: [OppositeEntry] = []
 
@@ -138,10 +140,14 @@ enum TutorBankStore {
             phrasals = loadJSON("phrasals_general_v1", key: "phrasals")
             opposites = loadJSON("opposites_general_v1", key: "opposites")
         case .spain:
-            // No EN verb/phrasal JSON — pairs/speak seed from SpainPhraseBank.
+            // Conjugation bank instead of EN phrasals.
+            spanishVerbs = loadJSON("verbs_spain_v1", key: "verbs")
             verbs = []
             phrasals = []
             opposites = []
+        }
+        if contentMode != .spain {
+            spanishVerbs = []
         }
         var seen = Set<String>()
         verbs = verbs.filter { v in
@@ -150,15 +156,63 @@ enum TutorBankStore {
             seen.insert(k)
             return true
         }
+        var seenES = Set<String>()
+        spanishVerbs = spanishVerbs.filter { v in
+            let k = v.lemma.lowercased()
+            guard !seenES.contains(k) else { return false }
+            seenES.insert(k)
+            return true
+        }
         phrasals = Self.enrichPhrasalExamples(phrasals)
     }
 
     static func ensureLoaded() {
-        if contentMode == .spain { return }
+        if contentMode == .spain {
+            if spanishVerbs.isEmpty { reload() }
+            return
+        }
         if verbs.isEmpty && phrasals.isEmpty { reload() }
     }
 
-    /// ES↔RU travel pairs for Speak / Пары (ES text in `en` field).
+    static func spanishVerb(named lemma: String) -> SpanishVerbEntry? {
+        ensureLoaded()
+        return spanishVerbs.first { $0.lemma.lowercased() == lemma.lowercased() }
+    }
+
+    /// Core travel lemmas for España drills (Duolingo-style conjugation).
+    static var spainCoreLemmas: [String] {
+        ["ser", "estar", "tener", "hacer", "ir", "querer", "poder", "hablar", "pedir", "llegar", "pagar", "necesitar"]
+    }
+
+    /// Conjugation pairs for TutorPairsView (ES form ↔ person·infinitive·RU). Replaces EN phrasals.
+    static func spainConjugationPairs() -> [PhrasalEntry] {
+        ensureLoaded()
+        var out: [PhrasalEntry] = []
+        let persons = SpanishVerbPatterns.drillPersons
+        let tenses: [SpanishVerbTense] = [.present, .preterite]
+        for v in spanishVerbs {
+            for p in persons {
+                for t in tenses {
+                    let form = v.form(person: p, tense: t)
+                    let gloss = "\(p.title) · \(v.lemma) · \(t.titleRU) · \(v.ru)"
+                    let line = "\(p.pronoun) \(form)"
+                    out.append(
+                        PhrasalEntry(
+                            en: form,
+                            ru: gloss,
+                            exampleEn: line,
+                            exampleRu: gloss,
+                            root: v.lemma,
+                            tier: 1
+                        )
+                    )
+                }
+            }
+        }
+        return out
+    }
+
+    /// Travel phrase bank (listening / optional). Not phrasals.
     static func spainPhrasePairs() -> [PhrasalEntry] {
         PhraseBank.spainAll().map { p in
             PhrasalEntry(
@@ -172,8 +226,21 @@ enum TutorBankStore {
         }
     }
 
+    /// Speak deck: conjugated lines first (replaces EN phrasal speak), then a few travel phrases.
     static func spainSpeakDeck() -> [(en: String, ru: String)] {
-        PhraseBank.spainAll().map { ($0.en, $0.ru) }
+        ensureLoaded()
+        var lines: [(en: String, ru: String)] = []
+        let persons = SpanishVerbPatterns.drillPersons
+        for v in spanishVerbs {
+            for p in persons {
+                let line = SpanishVerbPatterns.speakLine(verb: v, person: p, tense: .present)
+                lines.append((line.es, line.ru))
+            }
+            let pret = SpanishVerbPatterns.speakLine(verb: v, person: .yo, tense: .preterite)
+            lines.append((pret.es, pret.ru))
+        }
+        let travel = PhraseBank.spainAll().prefix(8).map { ($0.en, $0.ru) }
+        return lines + travel
     }
 
     /// B10: core-first for drills / pairs (tier ≤ 1).
@@ -199,7 +266,8 @@ enum TutorBankStore {
     /// Used by unseeded TutorPairsView (Репетитор → Пары · Фразовые / Наоборот).
     static var pairsPhrasals: [PhrasalEntry] {
         if contentMode == .spain {
-            let spain = spainPhrasePairs()
+            // Conjugation forms ↔ gloss (not EN-style phrasals).
+            let spain = spainConjugationPairs()
             cachedPairsPhrasals = spain
             return spain
         }
