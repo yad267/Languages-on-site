@@ -1,18 +1,30 @@
 #!/usr/bin/env bash
-# Hub → Mac Kolya ONLY via Cloud Agents API.
-# Cursor machine name MUST be unique to Kolya — never Air-2's ambiguous "Languages-on-site".
-# Requires env EOS_CURSOR_API_KEY (Cursor User API Key). Never prints the key.
+# Hub → Mac Kolya ONLY. Single hardcoded Cursor machine — never Air-2.
+# Requires EOS_CURSOR_API_KEY. Never prints the key.
 set -euo pipefail
 
-# Unique My Machines name on MacBook Air Kolya (see cursor private workers).
-KOLYA_MACHINE_NAME="${LOS_CURSOR_MACHINE_NAME:-MacBook Air- Kolya}"
-KOLYA_HOST_EXPECT="${LOS_KOLYA_HOSTNAME:-MacBook-Air-Kolya}"
+# Single allowed Cursor My Machines target for LOS / xcodebuild.
+readonly KOLYA_MACHINE_NAME="MacBook Air- Kolya"
+readonly KOLYA_HOST_SUBSTR="kolya"
+
+# If this script itself runs on a Mac that is not Kolya — abort (no API call).
+if [[ "$(uname -s 2>/dev/null || echo)" == "Darwin" ]]; then
+  _h="$(hostname 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+  _u="$(id -un 2>/dev/null || true)"
+  if [[ "$_h" == *air-2* || "$_u" == "Sputnik" || "$_u" == "sputnik" ]]; then
+    echo "ERROR: hub-launch-kolya.sh refused to run on Air-2/Sputnik ($_h user=$_u)" >&2
+    exit 1
+  fi
+  if [[ "$_h" != *"${KOLYA_HOST_SUBSTR}"* ]]; then
+    # Allow launching FROM cloud Linux / hub; only block wrong Macs.
+    :
+  fi
+fi
 
 KEY="${EOS_CURSOR_API_KEY:-}"
 if [[ -z "$KEY" ]]; then
   echo "READY=no"
   echo "blocker=missing EOS_CURSOR_API_KEY"
-  echo "hint=Add EOS_CURSOR_API_KEY in Cursor environment secrets (Dashboard → API Keys)."
   exit 2
 fi
 
@@ -23,17 +35,13 @@ if [[ -z "$PROMPT_TEXT" ]]; then
 fi
 
 REF="${LOS_STARTING_REF:-cursor/spain-learn-parity-0d96}"
-NAME="${LOS_AGENT_NAME:-LOS from hub · Kolya only}"
+NAME="${LOS_AGENT_NAME:-LOS Kolya-only}"
 
-GATE=$'HARD GATE (mandatory first step):\n1) Run: hostname; id -un; pwd\n2) Allowed ONLY if hostname contains Kolya (e.g. MacBook-Air-Kolya / MacBook-Air-Kolya.local).\n3) FORBIDDEN: MacBook-Air-2, Air-2, user Sputnik, Linux cloud.\n4) If forbidden: STOP immediately — no git fetch, no xcodebuild. Return BUILD: SIM FAILED + GAPS: WRONG_MACHINE + MACHINE=<hostname>.\n5) If allowed: source scripts/require-kolya-host.sh then continue the task.\n'
+GATE=$'HARD GATE — exit 1 if not Kolya:\n1) hostname; id -un\n2) bash scripts/require-kolya-host.sh  (must exit 0)\n3) If Air-2 / Sputnik / no Kolya in hostname: STOP. No xcodebuild.\nCursor machine (hardcoded): MacBook Air- Kolya\n'
 
 FULL_PROMPT="${GATE}
 
 ---
-Target Cursor machine: ${KOLYA_MACHINE_NAME}
-Expected hostname: ${KOLYA_HOST_EXPECT}
-Working dir: ~/Developer/Languages-on-site
-
 ${PROMPT_TEXT}"
 
 TMP="$(mktemp)"
@@ -60,12 +68,7 @@ echo "machineName=$KOLYA_MACHINE_NAME"
 python3 - <<'PY' "$TMP"
 import json,sys
 path=sys.argv[1]
-try:
-    d=json.load(open(path))
-except Exception as e:
-    print("parse_error", e)
-    print(open(path).read()[:500])
-    sys.exit(1)
+d=json.load(open(path))
 agent_id=d.get("id") or (d.get("agent") or {}).get("id")
 run_id=d.get("latestRunId") or d.get("runId") or (d.get("run") or {}).get("id")
 env=(d.get("agent") or d).get("env") or {}
@@ -75,7 +78,6 @@ print(f"env={env}")
 print(f"url=https://cursor.com/agents/{agent_id}" if agent_id else "url=")
 if not agent_id:
     print("READY=no")
-    print("raw_keys", list(d)[:20])
     print(open(path).read()[:800])
     sys.exit(1)
 print("READY=yes")

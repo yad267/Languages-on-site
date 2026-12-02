@@ -1,35 +1,38 @@
 #!/usr/bin/env bash
-# Hard gate: xcodebuild / iOS SIM only on MacBook Air Kolya — never Air-2 / Sputnik.
-# Source or exec before any EnglishOnSite build.
+# HARD GATE: EnglishOnSite xcodebuild ONLY on MacBook Air Kolya.
+# If this is Air-2 / Sputnik / cloud / anything else → exit 1 immediately.
 set -euo pipefail
 
-HOST="$(hostname -s 2>/dev/null || hostname || true)"
-HOST_FQDN="$(hostname 2>/dev/null || true)"
+HOST_S="$(hostname -s 2>/dev/null || true)"
+HOST_F="$(hostname 2>/dev/null || true)"
 USER_NAME="$(id -un 2>/dev/null || whoami || true)"
-HOST_LC="$(printf '%s' "$HOST $HOST_FQDN" | tr '[:upper:]' '[:lower:]')"
+COMBINED="$(printf '%s %s' "$HOST_S" "$HOST_F" | tr '[:upper:]' '[:lower:]')"
 
-# Allowed: MacBook-Air-Kolya / MacBook-Air-Kolya.local / *kolya*
-ALLOWED=0
-if printf '%s' "$HOST_LC" | grep -Eq 'kolya'; then
-  ALLOWED=1
-fi
-
-# Forbidden explicitly
-if printf '%s' "$HOST_LC" | grep -Eq 'air-2|macbook-air-2'; then
-  ALLOWED=0
-fi
-if printf '%s' "$USER_NAME" | grep -Eqi '^sputnik$'; then
-  ALLOWED=0
-fi
-
-if [[ "$ALLOWED" -ne 1 ]]; then
+die() {
+  echo "ERROR: KOLYA_HOST_GUARD failed: $*" >&2
   echo "BUILD: SIM FAILED" >&2
-  echo "TUTOR_ES_VERBS: FAIL" >&2
-  echo "EN_REGRESSION: FAIL" >&2
   echo "PHONE_READY: NO" >&2
-  echo "MACHINE: ${HOST_FQDN:-$HOST}" >&2
-  echo "GAPS: WRONG_MACHINE — need MacBook-Air-Kolya; got host=${HOST_FQDN:-$HOST} user=${USER_NAME}" >&2
-  exit 42
+  echo "MACHINE: ${HOST_F:-$HOST_S}" >&2
+  echo "GAPS: WRONG_MACHINE" >&2
+  exit 1
+}
+
+# Explicit bans first — never continue
+case "$COMBINED" in
+  *air-2*|*macbook-air-2*) die "forbidden host Air-2 ($HOST_F)" ;;
+esac
+if [[ "${USER_NAME}" == "Sputnik" || "${USER_NAME}" == "sputnik" ]]; then
+  die "forbidden user Sputnik on ${HOST_F:-$HOST_S}"
+fi
+if [[ "$(uname -s 2>/dev/null || echo unknown)" != "Darwin" ]]; then
+  die "not Darwin ($(uname -s 2>/dev/null || echo unknown))"
 fi
 
-echo "KOLYA_HOST_OK host=${HOST_FQDN:-$HOST} user=${USER_NAME}"
+# Must be Kolya
+case "$COMBINED" in
+  *kolya*) ;;
+  *) die "hostname must contain Kolya, got ${HOST_F:-$HOST_S}" ;;
+esac
+
+echo "KOLYA_HOST_OK host=${HOST_F:-$HOST_S} user=${USER_NAME}"
+exit 0
