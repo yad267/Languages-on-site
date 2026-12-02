@@ -40,9 +40,18 @@ curl -sS https://api.cursor.com/v1/agents \
    `agent worker start --name Languages-on-site --worker-dir "$HOME/Developer/Languages-on-site"`
 4. (Опционально) починить n8n `cloud-chat-router`, чтобы `accepted:true` для `routeId=languages-on-site` + `hubAgentId`.
 
-## España прямо сейчас (без ключа)
-На PR https://github.com/yad267/Languages-on-site/pull/34 от **своего** GitHub:
+## Как работало раньше (телефон)
+`Telegram @Languages_on_site_bot` → n8n bridge → `POST api.cursor.com/v1/agents` (`env.type=machine`, `name=Languages-on-site`) → новый агент на Коле.
 
+Этот путь **не через хаб-чат**. Хаб = память; руки = TG+n8n+Mac.
+
+## España прямо сейчас
+1. **Как раньше:** напиши боту `@Languages_on_site_bot` текст про checkout `cursor/spain-phrases-track-0d96` + build EnglishOnSite + iPhone.
+2. Или PR-комментарий **своим** GitHub:
 ```
 @cursoragent worker=Languages-on-site checkout cursor/spain-phrases-track-0d96; preserve Secrets.local; build EnglishOnSite; install Simulator+iPhone; smoke Уроки→España→Аэропорт; report MACHINE/BUILD/PHONE
 ```
+
+## Восстановить хаб→Коля
+1. Secret `EOS_CURSOR_API_KEY` в окружении хаба.
+2. Починить `cloud-chat-router` (сейчас `accepted:false`) + CF на `hub-result-inbox` / n8n API с cloud IP.
