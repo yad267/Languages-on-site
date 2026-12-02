@@ -144,7 +144,8 @@ struct TutorSpeakDrillView: View {
                     let raw = "Turn off turn off turn off"
                     let shown = PhraseSimilarity.correctOnlyDisplay(recognized: raw, expected: "turn off")
                     let ok = PhraseSimilarity.passes(recognized: raw, expected: "turn off")
-                    evaluate(raw, expected: "turn off")                    Self.writeSmokeResult(caseName: "turnOffRepeat", heard: shown, passed: ok)
+                    evaluate(raw, expected: "turn off")
+                    Self.writeSmokeResult(caseName: "turnOffRepeat", heard: shown, passed: ok)
                 }
                 return
             }
