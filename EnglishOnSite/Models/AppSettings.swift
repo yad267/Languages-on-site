@@ -228,7 +228,7 @@ final class AppSettings {
 
     func elVoiceParams(for lang: SiteVoiceLang) -> ElevenLabsVoiceParams {
         switch lang {
-        case .en:
+        case .en, .es:
             return ElevenLabsVoiceParams(
                 model: elModel,
                 stability: elStabilityEN,
@@ -245,6 +245,11 @@ final class AppSettings {
                 useSpeakerBoost: true
             )
         }
+    }
+
+    /// Foreign TTS lang for lesson dialogue (EN track vs España).
+    var foreignVoiceLang: SiteVoiceLang {
+        learningMode.prefersSpanishForeign ? .es : .en
     }
 
     /// Google Drive direct download URL for lessons_pack.json

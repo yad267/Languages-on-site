@@ -63,7 +63,7 @@ final class SpeechSpeaker {
         var first = true
         while active, !queue.isEmpty {
             let (text, isEN) = queue.removeFirst()
-            let lang: SiteVoiceLang = isEN ? .en : .ru
+            let lang: SiteVoiceLang = isEN ? settings.foreignVoiceLang : .ru
             let started = first ? onFirstStarted : nil
             first = false
             await ElevenLabsTTS.shared.speak(

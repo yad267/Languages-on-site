@@ -17,7 +17,7 @@ struct LessonSectionInfo: Identifiable, Hashable, Codable {
     }
 }
 
-/// Bundled Onsite / Regular subsection lessons (10–15 each).
+/// Bundled Onsite / Regular / Spain subsection lessons.
 enum SectionLessonStore {
     private struct Pack: Codable {
         let version: Int?
@@ -28,6 +28,7 @@ enum SectionLessonStore {
 
     private static var onsitePack: Pack?
     private static var regularPack: Pack?
+    private static var spainPack: Pack?
 
     private static func load(resource: String) -> Pack? {
         guard let url = Bundle.main.url(forResource: resource, withExtension: "json"),
@@ -52,15 +53,27 @@ enum SectionLessonStore {
         return p
     }
 
-    static func sections(track: AppLearningMode) -> [LessonSectionInfo] {
+    private static func spain() -> Pack {
+        if let spainPack { return spainPack }
+        let p = load(resource: "lessons_spain_sections_v1") ?? Pack(version: 1, track: "spain", sections: [], lessons: [])
+        spainPack = p
+        return p
+    }
+
+    private static func pack(for track: AppLearningMode) -> Pack {
         switch track {
-        case .onSite: return onsite().sections
-        case .regular: return regular().sections
+        case .onSite: return onsite()
+        case .regular: return regular()
+        case .spain: return spain()
         }
     }
 
+    static func sections(track: AppLearningMode) -> [LessonSectionInfo] {
+        pack(for: track).sections
+    }
+
     static func lessons(sectionId: String, track: AppLearningMode) -> [Lesson] {
-        let pack = track == .onSite ? onsite() : regular()
+        let pack = pack(for: track)
         let ids = Set(pack.sections.first(where: { $0.id == sectionId })?.lessonIds ?? [])
         return pack.lessons
             .filter { ids.contains($0.id) }
@@ -70,5 +83,12 @@ enum SectionLessonStore {
     static func lesson(id: String) -> Lesson? {
         onsite().lessons.first(where: { $0.id == id })
             ?? regular().lessons.first(where: { $0.id == id })
+            ?? spain().lessons.first(where: { $0.id == id })
+    }
+
+    static func warmUp() {
+        _ = onsite()
+        _ = regular()
+        _ = spain()
     }
 }

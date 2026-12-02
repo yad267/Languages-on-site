@@ -2,16 +2,22 @@ import AVFoundation
 import Foundation
 
 enum SiteVoiceLang {
-    case en, ru
+    case en, ru, es
 
     var voiceId: String {
         switch self {
-        case .en: return ElevenLabsConfig.voiceEN
+        case .en, .es: return ElevenLabsConfig.voiceEN
         case .ru: return ElevenLabsConfig.voiceRU
         }
     }
 
-    var shortLabel: String { self == .en ? "EN" : "RU" }
+    var shortLabel: String {
+        switch self {
+        case .en: return "EN"
+        case .ru: return "RU"
+        case .es: return "ES"
+        }
+    }
 }
 
 enum ElevenLabsAudioSource: String {
@@ -200,7 +206,7 @@ final class ElevenLabsTTS: NSObject {
             ElevenLabsAudioCache.touch(cacheURL)
             print("[el] cache hit")
             let playbackRate = Float(
-                lang == .en
+                (lang == .en || lang == .es)
                     ? ElevenLabsConfig.enSpeed(for: settings.englishSpeed)
                     : ElevenLabsConfig.ruSpeed()
             )
@@ -232,7 +238,7 @@ final class ElevenLabsTTS: NSObject {
         }
 
         let playbackRate = Float(
-            lang == .en
+            (lang == .en || lang == .es)
                 ? ElevenLabsConfig.enSpeed(for: settings.englishSpeed)
                 : ElevenLabsConfig.ruSpeed()
         )
@@ -443,6 +449,11 @@ final class ElevenLabsTTS: NSObject {
             u.voice = AVSpeechSynthesisVoice(language: "en-IE")
                 ?? AVSpeechSynthesisVoice(language: "en-GB")
                 ?? AVSpeechSynthesisVoice(language: "en-US")
+            u.rate = settings.englishRate
+        case .es:
+            u.voice = AVSpeechSynthesisVoice(language: "es-ES")
+                ?? AVSpeechSynthesisVoice(language: "es-MX")
+                ?? AVSpeechSynthesisVoice(language: "es-US")
             u.rate = settings.englishRate
         case .ru:
             u.voice = AVSpeechSynthesisVoice(language: "ru-RU")

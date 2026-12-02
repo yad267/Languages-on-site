@@ -33,6 +33,17 @@ struct PhrasalHubView: View {
     private var trackMode: AppLearningMode { settings.learningMode }
     private var bankMode: TutorContentMode { trackMode.tutorMode }
 
+    private var phrasalTrackHint: String {
+        switch trackMode {
+        case .onSite:
+            return "Onsite phrasal · Duolingo: слева EN, справа RU"
+        case .regular:
+            return "Regular phrasal · та же игра, бытовой банк"
+        case .spain:
+            return "España · phrasal пока EN (уроки ES в вкладке Уроки)"
+        }
+    }
+
     private enum PhrasalRoundKind: String, CaseIterable, Identifiable {
         case mixed, get, take, put, turn, look, come, over, go, make, give, set, bring, find
         var id: String { rawValue }
@@ -92,9 +103,7 @@ struct PhrasalHubView: View {
                     reloadPool(resetPage: true)
                 }
 
-            Text(trackMode == .onSite
-                 ? "Onsite phrasal · Duolingo: слева EN, справа RU"
-                 : "Regular phrasal · та же игра, бытовой банк")
+            Text(phrasalTrackHint)
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .frame(maxWidth: .infinity, alignment: .leading)

@@ -12,6 +12,8 @@
 		FC73912EE5BE40ADB10500FD /* CloudUserDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1D68560B184FC1919F9C59 /* CloudUserDataStore.swift */; };
 		L9ONJSONBUILD01 /* lessons_onsite_sections_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = L9ONJSONFILE01 /* lessons_onsite_sections_v1.json */; };
 		L9REGJSONBUILD01 /* lessons_regular_sections_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = L9REGJSONFILE01 /* lessons_regular_sections_v1.json */; };
+		L9ESPJSONBUILD01 /* lessons_spain_sections_v1.json in Resources */ = {isa = PBXBuildFile; fileRef = L9ESPJSONFILE01 /* lessons_spain_sections_v1.json */; };
+		L9ESPBANKBUILD01 /* SpainPhraseBank.json in Resources */ = {isa = PBXBuildFile; fileRef = L9ESPBANKFILE01 /* SpainPhraseBank.json */; };
 		L9SECSTOREBUILD01 /* SectionLessonStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = L9SECSTOREFILE01 /* SectionLessonStore.swift */; };
 		L7REGLANGBUILD01 /* RegularLanguageRequestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = L7REGLANGFILE01 /* RegularLanguageRequestView.swift */; };
 		L7APPLMODEBUILD01 /* AppLearningMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = L7APPLMODEFILE01 /* AppLearningMode.swift */; };
@@ -152,6 +154,8 @@
 /* Begin PBXFileReference section */
 		L9ONJSONFILE01 /* lessons_onsite_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_onsite_sections_v1.json; sourceTree = "<group>"; };
 		L9REGJSONFILE01 /* lessons_regular_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_regular_sections_v1.json; sourceTree = "<group>"; };
+		L9ESPJSONFILE01 /* lessons_spain_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_spain_sections_v1.json; sourceTree = "<group>"; };
+		L9ESPBANKFILE01 /* SpainPhraseBank.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SpainPhraseBank.json; sourceTree = "<group>"; };
 		L9SECSTOREFILE01 /* SectionLessonStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionLessonStore.swift; sourceTree = "<group>"; };
 		L7REGLANGFILE01 /* RegularLanguageRequestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularLanguageRequestView.swift; sourceTree = "<group>"; };
 		L7APPLMODEFILE01 /* AppLearningMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLearningMode.swift; sourceTree = "<group>"; };
@@ -303,7 +307,9 @@
 				T9MLKITRESGROUP001 /* MLKit */,
 				L9ONJSONFILE01 /* lessons_onsite_sections_v1.json */,
 				L9REGJSONFILE01 /* lessons_regular_sections_v1.json */,
+				L9ESPJSONFILE01 /* lessons_spain_sections_v1.json */,
 				F4DC786A4B84434398725196 /* SitePhraseBank.json */,
+				L9ESPBANKFILE01 /* SpainPhraseBank.json */,
 				L6SENTJSONFILE00006 /* learning_sentences_v1.json */,
 				L5PHRASJSONFILE0005 /* learning_phrasals_site_v1.json */,
 				L4WORDSJSONFILE0004 /* learning_words_v1.json */,
@@ -651,6 +657,8 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				L4WORDSJSONBUILD0004 /* learning_words_v1.json in Resources */,
 				L9ONJSONBUILD01 /* lessons_onsite_sections_v1.json in Resources */,
 				L9REGJSONBUILD01 /* lessons_regular_sections_v1.json in Resources */,
+				L9ESPJSONBUILD01 /* lessons_spain_sections_v1.json in Resources */,
+				L9ESPBANKBUILD01 /* SpainPhraseBank.json in Resources */,
 				T9MLKITTRBUNDLEBLD /* MLKitTranslate_resource.bundle in Resources */,
 				T9MLKITLATINBNDBLD /* LatinOCRResources.bundle in Resources */,
 			);

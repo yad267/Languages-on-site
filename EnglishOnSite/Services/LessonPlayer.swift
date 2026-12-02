@@ -13,9 +13,9 @@ final class LessonPlayer {
     enum SpeakingLanguage {
         case en, ru
 
-        var site: SiteVoiceLang {
+        func site(settings: AppSettings) -> SiteVoiceLang {
             switch self {
-            case .en: return .en
+            case .en: return settings.foreignVoiceLang
             case .ru: return .ru
             }
         }
@@ -427,9 +427,10 @@ final class LessonPlayer {
             lineId = line.id
         }
 
-        // Dialogue / say_today: EN only, voice by role (supervisor vs worker).
+        // Dialogue / say_today: foreign only (EN or ES), voice by role.
         speakingLanguage = .en
         let text = textEN
+        let foreignLang = settings.foreignVoiceLang
         let voiceId: String = {
             guard let lesson else { return ElevenLabsConfig.voiceIdEnWorker }
             if mode == .sayToday { return ElevenLabsConfig.voiceIdEnWorker }
@@ -448,7 +449,7 @@ final class LessonPlayer {
             await self.tts.speak(
                 text: text,
                 voiceId: voiceId,
-                lang: .en,
+                lang: foreignLang,
                 settings: self.settings,
                 sync: sync
             )
@@ -468,7 +469,7 @@ final class LessonPlayer {
             return
         }
         let text = feedbackQueue[feedbackCursor]
-        let lang: SiteVoiceLang = feedbackCursor == 0 ? .ru : .en
+        let lang: SiteVoiceLang = feedbackCursor == 0 ? .ru : settings.foreignVoiceLang
         suppressAdvance = false
         speakTask = Task { @MainActor in
             await self.tts.speak(text: text, lang: lang, settings: self.settings)

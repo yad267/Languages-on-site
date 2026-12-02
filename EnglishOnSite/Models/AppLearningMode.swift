@@ -1,10 +1,11 @@
 import Foundation
 import SwiftUI
 
-/// Top-level app track: On site vs Regular Language (shared across all tabs).
+/// Top-level app track: On site / Regular English / Spain travel (shared across tabs).
 enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
     case onSite
     case regular
+    case spain
 
     var id: String { rawValue }
 
@@ -13,6 +14,7 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
         switch self {
         case .onSite: return "Language on Site"
         case .regular: return "Regular Language"
+        case .spain: return "España · поездка"
         }
     }
 
@@ -21,6 +23,7 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
         switch self {
         case .onSite: return "On-site"
         case .regular: return "Regular"
+        case .spain: return "España"
         }
     }
 
@@ -30,13 +33,25 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
             return "Language on Site · объект / стройка / CCTV"
         case .regular:
             return "Regular Language · быт, еда, поездки, dating…"
+        case .spain:
+            return "España · аэропорт, хостел, документы, еда, город (ES↔RU)"
         }
     }
+
+    /// Foreign language label in player / listen buttons.
+    var foreignShortCode: String {
+        switch self {
+        case .onSite, .regular: return "EN"
+        case .spain: return "ES"
+        }
+    }
+
+    var prefersSpanishForeign: Bool { self == .spain }
 
     var tutorMode: TutorContentMode {
         switch self {
         case .onSite: return .site
-        case .regular: return .general
+        case .regular, .spain: return .general
         }
     }
 
@@ -48,7 +63,7 @@ enum AppLearningMode: String, CaseIterable, Identifiable, Hashable {
     }
 }
 
-/// Uniform On-site | Regular switch — same control on Уроки / Фразовые / Мои фразы / Репетитор.
+/// Uniform On-site | Regular | España switch — same control on Уроки / Фразовые / Мои фразы / Репетитор.
 struct LearningModePicker: View {
     @Binding var mode: AppLearningMode
     var showsBlurb: Bool = true
@@ -61,7 +76,7 @@ struct LearningModePicker: View {
                 }
             }
             .pickerStyle(.segmented)
-            .accessibilityLabel("On-site или Regular English")
+            .accessibilityLabel("On-site, Regular English или España")
 
             if showsBlurb {
                 Text(mode.blurbRU)

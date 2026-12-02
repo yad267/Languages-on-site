@@ -24,23 +24,29 @@ struct HomeView: View {
                 Text("Уроки")
             }
 
-            if mode == .onSite {
+            switch mode {
+            case .onSite:
                 onsiteSections
-            } else {
+            case .regular:
                 regularSections
+            case .spain:
+                spainSections
             }
         }
         .listStyle(.insetGrouped)
         .contentMargins(.bottom, 12, for: .scrollContent)
         .safeAreaPadding(.bottom, 8)
-        .navigationTitle(mode == .onSite ? "Onsite Language" : "Regular Language")
+        .navigationTitle(mode.title)
         .navigationBarTitleDisplayMode(.large)
         .onAppear {
             repository.reload()
-            TutorBankStore.setMode(mode == .onSite ? .site : .general)
+            TutorBankStore.setMode(mode.tutorMode)
         }
         .onChange(of: settings.learningMode) { _, newMode in
-            TutorBankStore.setMode(newMode == .onSite ? .site : .general)
+            TutorBankStore.setMode(newMode.tutorMode)
+            if newMode == .spain {
+                settings.translatorSourceLanguage = .spanish
+            }
         }
     }
 
@@ -112,6 +118,26 @@ struct HomeView: View {
         }
     }
 
+    @ViewBuilder
+    private var spainSections: some View {
+        Section("Разделы · España · Валенсия") {
+            ForEach(SectionLessonStore.sections(track: .spain)) { sec in
+                NavigationLink {
+                    SectionLessonsListView(track: .spain, section: sec)
+                } label: {
+                    sectionLabel(sec)
+                }
+            }
+        }
+
+        Section {
+            Text("ES в поле фразы, RU рядом. Аэропорт, хостел, документы, еда, город, помощь — под поездку 11–14 дек.")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
     private func sectionLabel(_ sec: LessonSectionInfo) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(sec.titleRu).font(.headline)
@@ -137,9 +163,7 @@ struct SectionLessonsListView: View {
     var body: some View {
         List {
             Section {
-                Text(track == .onSite
-                     ? "Onsite · только этот раздел"
-                     : "Regular · только этот раздел")
+                Text(sectionTrackHint(track))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
@@ -177,5 +201,13 @@ struct SectionLessonsListView: View {
         .safeAreaPadding(.bottom, 8)
         .navigationTitle(section.titleRu)
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func sectionTrackHint(_ track: AppLearningMode) -> String {
+        switch track {
+        case .onSite: return "Onsite · только этот раздел"
+        case .regular: return "Regular · только этот раздел"
+        case .spain: return "España · ES↔RU · только этот раздел"
+        }
     }
 }
