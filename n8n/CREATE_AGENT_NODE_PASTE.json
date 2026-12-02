@@ -1,13 +1,13 @@
 {
-  "_comment": "Вставь в ноду Create Agent → JSON Body (n8n.yad26ai.uk: $env в jsonBody НЕ работает). Machine = Languages-on-site (не finuchet-kolya: у finuchet repos=[] → Unable To Complete Request).",
+  "_comment": "Create Agent JSON Body. Machine MUST be MacBook Air- Kolya (unique). Do NOT use Languages-on-site — that name also hits Air-2/Sputnik.",
   "prompt": {
     "text": "={{ $json.promptText }}",
-    "images": "={{ $json.images }}"
+    "images": "={{ $json.images || [] }}"
   },
-  "name": "TG Languages on site",
+  "name": "TG Languages on site · Kolya",
   "env": {
     "type": "machine",
-    "name": "Languages-on-site"
+    "name": "MacBook Air- Kolya"
   },
   "repos": [
     {

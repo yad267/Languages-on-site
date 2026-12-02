@@ -1,37 +1,46 @@
 # Связка хаб / телефон → n8n → Коля
 
-## Старая схема (эталон)
-`Telegram @Languages_on_site_bot` → n8n `Languages on site — Telegram ↔ Cursor Bridge` → `POST https://api.cursor.com/v1/agents` → **новый** агент на My Machines worker **`Languages-on-site`** (`~/Developer/Languages-on-site`).
+## Эталон (жёсткий роутинг)
+`Telegram @Languages_on_site_bot` → n8n bridge → `POST https://api.cursor.com/v1/agents` → агент **только** на My Machines **`MacBook Air- Kolya`** (`~/Developer/Languages-on-site`).
 
-Хаб (**Language on Site**) = память. Руки = TG + n8n + Mac.
+**Запрещено:** `MacBook-Air-2` / user `Sputnik` / cloud Linux. Имя воркера `Languages-on-site` **нельзя** использовать в `env.name` — Cursor часто сажает его на Air-2.
+
+Хаб (**Language on Site**) = память. Руки = TG + n8n + Mac Kolya.
+
+## Выбор машины (хардкод)
+
+| Поле | Значение |
+|------|----------|
+| Cursor `env.name` | `MacBook Air- Kolya` |
+| Hostname gate | `MacBook-Air-Kolya` / `*.local` / contains `kolya` |
+| Forbidden | `MacBook-Air-2`, user `Sputnik` |
+| Repo | `https://github.com/yad267/Languages-on-site` |
+| Guard script | `scripts/require-kolya-host.sh` (exit 42 если не Коля) |
+| Hub launch | `scripts/hub-launch-kolya.sh` |
 
 ## Что было сломано (2026-12-02)
 
 | Симптом | Причина |
 |---------|---------|
-| Чат **N8n finuchet-kolya** красный «Unable To Complete Request» | Worker `finuchet-kolya` online, но **`repos: []`**. Агент без привязанного репо / мёртвая сессия. Для LOS это **неправильный** worker. |
-| Бот TG не поднимает агента на Коле | В ноде Create Agent JSON Body было `$env['CURSOR_MACHINE_NAME']` / `$env['CURSOR_REPO_URL']`. На `n8n.yad26ai.uk` **`$env` в jsonBody недоступен** → Create Agent ломается. |
-| Хаб сам не садится на Колю | mid-flight bind запрещён; нет `EOS_CURSOR_API_KEY`; `cloud-chat-router` → `accepted:false`; CF 403 на n8n API / hub-inbox с cloud IP. |
+| Сборки PR 36 / España на Air-2 | `env.name=Languages-on-site` резолвился в Air-2 (тот же label на двух Mac) |
+| Чат **N8n finuchet-kolya** красный | Worker `finuchet-kolya` с `repos: []` |
+| `$env` в Create Agent jsonBody | На VPS n8n `$env` недоступен — только хардкод |
 
-## Что починено в репо
-1. `n8n/telegram-cursor-bridge.json` — Create Agent **хардкод**:
-   - `env.name` = `Languages-on-site`
-   - `repos[0].url` = `https://github.com/yad267/Languages-on-site`
-   - systemContext path → `~/Developer/Languages-on-site`
-2. Паста для живой ноды: `n8n/CREATE_AGENT_NODE_PASTE.json`
-3. Скрипт хаба (после ключа): `scripts/hub-launch-kolya.sh`
+## Файлы в репо
+1. `n8n/CREATE_AGENT_NODE_PASTE.json` — `MacBook Air- Kolya`
+2. `scripts/hub-launch-kolya.sh` — тот же machine + gate в промпте
+3. `scripts/require-kolya-host.sh` — hostname gate перед xcodebuild
+4. Живой n8n: нода **Build Agent payload** → `machine: 'MacBook Air- Kolya'`
 
-## Что сделать на Коле / n8n (без этого зелёный агент не появится)
-1. **n8n** (VPS): в воркфлоу LOS → нода Create Agent → JSON Body из `CREATE_AGENT_NODE_PASTE.json` (или re-import FIXED bridge). Credential **Cursor API Key (Basic)** должен быть валиден.
-2. **Коля** — держать worker с репо:
-   ```bash
-   agent worker start --name Languages-on-site --worker-dir "$HOME/Developer/Languages-on-site"
-   ```
-3. Красный чат **N8n finuchet-kolya** не «оживлять» — открыть **новый** чат / дождаться нового агента от бота на **Languages-on-site**.
-4. Если нужен именно worker `finuchet-kolya` (завод): стартовать с `--worker-dir` реального репо, иначе снова `repos: []` и Unable To Complete Request.
+## На Коле
+```bash
+# Уникальное имя воркера = имя машины в Cursor API
+agent worker start --name "MacBook Air- Kolya" --worker-dir "$HOME/Developer/Languages-on-site"
+```
+На Air-2 **не** поднимать worker с именем `Languages-on-site` / `MacBook Air- Kolya`.
 
 ## Проверка
-1. С телефона → `@Languages_on_site_bot` текст «STATUS» или задача España.
-2. В Telegram: ack «Агент запущен».
-3. На cursor.com/agents — новый агент на machine Languages-on-site (не красный finuchet).
-4. Worker Languages-on-site → `isInUse=true` на время работы.
+1. Бот / мост → ack.
+2. cursor.com/agents → machine **MacBook Air- Kolya** (не Air-2).
+3. Агент: `hostname` → `MacBook-Air-Kolya*`.
+4. `scripts/require-kolya-host.sh` → `KOLYA_HOST_OK`.

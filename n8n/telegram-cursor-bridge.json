@@ -240,7 +240,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={\n  \"prompt\": {\n    \"text\": {{ JSON.stringify($json.promptText) }},\n    \"images\": {{ JSON.stringify($json.images) }}\n  },\n  \"name\": \"TG Languages on site\",\n  \"env\": {\n    \"type\": \"machine\",\n    \"name\": \"Languages-on-site\"\n  },\n  \"repos\": [{\n    \"url\": \"https://github.com/yad267/Languages-on-site\"\n  }],\n  \"mode\": \"agent\"\n}",
+        "jsonBody": "={\n  \"prompt\": {\n    \"text\": {{ JSON.stringify($json.promptText) }},\n    \"images\": {{ JSON.stringify($json.images) }}\n  },\n  \"name\": \"TG Languages on site · Kolya\",\n  \"env\": {\n    \"type\": \"machine\",\n    \"name\": \"MacBook Air- Kolya\"\n  },\n  \"repos\": [{\n    \"url\": \"https://github.com/yad267/Languages-on-site\"\n  }],\n  \"mode\": \"agent\"\n}",
         "options": {}
       },
       "id": "node-create-agent",
