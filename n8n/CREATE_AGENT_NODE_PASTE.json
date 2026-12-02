@@ -1,18 +1,10 @@
 {
-  "_comment": "Create Agent JSON Body. Machine MUST be MacBook Air- Kolya (unique). Do NOT use Languages-on-site — that name also hits Air-2/Sputnik.",
+  "_comment": "FOLLOW-UP ONLY. Do NOT POST /v1/agents (create). Use existing agent N8n finuchet-kolya on Коля. Paste into Multi-router node formerly named Create Agent: method POST, URL below, JSON Body = jsonBody.",
+  "_fixed_agent_id": "bc-2aca8b64-5fb6-4afa-8a6d-6562eb831c12",
+  "_fixed_agent_name": "N8n finuchet-kolya",
+  "_url": "https://api.cursor.com/v1/agents/bc-2aca8b64-5fb6-4afa-8a6d-6562eb831c12/runs",
   "prompt": {
     "text": "={{ $json.promptText }}",
     "images": "={{ $json.images || [] }}"
-  },
-  "name": "TG Languages on site · Kolya",
-  "env": {
-    "type": "machine",
-    "name": "MacBook Air- Kolya"
-  },
-  "repos": [
-    {
-      "url": "https://github.com/yad267/Languages-on-site"
-    }
-  ],
-  "mode": "agent"
+  }
 }

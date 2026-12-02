@@ -213,7 +213,7 @@
     },
     {
       "parameters": {
-        "jsCode": "// ── Merge → Create Agent ─────────────────────────────────────────\n// KOLYA_ONLY: single hardcoded Cursor machine for ALL LOS/xcodebuild.\n// Never Languages-on-site (hits Air-2). Never Air-2 / Sputnik.\nconst item = $input.first().json;\nconst KOLYA_MACHINE = 'MacBook Air- Kolya';\n\nconst systemContext = `\nТы — агент EnglishOnSite ТОЛЬКО на MacBook Air Kolya.\nCursor machine (hardcoded): ${KOLYA_MACHINE}\nРабочая директория: ~/Developer/Languages-on-site/\n\nHARD GATE (первым шагом, иначе exit 1):\n1) hostname; id -un\n2) bash scripts/require-kolya-host.sh\n3) Если Air-2 / Sputnik / hostname без Kolya — СТОП. BUILD FAILED. Без xcodebuild.\n\nПравки только в Languages-on-site.\nФормат: 1) Что сделано 2) Что осталось 3) Blockers\n`.trim();\n\nconst userText = item.promptText || '(нет текста)';\nconst fullPrompt = `${systemContext}\\n\\n---\\nЗапрос:\\n${userText}`;\n\nconst payload = {\n  chatId: item.chatId,\n  promptText: fullPrompt,\n  machineName: KOLYA_MACHINE,\n  images: []\n};\n\nif (item.imageBase64) {\n  payload.images = [{\n    data: item.imageBase64,\n    mimeType: item.imageMimeType || 'image/jpeg'\n  }];\n}\n\nreturn [{ json: payload }];"
+        "jsCode": "// FOLLOW_UP_ONLY — existing N8n finuchet-kolya on Коля. Never create.\nconst item = $input.first().json;\nconst FIXED_AGENT = 'bc-2aca8b64-5fb6-4afa-8a6d-6562eb831c12';\nconst FIXED_AGENT_NAME = 'N8n finuchet-kolya';\nconst KOLYA_MACHINE = 'finuchet-kolya';\nconst systemContext = `\nТы — агент EnglishOnSite на Коле (follow-up в существующий чат ${FIXED_AGENT_NAME}).\nCursor worker: ${KOLYA_MACHINE}\nАгент id: ${FIXED_AGENT}\nРабочая директория: ~/Developer/Languages-on-site/\n\nHARD GATE (первым шагом, иначе exit 1):\n1) hostname; scutil --get ComputerName; scutil --get LocalHostName; id -un\n2) bash scripts/require-kolya-host.sh\n3) Если Air-2 / Sputnik_D / sputnik-d / hostname без Kolya — СТОП. BUILD FAILED. Без xcodebuild.\nНЕ создавай новый чат/агент.\n\nПравки только в Languages-on-site.\nФормат: 1) Что сделано 2) Что осталось 3) Blockers\n`.trim();\nconst userText = item.promptText || '(нет текста)';\nconst fullPrompt = `${systemContext}\\n\\n---\\nЗапрос:\\n${userText}`;\nconst payload = {\n  chatId: item.chatId,\n  promptText: fullPrompt,\n  machineName: KOLYA_MACHINE,\n  agentName: FIXED_AGENT_NAME,\n  fixedAgentId: FIXED_AGENT,\n  images: []\n};\nif (item.imageBase64) {\n  payload.images = [{ data: item.imageBase64, mimeType: item.imageMimeType || 'image/jpeg' }];\n}\nreturn [{ json: payload }];"
       },
       "id": "node-build-payload",
       "name": "Build Agent payload",
@@ -226,7 +226,7 @@
     },
     {
       "parameters": {
-        "url": "https://api.cursor.com/v1/agents",
+        "url": "https://api.cursor.com/v1/agents/bc-2aca8b64-5fb6-4afa-8a6d-6562eb831c12/runs",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpBasicAuth",
         "sendHeaders": true,
@@ -240,8 +240,9 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={\n  \"prompt\": {\n    \"text\": {{ JSON.stringify($json.promptText) }},\n    \"images\": {{ JSON.stringify($json.images) }}\n  },\n  \"name\": \"TG Languages on site · Kolya\",\n  \"env\": {\n    \"type\": \"machine\",\n    \"name\": \"MacBook Air- Kolya\"\n  },\n  \"repos\": [{\n    \"url\": \"https://github.com/yad267/Languages-on-site\"\n  }],\n  \"mode\": \"agent\"\n}",
-        "options": {}
+        "jsonBody": "={{ JSON.stringify({ prompt: { text: $json.promptText, images: $json.images || [] } }) }}",
+        "options": {},
+        "method": "POST"
       },
       "id": "node-create-agent",
       "name": "Create Agent",
@@ -256,11 +257,12 @@
           "id": "REPLACE_CURSOR_BASIC_CRED_ID",
           "name": "Cursor API Key (Basic)"
         }
-      }
+      },
+      "notes": "FOLLOW_UP_ONLY N8n finuchet-kolya — no create"
     },
     {
       "parameters": {
-        "jsCode": "// Extract agentId and runId from Create Agent response\nconst resp = $input.first().json;\n// API returns { id, latestRunId } or { id, runs: [{id}] }\nconst agentId = resp.id;\nconst runId = resp.latestRunId || (resp.runs && resp.runs[0] && resp.runs[0].id);\n\nif (!agentId) throw new Error('No agentId in Create Agent response: ' + JSON.stringify(resp));\n\n// Carry chatId through (from two steps back via sticky)\nconst chatId = $('Build Agent payload').first().json.chatId;\n\nreturn [{\n  json: {\n    agentId,\n    runId,\n    chatId,\n    pollCount: 0,\n    maxPolls: 40\n  }\n}];"
+        "jsCode": "// Follow-up response: { run: { id, agentId } }\nconst FIXED_AGENT = 'bc-2aca8b64-5fb6-4afa-8a6d-6562eb831c12';\nconst resp = $input.first().json;\nconst agentId = (resp.run && resp.run.agentId) || resp.agentId || resp.id || FIXED_AGENT;\nconst runId = (resp.run && resp.run.id) || resp.runId || resp.latestRunId;\nif (!runId) throw new Error('No runId in follow-up response: ' + JSON.stringify(resp));\nconst chatId = $('Build Agent payload').first().json.chatId;\nreturn [{ json: { agentId, runId, chatId, pollCount: 0, maxPolls: 120, followUpOnly: true } }];"
       },
       "id": "node-extract-ids",
       "name": "Extract IDs",
@@ -274,7 +276,7 @@
     {
       "parameters": {
         "chatId": "={{ $json.chatId }}",
-        "text": "=✅ Принял. Агент запущен (id: `{{ $json.agentId }}`). Жди результат…",
+        "text": "=✅ Follow-up → N8n finuchet-kolya (`{{ $json.agentId }}`) run `{{ $json.runId }}`. Жди…",
         "additionalFields": {
           "parse_mode": "Markdown"
         }
