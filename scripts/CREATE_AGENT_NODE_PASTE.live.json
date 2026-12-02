@@ -1,0 +1,18 @@
+{
+  "_comment": "Живая Create Agent (Multi-router). machine/repo приходят из Build Agent payload; для languages-on-site = Languages-on-site. Вставь в JSON Body.",
+  "prompt": {
+    "text": "={{ JSON.stringify($json.promptText) }}",
+    "images": "={{ JSON.stringify($json.images || []) }}"
+  },
+  "name": "={{ $json.agentName || \"TG Languages on site\" }}",
+  "env": {
+    "type": "machine",
+    "name": "={{ $json.machineName || \"Languages-on-site\" }}"
+  },
+  "repos": [
+    {
+      "url": "={{ $json.repoUrl || \"https://github.com/yad267/Languages-on-site\" }}"
+    }
+  ],
+  "mode": "agent"
+}

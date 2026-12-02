@@ -1,0 +1,904 @@
+{
+  "exportedAt": "2026-12-02T21:33:08.970465Z",
+  "source": "live n8n Multi-router — Telegram/Cloud → Cursor targets",
+  "workflowId": "dzntHddcjqOWTnot",
+  "name": "Multi-router — Telegram/Cloud → Cursor targets",
+  "active": true,
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message"
+        ],
+        "additionalFields": {}
+      },
+      "id": "node-tg-trigger",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ],
+      "webhookId": "telegram-cursor-bridge-webhook",
+      "credentials": {
+        "telegramApi": {
+          "id": "EWofv5MQpR3A2fH8",
+          "name": "Languages-on-site"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Whitelist + route detect ─────────────────────────────────────\n// $env denied on VPS — hardcode (LI_CHATID_FIX_V2)\nconst allowedChatId = '<TELEGRAM_ALLOWED_CHAT_ID>';\nconst msg = $input.first().json.message;\nif (!msg) throw new Error('No message in update');\n\nconst chatId = String(msg.chat.id);\nif (chatId !== String(allowedChatId)) {\n  return [{ json: { skip: true, reason: 'not_allowed', chatId } }];\n}\n\nlet promptText = '';\nlet hasPhoto = false;\nlet hasVoice = false;\nlet fileId = null;\nlet mimeType = 'image/jpeg';\n\nif (msg.text) {\n  promptText = msg.text;\n} else if (msg.photo) {\n  hasPhoto = true;\n  const photos = msg.photo;\n  fileId = photos[photos.length - 1].file_id;\n  promptText = msg.caption || '(прикреплено фото)';\n} else if (msg.voice) {\n  hasVoice = true;\n  fileId = msg.voice.file_id;\n  mimeType = msg.voice.mime_type || 'audio/ogg';\n  promptText = '';\n} else {\n  promptText = msg.caption || '[неизвестный тип сообщения]';\n}\n\n// Route by leading name (first line or \"name:\")\nconst ROUTES = [\n  { id: 'zavod-osnovnoy', re: /^(завод\\s*основной|завод|zavod(?:\\s*osnovnoy)?|main\\s*factory|factory)\\s*[:\\-–]?\\s*/i },\n  { id: 'finuchet-kolya', re: /^(финуч[её]т(?:\\s*коля)?|finuchet(?:\\s*kolya)?)\\s*[:\\-–]?\\s*/i },\n  { id: 'languages-on-site', re: /^(languages(?:\\s*on\\s*site)?|languages\\-on\\-site|eos|english(?:\\s*on\\s*site)?|englishonsite)\\s*[:\\-–]?\\s*/i },\n];\n\nlet routeId = 'languages-on-site';\nlet cleaned = promptText || '';\nconst firstLine = cleaned.split(/\\n/)[0] || '';\nfor (const r of ROUTES) {\n  const m = firstLine.match(r.re) || cleaned.match(r.re);\n  if (m) {\n    routeId = r.id;\n    cleaned = cleaned.replace(r.re, '').trim() || cleaned;\n    break;\n  }\n}\n\nreturn [{\n  json: {\n    skip: false,\n    source: 'telegram',\n    chatId,\n    messageId: msg.message_id,\n    promptText: cleaned,\n    rawPromptText: promptText,\n    routeId,\n    hasPhoto,\n    hasVoice,\n    fileId,\n    mimeType,\n    replyMode: 'telegram'\n  }\n}];\n"
+      },
+      "id": "node-parse",
+      "name": "Parse & Whitelist",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true
+          },
+          "conditions": [
+            {
+              "id": "cond-skip",
+              "leftValue": "={{ $json.skip }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "node-skip-check",
+      "name": "Skip?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true
+          },
+          "conditions": [
+            {
+              "id": "cond-voice",
+              "leftValue": "={{ $json.hasVoice }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "node-voice-check",
+      "name": "Voice?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        880,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true
+          },
+          "conditions": [
+            {
+              "id": "cond-photo",
+              "leftValue": "={{ $json.hasPhoto }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "node-photo-check",
+      "name": "Photo?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/getFile",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "file_id",
+              "value": "={{ $json.fileId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-get-file-photo",
+      "name": "getFile (photo)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.telegram.org/file/bot<TELEGRAM_BOT_TOKEN>/{{ $json.result.file_path }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "id": "node-download-photo",
+      "name": "Download photo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Convert downloaded file binary to base64\nconst items = $input.all();\nconst item = items[0];\nconst binaryKey = Object.keys(item.binary || {})[0] || 'data';\nconst binaryData = item.binary[binaryKey];\nconst base64 = binaryData.data; // n8n stores base64 in .data\nconst mimeType = binaryData.mimeType || 'image/jpeg';\n\n// Pull through the upstream context (chatId, promptText, etc.)\nconst upstream = item.json;\n\nreturn [{\n  json: {\n    ...upstream,\n    imageBase64: base64,\n    imageMimeType: mimeType\n  }\n}];"
+      },
+      "id": "node-to-base64",
+      "name": "Photo → base64",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// MVP: STT not implemented — reply immediately and stop\nconst item = $input.first().json;\nreturn [{\n  json: {\n    ...item,\n    voiceDeclined: true,\n    declineMessage: '🎙 Голосовые сообщения пока не поддерживаются в этой версии. Напиши текстом или пришли скрин.'\n  }\n}];"
+      },
+      "id": "node-voice-decline",
+      "name": "Voice: MVP decline",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chatId }}",
+        "text": "={{ $json.declineMessage }}",
+        "additionalFields": {}
+      },
+      "id": "node-tg-voice-reply",
+      "name": "TG: voice not supported",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1320,
+        480
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "EWofv5MQpR3A2fH8",
+          "name": "Languages-on-site"
+        }
+      },
+      "webhookId": "85650601-e890-4893-aba2-9d5eb5d861aa"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Route table ($env denied — hardcode)\nconst item = $input.first().json;\nconst routeId = (item.routeId || 'languages-on-site').toLowerCase();\nconst TABLE = {\n  'languages-on-site': {\n    machine: 'Languages-on-site',\n    repo: 'https://github.com/yad267/Languages-on-site.git',\n    agentPrefix: 'TG Languages on site',\n    context: 'Ты — агент Languages on site / EnglishOnSite. Правки только в проекте Languages-on-site / EnglishOnSite. Не трогай завод Спутник и финучёт. Формат: 1) Что сделано 2) Что осталось 3) Blockers.'\n  },\n  'zavod-osnovnoy': {\n    machine: 'zavod-osnovnoy',\n    repo: 'https://github.com/yad267/see.git',\n    agentPrefix: 'TG завод основной',\n    context: 'Ты — завод основной. Выполни запрос. Не ломай Languages on site и финучёт. Формат: 1) Что сделано 2) Что осталось 3) Blockers.'\n  },\n  'finuchet-kolya': {\n    machine: 'finuchet-kolya',\n    repo: 'https://github.com/yad267/see.git',\n    agentPrefix: 'TG финучёт Коля',\n    context: 'Ты — финучёт Коля. Не трогай Languages on site и завод. Формат: 1) Что сделано 2) Незакрытые 3) Blockers.'\n  }\n};\nconst route = TABLE[routeId] || TABLE['languages-on-site'];\nconst userText = item.promptText || '(нет текста)';\nconst fullPrompt = `${route.context}\\n\\n---\\nИсточник: ${item.source || 'telegram'}\\nМаршрут: ${routeId}\\nЗапрос:\\n${userText}`;\nconst payload = {\n  chatId: item.chatId,\n  replyMode: item.replyMode || 'telegram',\n  callbackUrl: item.callbackUrl || null,\n  hubAgentId: item.hubAgentId || null,\n  routeId,\n  machineName: route.machine,\n  repoUrl: route.repo,\n  agentName: `${route.agentPrefix}`,\n  promptText: fullPrompt,\n  images: []\n};\nif (item.imageBase64) payload.images = [{ data: item.imageBase64, mimeType: item.imageMimeType || 'image/jpeg' }];\nreturn [{ json: payload }];\n"
+      },
+      "id": "node-build-payload",
+      "name": "Build Agent payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.cursor.com/v1/agents",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBasicAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"prompt\": {\n    \"text\": {{ JSON.stringify($json.promptText) }},\n    \"images\": {{ JSON.stringify($json.images || []) }}\n  },\n  \"name\": {{ JSON.stringify($json.agentName || \"TG Languages on site\") }},\n  \"env\": {\n    \"type\": \"machine\",\n    \"name\": {{ JSON.stringify($json.machineName || \"Languages-on-site\") }}\n  },\n  \"repos\": [{\n    \"url\": {{ JSON.stringify($json.repoUrl || \"https://github.com/yad267/Languages-on-site\") }}\n  }],\n  \"mode\": \"agent\"\n}",
+        "options": {},
+        "method": "POST"
+      },
+      "id": "node-create-agent",
+      "name": "Create Agent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        240
+      ],
+      "credentials": {
+        "httpBasicAuth": {
+          "id": "pFnimTcXew6GFGoW",
+          "name": "Languages-on-site"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const resp = $input.first().json;\nconst agentId = (resp.agent && resp.agent.id) || resp.id;\nconst runId = (resp.run && resp.run.id) || (resp.agent && resp.agent.latestRunId) || resp.latestRunId || (resp.runs && resp.runs[0] && resp.runs[0].id);\nif (!agentId) throw new Error('No agentId in Create Agent response: ' + JSON.stringify(resp));\nconst built = $('Build Agent payload').first().json;\nreturn [{ json: {\n  agentId, runId,\n  chatId: built.chatId,\n  replyMode: built.replyMode || 'telegram',\n  callbackUrl: built.callbackUrl || null,\n  hubAgentId: built.hubAgentId || null,\n  routeId: built.routeId,\n  pollCount: 0,\n  maxPolls: 120 // LI_POLL_FIX_V1 — ~50 мин под сборку iOS\n}}];"
+      },
+      "id": "node-extract-ids",
+      "name": "Extract IDs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2420,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chatId }}",
+        "text": "=✅ Принял → `{{ $json.routeId }}` (agent `{{ $json.agentId }}`). Жди результат…",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "id": "node-tg-ack",
+      "name": "TG: Acknowledged",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2640,
+        240
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "EWofv5MQpR3A2fH8",
+          "name": "Languages-on-site"
+        }
+      },
+      "webhookId": "bd37f17d-a531-4a4d-9a52-efc191212315"
+    },
+    {
+      "parameters": {
+        "unit": "seconds",
+        "value": 25
+      },
+      "id": "node-wait",
+      "name": "Wait 25s",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2860,
+        240
+      ],
+      "webhookId": "poll-wait-webhook"
+    },
+    {
+      "parameters": {
+        "url": "=https://api.cursor.com/v1/agents/{{ $json.agentId }}/runs/{{ $json.runId }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBasicAuth",
+        "options": {}
+      },
+      "id": "node-poll-status",
+      "name": "Poll Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3080,
+        240
+      ],
+      "credentials": {
+        "httpBasicAuth": {
+          "id": "pFnimTcXew6GFGoW",
+          "name": "Languages-on-site"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 5,
+      "waitBetweenTries": 4000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// LI_POLL_FIX_V1\nconst pollResp = $input.first().json || {};\nconst loopState = $('Wait 25s').first().json;\n\n// Transient API failures (502/Bad gateway) must NOT kill the poll loop\nconst looksError =\n  !!(pollResp.error || pollResp.message === 'Bad gateway - the service failed to handle your request') ||\n  /bad gateway|502|503|504|ECONNRESET|ETIMEDOUT/i.test(JSON.stringify(pollResp).slice(0, 500));\n\nconst statusRaw = pollResp.status || pollResp.state || (looksError ? 'RUNNING' : 'UNKNOWN');\nconst status = looksError ? 'RUNNING' : statusRaw;\n\nconst terminalStatuses = ['FINISHED', 'ERROR', 'CANCELLED', 'EXPIRED', 'FAILED'];\nconst newPollCount = (loopState.pollCount || 0) + 1;\nconst maxPolls = loopState.maxPolls || 40;\nconst timedOut = newPollCount >= maxPolls;\n\nreturn [{ json: {\n  agentId: loopState.agentId,\n  runId: loopState.runId,\n  chatId: (/^\\d{5,}$/.test(String(loopState.chatId||'')) ? String(loopState.chatId) : '217250285'),\n  replyMode: loopState.replyMode,\n  callbackUrl: loopState.callbackUrl,\n  hubAgentId: loopState.hubAgentId,\n  routeId: loopState.routeId,\n  pollCount: newPollCount,\n  maxPolls,\n  status,\n  result: pollResp.result || pollResp.output || null,\n  isTerminal: terminalStatuses.includes(String(status).toUpperCase()) || timedOut,\n  timedOut,\n  transientError: looksError,\n  rawResponse: looksError ? { transient: true, preview: JSON.stringify(pollResp).slice(0, 300) } : pollResp\n}}];\n"
+      },
+      "id": "node-check-status",
+      "name": "Check Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3300,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false
+          },
+          "conditions": [
+            {
+              "id": "cond-terminal",
+              "leftValue": "={{ $json.isTerminal }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "node-terminal-check",
+      "name": "Terminal?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        3520,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Loop back: carry state to Wait node\nconst item = $input.first().json;\nreturn [{ json: item }];"
+      },
+      "id": "node-loop-back",
+      "name": "Loop back",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3740,
+        420
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first().json;\nconst MAX_LEN = 3500;\nlet text = '';\nif (item.timedOut) {\n  text = `⏰ Timeout (${item.routeId}): статус ${item.status}\\nagentId=${item.agentId}`;\n} else if (['ERROR', 'CANCELLED', 'EXPIRED', 'FAILED'].includes(String(item.status || '').toUpperCase())) {\n  text = `❌ *${item.routeId}* статус *${item.status}*\\n`;\n  if (item.result) text += String(item.result).slice(0, MAX_LEN - text.length);\n} else {\n  const result = item.result ? String(item.result) : '(нет текста в result)';\n  text = `✅ *${item.routeId}* готово\\n\\n${result}`.slice(0, MAX_LEN);\n}\nreturn [{ json: { chatId: item.chatId, text, replyMode: item.replyMode, callbackUrl: item.callbackUrl, hubAgentId: item.hubAgentId, routeId: item.routeId, agentId: item.agentId, status: item.status, timedOut: item.timedOut } }];"
+      },
+      "id": "node-format-result",
+      "name": "Format Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3740,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chatId }}",
+        "text": "={{ $json.text }}",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "id": "node-tg-result",
+      "name": "TG: Send Result",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        3960,
+        240
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "EWofv5MQpR3A2fH8",
+          "name": "Languages-on-site"
+        }
+      },
+      "webhookId": "b673b244-1dab-460e-965d-fd019cba5c9c"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "cloud-chat-router",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "node-cloud-webhook",
+      "name": "Cloud Chat Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        220,
+        560
+      ],
+      "webhookId": "cloud-chat-router"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Ingress — $env denied; hardcode defaults\n// LI_CHATID_FIX_V1 — не принимать chatId='status'/мусор; только цифры (≥5)\nconst body = $input.first().json.body || $input.first().json;\nconst allowed = '217250285';\nfunction pickChatId(...cands) {\n  for (const c of cands) {\n    const s = String(c == null ? '' : c).trim();\n    if (/^\\d{5,}$/.test(s)) return s;\n  }\n  return allowed;\n}\nconst chatId = pickChatId(body.reply_chat_id, body.chat_id, body.chatId, allowed);\nlet routeId = String(body.target || body.route || body.routeId || '').toLowerCase().trim();\nconst aliasMap = {\n  'завод основной': 'zavod-osnovnoy', 'завод': 'zavod-osnovnoy', 'zavod': 'zavod-osnovnoy', 'factory': 'zavod-osnovnoy',\n  'финучёт коля': 'finuchet-kolya', 'финучет коля': 'finuchet-kolya', 'финучёт': 'finuchet-kolya', 'финучет': 'finuchet-kolya', 'finuchet': 'finuchet-kolya',\n  'languages on site': 'languages-on-site', 'languages-on-site': 'languages-on-site', 'eos': 'languages-on-site',\n  'modules': 'languages-on-site', 'модули': 'languages-on-site'\n};\nif (aliasMap[routeId]) routeId = aliasMap[routeId];\nif (!['languages-on-site','zavod-osnovnoy','finuchet-kolya'].includes(routeId)) routeId = 'languages-on-site';\nconst promptText = body.text || body.prompt || body.message || '';\nconst out = {\n  skip: !String(promptText).trim(),\n  source: 'cloud',\n  chatId: chatId || allowed,\n  messageId: null,\n  promptText,\n  rawPromptText: promptText,\n  routeId,\n  hasPhoto: false,\n  hasVoice: false,\n  fileId: null,\n  mimeType: 'image/jpeg',\n  replyMode: body.reply_mode || 'telegram',\n  callbackUrl: body.callback_url || null,\n  hubAgentId: body.hub_agent_id || body.hubAgentId || null\n};\nif (body.image_base64) { out.imageBase64 = body.image_base64; out.imageMimeType = body.image_mime || 'image/jpeg'; }\nreturn [{ json: out }];\n"
+      },
+      "id": "node-normalize-cloud",
+      "name": "Normalize Cloud Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, accepted: !$json.skip, routeId: $json.routeId, chatId: $json.chatId }) }}",
+        "options": {}
+      },
+      "id": "node-respond-cloud",
+      "name": "Respond Cloud Accepted",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first().json;\nconst data = $getWorkflowStaticData('global');\nif (!Array.isArray(data.hubInbox)) data.hubInbox = [];\nconst entry = {\n  ts: new Date().toISOString(),\n  routeId: item.routeId || null,\n  chatId: item.chatId || null,\n  agentId: item.agentId || null,\n  status: item.status || null,\n  timedOut: !!item.timedOut,\n  text: item.text || '',\n  hubAgentId: item.hubAgentId || null\n};\ndata.hubInbox.unshift(entry);\ndata.hubInbox = data.hubInbox.slice(0, 30);\ndata.lastResult = entry;\nreturn [{ json: item }];"
+      },
+      "id": "node-store-hub-result",
+      "name": "Store Hub Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3960,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "path": "hub-result-inbox",
+        "httpMethod": "GET",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "node-hub-inbox-webhook",
+      "name": "Hub Result Inbox",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        200,
+        700
+      ],
+      "webhookId": "hub-result-inbox"
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $getWorkflowStaticData('global');\nconst q = $input.first().json.query || {};\nconst limit = Math.min(Number(q.limit || 5), 30);\nconst items = Array.isArray(data.hubInbox) ? data.hubInbox.slice(0, limit) : [];\nreturn [{ json: { ok: true, count: items.length, last: data.lastResult || null, items } }];"
+      },
+      "id": "node-read-hub-inbox",
+      "name": "Read Hub Inbox",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        420,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "node-respond-hub-inbox",
+      "name": "Respond Hub Inbox",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        640,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true
+          },
+          "conditions": [
+            {
+              "id": "cond-cb",
+              "leftValue": "={{ !!$json.callbackUrl }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ]
+        }
+      },
+      "id": "node-has-callback",
+      "name": "Has callback?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        4180,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ source: 'n8n-los-bridge', routeId: $json.routeId, chatId: $json.chatId, agentId: $json.agentId, text: $json.text, status: $json.status }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "node-post-callback",
+      "name": "POST callbackUrl",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4400,
+        40
+      ],
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Parse & Whitelist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse & Whitelist": {
+      "main": [
+        [
+          {
+            "node": "Skip?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Skip?": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Voice?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Voice?": {
+      "main": [
+        [
+          {
+            "node": "Voice: MVP decline",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Photo?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Voice: MVP decline": {
+      "main": [
+        [
+          {
+            "node": "TG: voice not supported",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Photo?": {
+      "main": [
+        [
+          {
+            "node": "getFile (photo)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build Agent payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "getFile (photo)": {
+      "main": [
+        [
+          {
+            "node": "Download photo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download photo": {
+      "main": [
+        [
+          {
+            "node": "Photo → base64",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Photo → base64": {
+      "main": [
+        [
+          {
+            "node": "Build Agent payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Agent payload": {
+      "main": [
+        [
+          {
+            "node": "Create Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Agent": {
+      "main": [
+        [
+          {
+            "node": "Extract IDs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract IDs": {
+      "main": [
+        [
+          {
+            "node": "TG: Acknowledged",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Wait 25s",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "TG: Acknowledged": {
+      "main": [
+        []
+      ]
+    },
+    "Wait 25s": {
+      "main": [
+        [
+          {
+            "node": "Poll Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Poll Status": {
+      "main": [
+        [
+          {
+            "node": "Check Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Status": {
+      "main": [
+        [
+          {
+            "node": "Terminal?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Terminal?": {
+      "main": [
+        [
+          {
+            "node": "Format Result",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Loop back",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop back": {
+      "main": [
+        [
+          {
+            "node": "Wait 25s",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Result": {
+      "main": [
+        [
+          {
+            "node": "Store Hub Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cloud Chat Webhook": {
+      "main": [
+        [
+          {
+            "node": "Normalize Cloud Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize Cloud Payload": {
+      "main": [
+        [
+          {
+            "node": "Respond Cloud Accepted",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Skip?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Store Hub Result": {
+      "main": [
+        [
+          {
+            "node": "TG: Send Result",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Has callback?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has callback?": {
+      "main": [
+        [
+          {
+            "node": "POST callbackUrl",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Hub Result Inbox": {
+      "main": [
+        [
+          {
+            "node": "Read Hub Inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Hub Inbox": {
+      "main": [
+        [
+          {
+            "node": "Respond Hub Inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "notes": [
+    "Live path for @Languages_on_site_bot (credential Languages-on-site).",
+    "Create Agent uses machineName/repoUrl from Build Agent payload TABLE; languages-on-site → Languages-on-site.",
+    "Parse & Whitelist: TELEGRAM_ALLOWED_CHAT_ID hardcoded (VPS $env denied).",
+    "Do NOT activate old single-bridge workflow while Multi-router owns telegram-cursor-bridge-webhook."
+  ]
+}
