@@ -17,9 +17,9 @@ die() {
   exit 1
 }
 
-# Explicit bans first — never continue
+# Explicit bans first — never continue (Air-2 renamed to sputnik-d / Sputnik_D)
 case "$COMBINED" in
-  *air-2*|*macbook-air-2*) die "forbidden host Air-2 ($HOST_F)" ;;
+  *air-2*|*macbook-air-2*|*sputnik*) die "forbidden host Sputnik/Air-2 ($HOST_F)" ;;
 esac
 if [[ "${USER_NAME}" == "Sputnik" || "${USER_NAME}" == "sputnik" ]]; then
   die "forbidden user Sputnik on ${HOST_F:-$HOST_S}"
