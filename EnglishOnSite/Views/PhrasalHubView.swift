@@ -40,7 +40,7 @@ struct PhrasalHubView: View {
         case .regular:
             return "Regular phrasal · та же игра, бытовой банк"
         case .spain:
-            return "España · phrasal пока EN (уроки ES в вкладке Уроки)"
+            return "España · банк фраз ES↔RU (не EN phrasal). ▶ = ElevenLabs ES"
         }
     }
 
@@ -110,100 +110,105 @@ struct PhrasalHubView: View {
                 .padding(.horizontal, 16)
                 .padding(.top, 8)
 
-            // Sub-menu: verb group
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    ForEach(PhrasalRoundKind.allCases) { kind in
-                        Button {
-                            roundKind = kind
-                            reloadPool(resetPage: true)
-                        } label: {
-                            Text(kind.title)
-                                .font(.caption.weight(.semibold))
-                                .padding(.horizontal, 12)
-                                .padding(.vertical, 8)
-                                .background(
-                                    roundKind == kind
-                                    ? Color.accentColor.opacity(0.2)
-                                    : Color.secondary.opacity(0.12),
-                                    in: Capsule()
-                                )
+            if trackMode == .spain {
+                SpainPhrasePracticeView()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else {
+                // Sub-menu: verb group
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(PhrasalRoundKind.allCases) { kind in
+                            Button {
+                                roundKind = kind
+                                reloadPool(resetPage: true)
+                            } label: {
+                                Text(kind.title)
+                                    .font(.caption.weight(.semibold))
+                                    .padding(.horizontal, 12)
+                                    .padding(.vertical, 8)
+                                    .background(
+                                        roundKind == kind
+                                        ? Color.accentColor.opacity(0.2)
+                                        : Color.secondary.opacity(0.12),
+                                        in: Capsule()
+                                    )
+                            }
+                            .buttonStyle(.plain)
                         }
-                        .buttonStyle(.plain)
                     }
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 10)
                 }
-                .padding(.horizontal, 16)
-                .padding(.vertical, 10)
-            }
 
-            // Sub-menu: pages for current verb (get · стр. 1/2/3)
-            if pageCount > 1 || !pool.isEmpty {
-                HStack(spacing: 8) {
-                    Button {
-                        guard pageIndex > 0 else { return }
-                        pageIndex -= 1
-                        applyPage()
-                    } label: {
-                        Image(systemName: "chevron.left")
-                            .font(.caption.weight(.bold))
-                            .frame(width: 32, height: 32)
-                    }
-                    .disabled(pageIndex <= 0)
+                // Sub-menu: pages for current verb (get · стр. 1/2/3)
+                if pageCount > 1 || !pool.isEmpty {
+                    HStack(spacing: 8) {
+                        Button {
+                            guard pageIndex > 0 else { return }
+                            pageIndex -= 1
+                            applyPage()
+                        } label: {
+                            Image(systemName: "chevron.left")
+                                .font(.caption.weight(.bold))
+                                .frame(width: 32, height: 32)
+                        }
+                        .disabled(pageIndex <= 0)
 
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 6) {
-                            ForEach(0..<pageCount, id: \.self) { i in
-                                Button {
-                                    pageIndex = i
-                                    applyPage()
-                                } label: {
-                                    Text(pageChipTitle(i))
-                                        .font(.caption2.weight(.semibold))
-                                        .padding(.horizontal, 10)
-                                        .padding(.vertical, 6)
-                                        .background(
-                                            pageIndex == i
-                                            ? Color.accentColor.opacity(0.25)
-                                            : Color.secondary.opacity(0.10),
-                                            in: Capsule()
-                                        )
+                        ScrollView(.horizontal, showsIndicators: false) {
+                            HStack(spacing: 6) {
+                                ForEach(0..<pageCount, id: \.self) { i in
+                                    Button {
+                                        pageIndex = i
+                                        applyPage()
+                                    } label: {
+                                        Text(pageChipTitle(i))
+                                            .font(.caption2.weight(.semibold))
+                                            .padding(.horizontal, 10)
+                                            .padding(.vertical, 6)
+                                            .background(
+                                                pageIndex == i
+                                                ? Color.accentColor.opacity(0.25)
+                                                : Color.secondary.opacity(0.10),
+                                                in: Capsule()
+                                            )
+                                    }
+                                    .buttonStyle(.plain)
                                 }
-                                .buttonStyle(.plain)
                             }
                         }
-                    }
 
-                    Button {
-                        guard pageIndex + 1 < pageCount else { return }
-                        pageIndex += 1
-                        applyPage()
-                    } label: {
-                        Image(systemName: "chevron.right")
-                            .font(.caption.weight(.bold))
-                            .frame(width: 32, height: 32)
+                        Button {
+                            guard pageIndex + 1 < pageCount else { return }
+                            pageIndex += 1
+                            applyPage()
+                        } label: {
+                            Image(systemName: "chevron.right")
+                                .font(.caption.weight(.bold))
+                                .frame(width: 32, height: 32)
+                        }
+                        .disabled(pageIndex + 1 >= pageCount)
                     }
-                    .disabled(pageIndex + 1 >= pageCount)
+                    .padding(.horizontal, 12)
+                    .padding(.bottom, 6)
+
+                    Text("\(roundKind.title) · стр. \(pageIndex + 1)/\(pageCount) · \(seedPhrasals.count) из \(pool.count)")
+                        .font(.caption2)
+                        .foregroundStyle(.tertiary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal, 16)
+                        .padding(.bottom, 4)
                 }
-                .padding(.horizontal, 12)
-                .padding(.bottom, 6)
 
-                Text("\(roundKind.title) · стр. \(pageIndex + 1)/\(pageCount) · \(seedPhrasals.count) из \(pool.count)")
-                    .font(.caption2)
-                    .foregroundStyle(.tertiary)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 16)
-                    .padding(.bottom, 4)
+                TutorPairsView(mode: .phrasal, seedPhrasals: seedPhrasals, sidesReversed: sidesReversed)
+                    .id("\(sidesReversed ? "rev" : "fwd")|" + seedPhrasals.map(\.en).joined(separator: "|"))
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-
-            TutorPairsView(mode: .phrasal, seedPhrasals: seedPhrasals, sidesReversed: sidesReversed)
-                .id("\(sidesReversed ? "rev" : "fwd")|" + seedPhrasals.map(\.en).joined(separator: "|"))
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         // Tab bar (уроки / фразовые / …) must not cover the last pair tiles.
         .safeAreaPadding(.bottom, 12)
         .onAppear {
             TutorBankStore.setMode(bankMode)
-            if pool.isEmpty { reloadPool(resetPage: true) }
+            if trackMode != .spain, pool.isEmpty { reloadPool(resetPage: true) }
         }
     }
 

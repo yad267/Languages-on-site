@@ -58,6 +58,8 @@ struct ElevenLabsVoiceParams: Equatable {
 enum ElevenLabsConfig {
     static let voiceEN = "WrjxnKxK0m1uiaH0uteU"
     static let voiceRU = "b2LgEdbhF1USG5rOxP3Q"
+    /// LatAm Spanish for España track (ES in lesson/`en` field). Not Castilian.
+    static let voiceES = "WXhpeBU9aWHzJYNLQaSr"
 
     /// Lesson dialogue: монтажник / worker (EN). Same as current site EN.
     static let voiceIdEnWorker = voiceEN

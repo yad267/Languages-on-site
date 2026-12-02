@@ -23,7 +23,13 @@ struct LearningBankView: View {
         }
     }
 
+    private var isSpain: Bool { settings.learningMode.prefersSpanishForeign }
+
     private var bank: [LearningBankEntry] {
+        if isSpain {
+            // España: one ES↔RU phrase bank (words/phrasals EN banks stay on EN tracks).
+            return LearningBankStore.spainPhrases()
+        }
         switch kind {
         case .word: return LearningBankStore.words()
         case .phrasal: return LearningBankStore.sitePhrasals()
@@ -50,12 +56,19 @@ struct LearningBankView: View {
     var body: some View {
         List {
             Section {
-                Picker("Тип", selection: $kind) {
-                    Text("Слова").tag(LibraryItemType.word)
-                    Text("Фразовые").tag(LibraryItemType.phrasal)
-                    Text("Предложения").tag(LibraryItemType.sentence)
+                if isSpain {
+                    Text("España · фразы ES↔RU (\(bank.count)). Озвучка ElevenLabs ES (LatAm).")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                } else {
+                    Picker("Тип", selection: $kind) {
+                        Text("Слова").tag(LibraryItemType.word)
+                        Text("Фразовые").tag(LibraryItemType.phrasal)
+                        Text("Предложения").tag(LibraryItemType.sentence)
+                    }
+                    .pickerStyle(.segmented)
                 }
-                .pickerStyle(.segmented)
 
                 Picker("Фильтр", selection: $filter) {
                     ForEach(KnownFilter.allCases) { f in
@@ -82,10 +95,13 @@ struct LearningBankView: View {
                 }
             }
         }
-        .navigationTitle("Учить")
+        .navigationTitle(isSpain ? "Учить · España" : "Учить")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { speaker = SpeechSpeaker(settings: settings) }
         .onDisappear { speaker?.stop() }
+        .onChange(of: settings.learningMode) { _, _ in
+            // Refresh bank when track flips On-site/Regular ↔ España.
+        }
     }
 
     private func row(_ entry: LearningBankEntry) -> some View {
@@ -136,9 +152,10 @@ struct LearningBankView: View {
     }
 
     private func ensureAudio(en: String) async {
-        await ElevenLabsTTS.shared.prefetchToDisk(text: en, lang: .en, settings: settings)
-        let params = settings.elVoiceParams(for: .en)
-        let voice = SiteVoiceLang.en.voiceId
+        let lang = settings.foreignVoiceLang
+        await ElevenLabsTTS.shared.prefetchToDisk(text: en, lang: lang, settings: settings)
+        let params = settings.elVoiceParams(for: lang)
+        let voice = lang.voiceId
         let cache = ElevenLabsAudioCache.fileURL(text: en, voice: voice, params: params)
         guard let name = LibraryAudioStore.bindFromCacheURL(cache) else { return }
         if let item = LibraryStore.find(normalizedKey: en, context: modelContext) {

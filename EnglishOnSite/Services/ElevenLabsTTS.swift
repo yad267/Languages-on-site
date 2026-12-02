@@ -6,7 +6,8 @@ enum SiteVoiceLang {
 
     var voiceId: String {
         switch self {
-        case .en, .es: return ElevenLabsConfig.voiceEN
+        case .en: return ElevenLabsConfig.voiceEN
+        case .es: return ElevenLabsConfig.voiceES
         case .ru: return ElevenLabsConfig.voiceRU
         }
     }

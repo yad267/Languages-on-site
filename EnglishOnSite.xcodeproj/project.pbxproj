@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		L9ESPPRACTBUILD01 /* SpainPhrasePracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = L9ESPPRACTFILE01 /* SpainPhrasePracticeView.swift */; };
 		C6PHRLADBUILD00007 /* TutorPhrasalLadderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6PHRLADFILE00007 /* TutorPhrasalLadderView.swift */; };
 		A08A2CEA358140AD8A75D8D2 /* CloudUserModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025B0365C7EE4468A81DC0F1 /* CloudUserModels.swift */; };
 		FC73912EE5BE40ADB10500FD /* CloudUserDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1D68560B184FC1919F9C59 /* CloudUserDataStore.swift */; };
@@ -152,6 +153,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		L9ESPPRACTFILE01 /* SpainPhrasePracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpainPhrasePracticeView.swift; sourceTree = "<group>"; };
 		L9ONJSONFILE01 /* lessons_onsite_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_onsite_sections_v1.json; sourceTree = "<group>"; };
 		L9REGJSONFILE01 /* lessons_regular_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_regular_sections_v1.json; sourceTree = "<group>"; };
 		L9ESPJSONFILE01 /* lessons_spain_sections_v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons_spain_sections_v1.json; sourceTree = "<group>"; };
@@ -400,6 +402,7 @@ G4SEARCHFILE000004 /* TutorPhrasalSearchView.swift */,
 				F111A2B3C4D5E6F708090A1B /* PhraseLoopView.swift */,
 				F115A2B3C4D5E6F708090A1B /* TutorPhrasalDetailView.swift */,
 				28810E1B112840A3829F24AD /* TranslateView.swift */,
+				L9ESPPRACTFILE01 /* SpainPhrasePracticeView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -764,7 +767,8 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				10C8AF3653444817A806B437 /* ReviewSessionView.swift in Sources */,
 				82EE3E4D3BDB4C3D9B45D318 /* SettingsView.swift in Sources */,
 				FC768F53D4014E7093A8E29F /* TranslateView.swift in Sources */,
-			);
+			
+				L9ESPPRACTBUILD01 /* SpainPhrasePracticeView.swift in Sources */,);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7F2F12D87C7441B08C484A94 /* Sources */ = {

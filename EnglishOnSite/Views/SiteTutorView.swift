@@ -19,8 +19,28 @@ struct SiteTutorView: View {
     @State private var path = NavigationPath()
 
     private var contentMode: TutorContentMode { settings.learningMode.tutorMode }
+    private var isSpain: Bool { settings.learningMode == .spain }
+
+    private var tutorHeroTitle: String {
+        if isSpain { return "España · учить ES наравне с EN" }
+        return contentMode == .site ? "Чем займёмся на объекте?" : "Обычный английский — быт, еда, поездки"
+    }
+
+    private var tutorHeroSubtitle: String {
+        if isSpain {
+            return "Фразы и уроки ES↔RU — вкладки Уроки / Мои фразы. Репетитор-AI ниже пока на EN-банках."
+        }
+        return contentMode == .site
+            ? "A1–A2 · Ireland site · задача → речь → правка"
+            : "A1–A2 · general EN · те же упражнения, другие банки"
+    }
 
     private var topicChips: [String] {
+        if isSpain {
+            return [
+                "Aeropuerto", "Hostel", "Documentos", "Comida", "Ciudad", "Farmacia",
+            ]
+        }
         switch contentMode {
         case .site:
             return [
@@ -46,13 +66,11 @@ struct SiteTutorView: View {
                             path = NavigationPath()
                         }
 
-                    Text(contentMode == .site ? "Чем займёмся на объекте?" : "Обычный английский — быт, еда, поездки")
+                    Text(tutorHeroTitle)
                         .font(.title2.weight(.bold))
                         .fixedSize(horizontal: false, vertical: true)
 
-                    Text(contentMode == .site
-                         ? "A1–A2 · Ireland site · задача → речь → правка"
-                         : "A1–A2 · general EN · те же упражнения, другие банки")
+                    Text(tutorHeroSubtitle)
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
 
