@@ -1,0 +1,198 @@
+{
+  "id": "lesson_2_1_level2_novo_stores",
+  "title_en": "Level 2 Novo — Stores run",
+  "title_ru": "Level 2 Novo — рейс на склад",
+  "tags": [
+    "site-chat",
+    "stores",
+    "fasteners",
+    "electrical",
+    "level2-novo"
+  ],
+  "scene_ru": "Живой WhatsApp Level 2 Novo (Ireland). Ребята пишут коротко, с опечатками — в уроке реплики доведены до естественного site English, смысл тот же.",
+  "your_role": "electrician",
+  "partner_role": "mate",
+  "cards": [
+    {
+      "en": "stores",
+      "ru": "склад на объекте"
+    },
+    {
+      "en": "bolts / boulons",
+      "ru": "болты (на объекте часто говорят boulons)"
+    },
+    {
+      "en": "penny washers",
+      "ru": "большие плоские шайбы"
+    },
+    {
+      "en": "nut caps",
+      "ru": "колпачки на гайки"
+    },
+    {
+      "en": "zebs",
+      "ru": "site slang: длинномер (уточнить у бригады — channel / strut)"
+    },
+    {
+      "en": "angle brackets",
+      "ru": "уголки (в чате: angel brackets)"
+    },
+    {
+      "en": "pipe clamps",
+      "ru": "хомуты на трубу / conduit"
+    },
+    {
+      "en": "galv spray",
+      "ru": "цинковый спрей (galvo spray)"
+    },
+    {
+      "en": "MEWP",
+      "ru": "подъёмник (cherry picker / scissor)"
+    },
+    {
+      "en": "SPA",
+      "ru": "допуск / подпись SPA на объекте"
+    },
+    {
+      "en": "podium ladder",
+      "ru": "помост-лестница"
+    },
+    {
+      "en": "three points of contact",
+      "ru": "три точки опоры"
+    }
+  ],
+  "lines": [
+    {
+      "en": "Heading to stores — anyone need anything?",
+      "ru": "Еду на склад — кому что надо?",
+      "role": "mate",
+      "tip_ru": "Классический site opener. Heading to… = направляюсь"
+    },
+    {
+      "en": "Yeah — M6×12 bolts, please. And six-metre zebs if they've got them.",
+      "ru": "Да — болты M6×12, пожалуйста. И шестиметровые zebs, если есть.",
+      "role": "electrician",
+      "practice": true,
+      "tip_ru": "В живом чате писали «boulons» и «6 m zebs» — смысл тот же"
+    },
+    {
+      "en": "Got it. Penny washers as well?",
+      "ru": "Понял. Шайбы penny тоже?",
+      "role": "mate"
+    },
+    {
+      "en": "Yes — six M6 penny washers. And nut caps if they're there.",
+      "ru": "Да — шесть шайб M6 penny. И колпачки на гайки, если есть.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "Anyone gone stores?",
+      "ru": "Кто-нибудь уже на складе?",
+      "role": "mate",
+      "tip_ru": "Короткий site English: gone stores = already went to stores"
+    },
+    {
+      "en": "If someone's going, grab jigsaw blades too.",
+      "ru": "Если кто-то едет — захвати ещё полотна для лобзика.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "Need two pairs of these for 25mm conduit — pipe clamps.",
+      "ru": "Нужны две пары вот таких на 25mm conduit — pipe clamps.",
+      "role": "electrician",
+      "practice": true,
+      "tip_ru": "В чате шутили nipple tassels — на объекте правильно: pipe clamps"
+    },
+    {
+      "en": "They're called pipe clamps. Code's on the bag if you see it.",
+      "ru": "Они называются pipe clamps. Код на пакете, если увидишь.",
+      "role": "mate"
+    },
+    {
+      "en": "Do we have more angle brackets?",
+      "ru": "У нас ещё есть уголки?",
+      "role": "electrician",
+      "practice": true,
+      "tip_ru": "В WhatsApp было angel brackets — произношение/опечатка; норма: angle brackets"
+    },
+    {
+      "en": "Alex has gone to stores — he'll grab some.",
+      "ru": "Алекс уже уехал на склад — захватит.",
+      "role": "mate"
+    },
+    {
+      "en": "Big tidy up before tea. Barriers, MEWPs and materials left neat — there's a walk at ten.",
+      "ru": "Крупная уборка до чая. Барьеры, подъёмники и материалы ровно — обход в десять.",
+      "role": "foreman",
+      "tip_ru": "walk = walkaround / inspection на объекте"
+    },
+    {
+      "en": "Understood. We'll leave the MEWP parked and the barriers straight.",
+      "ru": "Понял. Подъёмник поставим, барьеры выровняем.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "Please don't stand halfway up podium ladders. Gate closed — three points of contact.",
+      "ru": "Не стойте на середине podium. Калитка закрыта — три точки опоры.",
+      "role": "mate",
+      "tip_ru": "Safety reminder из чата Level 2 Novo — звучит по-британски коротко"
+    },
+    {
+      "en": "Yeah, fair enough. Gate shut, three points.",
+      "ru": "Да, справедливо. Калитка закрыта, три точки.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "Boys — sign on to the SPAs when Mick has them completed.",
+      "ru": "Парни — подпишитесь на SPA, когда Мик их закроет.",
+      "role": "mate"
+    },
+    {
+      "en": "All completed — I'll sign on now.",
+      "ru": "Всё готово — сейчас подпишусь.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "More washers and bolts, please — and ten-metre zebs if possible.",
+      "ru": "Ещё шайбы и болты, пожалуйста — и десятиметровые zebs, если можно.",
+      "role": "electrician",
+      "practice": true
+    },
+    {
+      "en": "Was that more 6m and 10m zebs? Nuts and bolts as well?",
+      "ru": "Это ещё 6m и 10m zebs? Гайки и болты тоже?",
+      "role": "mate"
+    },
+    {
+      "en": "That's it. Thanks, boss.",
+      "ru": "Именно. Спасибо.",
+      "role": "electrician",
+      "practice": true
+    }
+  ],
+  "say_today": [
+    {
+      "en": "Heading to stores — anyone need anything?",
+      "ru": "Еду на склад — кому что надо?"
+    },
+    {
+      "en": "M6×12 bolts and penny washers, please.",
+      "ru": "Болты M6×12 и шайбы penny, пожалуйста."
+    },
+    {
+      "en": "Do we have more angle brackets?",
+      "ru": "У нас ещё есть уголки?"
+    },
+    {
+      "en": "I'll sign on to the SPA now.",
+      "ru": "Сейчас подпишусь на SPA."
+    }
+  ],
+  "order": 21
+}
