@@ -222,19 +222,34 @@ final class GeminiSiteCoachService {
         guard trimmed.count >= 1 else { throw GeminiRequestError.tooShort }
 
         let user = """
-        Переведи ЦЕЛИКОМ всё сказанное/написанное для объекта Ireland (electrical/CCTV/tools/safety).
-        Не обрезай, не суммаризируй — каждое слово фразы должно попасть в en и ru.
+        Разбери фразу с объекта Ireland так, как живой человек объясняет новичку.
+        Переведи ЦЕЛИКОМ. Не обрезай смысл. Короткий site English (plant, lads, stores, MEWP) объясни по-русски простыми словами.
         source_hint: \(sourceHint.rawValue)
         text: \(trimmed)
         Ответ ТОЛЬКО JSON:
-        {"en":"...полный EN...","ru":"...полный RU...","tip_ru":"...","tag":"electrical","say_it":"...","colloquial_note_ru":null}
+        {
+          "en":"...полный EN...",
+          "ru":"...полный естественный RU...",
+          "tip_ru":"одна короткая подсказка",
+          "tag":"electrical",
+          "say_it":"...",
+          "colloquial_note_ru":null,
+          "meaning_ru":"весь смысл: что человек говорит или просит сделать, 1–3 предложения",
+          "chunks":[
+            {"en":"кусок как в фразе","ru":"по-русски","note_ru":"если слово на объекте значит не то, что в словаре — иначе пусто"}
+          ],
+          "replies":[
+            {"en":"короткий ответ, который можно сказать","ru":"перевод"}
+          ]
+        }
+        chunks: 2–8 кусков по смыслу, не каждое слово отдельно. replies: 2 короткие фразы. Без markdown.
         """
 
         let raw = try await generateJSON(
             userText: user,
             system: systemPrompt,
-            timeout: GeminiConfig.timeout,
-            maxTokens: 1024,
+            timeout: GeminiConfig.lessonTimeout,
+            maxTokens: 1400,
             temperature: 0.2,
             skipRateLimit: false
         )
@@ -253,6 +268,7 @@ final class GeminiSiteCoachService {
         case .auto: sourceIsRU = isMostlyRussian(trimmed)
         }
 
+        let breakdown = parseSiteBreakdown(raw)
         if sourceIsRU {
             return TranslationResult(
                 sourceText: trimmed,
@@ -262,7 +278,8 @@ final class GeminiSiteCoachService {
                 tipRu: analysis.tipRu,
                 tag: analysis.tag,
                 fallbackSpokenRU: nil,
-                viaGemini: true
+                viaGemini: true,
+                breakdown: breakdown
             )
         }
         return TranslationResult(
@@ -273,7 +290,8 @@ final class GeminiSiteCoachService {
             tipRu: analysis.tipRu,
             tag: analysis.tag,
             fallbackSpokenRU: nil,
-            viaGemini: true
+            viaGemini: true,
+            breakdown: breakdown
         )
     }
 
@@ -821,18 +839,27 @@ final class GeminiSiteCoachService {
           "key_fields":["поле1","поле2"],
           "site_tip_en":"одна фраза как сказать на объекте",
           "site_tip_ru":"перевод tip",
+          "parts":[
+            {"en":"Angle","ru":"угол","note_ru":""},
+            {"en":"bracket","ru":"крепление / скоба","note_ru":"L-bracket — потому что похож на L"}
+          ],
+          "ask_lines":[
+            {"en":"Do we have more angle brackets?","ru":"У нас есть ещё такие уголки?"},
+            {"en":"Where are the angle brackets?","ru":"Где уголки?"}
+          ],
           "unclear":false,
           "en":"то же что name_en или site_tip_en",
           "ru":"то же что name_ru",
           "tip_ru":"site_tip_ru",
           "tag":"tools"
         }
+        parts: слова из названия, как на объекте. ask_lines: 2 короткие фразы, которые можно сказать ребятам.
         """
         let raw = try await generateJSON(
             userText: user,
             system: system,
-            timeout: GeminiConfig.timeout,
-            maxTokens: 1024,
+            timeout: GeminiConfig.lessonTimeout,
+            maxTokens: 1400,
             temperature: 0.2,
             skipRateLimit: false,
             imageJPEG: imageJPEG
@@ -913,8 +940,42 @@ final class GeminiSiteCoachService {
             keyFields: fields,
             siteTipEN: str("site_tip_en").isEmpty ? str("say_it") : str("site_tip_en"),
             siteTipRU: str("site_tip_ru").isEmpty ? str("tip_ru") : str("site_tip_ru"),
-            unclear: unclear
+            unclear: unclear,
+            parts: parseGlossChunks(obj["parts"]),
+            askLines: parseReplyLines(obj["ask_lines"] ?? obj["askLines"])
         )
+    }
+
+    private func parseSiteBreakdown(_ raw: String) -> SiteChatBreakdown? {
+        guard let obj = decodeLooseJSON(raw) else { return nil }
+        let meaning = ((obj["meaning_ru"] as? String) ?? (obj["meaningRu"] as? String) ?? "")
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        let chunks = parseGlossChunks(obj["chunks"])
+        let replies = parseReplyLines(obj["replies"])
+        let breakdown = SiteChatBreakdown(meaningRu: meaning, chunks: chunks, replies: replies)
+        return breakdown.isEmpty ? nil : breakdown
+    }
+
+    private func parseGlossChunks(_ raw: Any?) -> [SiteGlossChunk] {
+        guard let arr = raw as? [[String: Any]] else { return [] }
+        return arr.compactMap { item in
+            let en = ((item["en"] as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            let ru = ((item["ru"] as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            let note = ((item["note_ru"] as? String) ?? (item["noteRu"] as? String) ?? "")
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !en.isEmpty || !ru.isEmpty else { return nil }
+            return SiteGlossChunk(en: en, ru: ru, noteRu: note)
+        }
+    }
+
+    private func parseReplyLines(_ raw: Any?) -> [SiteReplyLine] {
+        guard let arr = raw as? [[String: Any]] else { return [] }
+        return arr.compactMap { item in
+            let en = ((item["en"] as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            let ru = ((item["ru"] as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !en.isEmpty else { return nil }
+            return SiteReplyLine(en: en, ru: ru)
+        }
     }
 
     private func extractOCR(from raw: String) -> String? {
