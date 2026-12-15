@@ -2,7 +2,7 @@ import SwiftUI
 
 /// B14: root tab «Фразовые» — site|general + search / pairs / speak in one tap.
 struct PhrasalHubView: View {
-    @State private var contentMode: TutorContentMode = .site
+    @Binding var contentMode: TutorContentMode
 
     var body: some View {
         NavigationStack {
