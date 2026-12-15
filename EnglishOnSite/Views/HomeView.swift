@@ -47,9 +47,7 @@ struct HomeView: View {
             }
 
             Section {
-                NavigationLink {
-                    TranslateView()
-                } label: {
+                NavigationLink(value: LessonsRoute.translate) {
                     Label("Перевод", systemImage: "character.book.closed")
                         .font(.headline)
                         .padding(.vertical, 8)
