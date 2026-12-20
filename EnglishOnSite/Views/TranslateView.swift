@@ -340,6 +340,14 @@ struct TranslateView: View {
                     .foregroundStyle(.secondary)
             }
 
+            if !p.parts.isEmpty {
+                Divider()
+                Text("По словам").font(.caption.weight(.bold)).foregroundStyle(.secondary)
+                ForEach(p.parts) { part in
+                    glossRow(part)
+                }
+            }
+
             if !p.siteTipEN.isEmpty || !p.siteTipRU.isEmpty {
                 Divider()
                 Text("На объекте").font(.caption.weight(.bold)).foregroundStyle(.secondary)
@@ -348,6 +356,14 @@ struct TranslateView: View {
                 }
                 if !p.siteTipRU.isEmpty {
                     Text(p.siteTipRU).font(.subheadline).foregroundStyle(.secondary)
+                }
+            }
+
+            if !p.askLines.isEmpty {
+                Divider()
+                Text("Спросить у ребят").font(.caption.weight(.bold)).foregroundStyle(.secondary)
+                ForEach(p.askLines) { line in
+                    replyRow(line)
                 }
             }
 
@@ -397,11 +413,46 @@ struct TranslateView: View {
                 .textSelection(.enabled)
                 .fixedSize(horizontal: false, vertical: true)
 
-            if !r.tipRu.isEmpty, settings.showTips {
+            if let breakdown = r.breakdown, !breakdown.isEmpty {
+                if !breakdown.chunks.isEmpty {
+                    Divider()
+                    Text("По словам")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(.secondary)
+                        .textCase(.uppercase)
+                    ForEach(breakdown.chunks) { chunk in
+                        glossRow(chunk)
+                    }
+                }
+                if !breakdown.meaningRu.isEmpty {
+                    Divider()
+                    Text("Весь смысл")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(.secondary)
+                        .textCase(.uppercase)
+                    Text(breakdown.meaningRu)
+                        .font(.body)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                if !breakdown.replies.isEmpty {
+                    Divider()
+                    Text("Можно ответить")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(.secondary)
+                        .textCase(.uppercase)
+                    ForEach(breakdown.replies) { line in
+                        replyRow(line)
+                    }
+                }
+            } else if !r.tipRu.isEmpty, settings.showTips {
                 Text(r.tipRu)
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
+            } else if !r.viaGemini {
+                Text("Разбор по словам — когда включён Gemini в Настройках.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
             }
 
             Button {
@@ -425,6 +476,48 @@ struct TranslateView: View {
     }
 
     // MARK: - Actions
+
+    private func glossRow(_ chunk: SiteGlossChunk) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(chunk.en.isEmpty ? "—" : chunk.en)
+                .font(.body.weight(.semibold))
+                .textSelection(.enabled)
+            if !chunk.ru.isEmpty {
+                Text(chunk.ru)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .textSelection(.enabled)
+            }
+            if !chunk.noteRu.isEmpty {
+                Text(chunk.noteRu)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func replyRow(_ line: SiteReplyLine) -> some View {
+        Button {
+            speaker?.updateSettings(settings)
+            speaker?.speakEN(line.en) { note = speaker?.statusNote ?? "" }
+        } label: {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(line.en)
+                    .font(.body.weight(.semibold))
+                    .multilineTextAlignment(.leading)
+                if !line.ru.isEmpty {
+                    Text(line.ru)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.leading)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .buttonStyle(.plain)
+    }
 
     private func clearPhoto() {
         photoData = nil
@@ -543,16 +636,10 @@ struct TranslateView: View {
             return
         }
 
-        let offline = TranslationService.translateOffline(recognized: text)
-        if offline.matched {
-            result = offline
-            badge = .offline
-            return
-        }
         note = settings.geminiEnabledAndReady
-            ? "Офлайн не нашёл — спрашиваю Gemini…"
+            ? "Разбираю по словам…"
             : (settings.useGemini ? "Нет ключа Gemini" : "Gemini выключен")
-        let cloud = await TranslationService.translate(recognized: text, settings: settings)
+        let cloud = await TranslationService.translateForBreakdown(recognized: text, settings: settings)
         let empty = cloud.sourceText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             && cloud.translatedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         if empty {
