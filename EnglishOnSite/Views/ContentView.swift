@@ -102,6 +102,9 @@ struct ContentView: View {
         }
         .onChange(of: selectedTab) { _, _ in
             NavChrome.dismissKeyboard()
+            // Tab trees stay alive, so a lesson must not keep talking on another tab.
+            PhoneLessonRelay.shared.player?.stop()
+            ElevenLabsTTS.shared.stop()
         }
         #if DEBUG
         .onAppear {
