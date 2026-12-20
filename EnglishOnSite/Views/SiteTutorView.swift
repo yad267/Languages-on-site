@@ -13,8 +13,8 @@ struct SiteTutorView: View {
         case roleplay
     }
 
-    @State private var path = NavigationPath()
-    @State private var contentMode: TutorContentMode = .site
+    @Binding var path: NavigationPath
+    @Binding var contentMode: TutorContentMode
 
     private var topicChips: [String] {
         switch contentMode {

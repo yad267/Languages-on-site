@@ -1,5 +1,33 @@
 import Foundation
 
+/// One gloss in a site-chat breakdown (Meta-style «по словам»).
+struct SiteGlossChunk: Equatable, Identifiable {
+    var id: String { "\(en)|\(ru)" }
+    var en: String
+    var ru: String
+    var noteRu: String
+}
+
+/// A line the learner can say back on site.
+struct SiteReplyLine: Equatable, Identifiable {
+    var id: String { en }
+    var en: String
+    var ru: String
+}
+
+/// Live breakdown of a site message: meaning, chunks, reply lines.
+struct SiteChatBreakdown: Equatable {
+    var meaningRu: String
+    var chunks: [SiteGlossChunk]
+    var replies: [SiteReplyLine]
+
+    var isEmpty: Bool {
+        meaningRu.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            && chunks.isEmpty
+            && replies.isEmpty
+    }
+}
+
 struct TranslationResult {
     let sourceText: String
     let translatedText: String
@@ -13,6 +41,8 @@ struct TranslationResult {
     var geminiErrorRU: String? = nil
     /// Photo pipeline (§2): what is on the snapshot.
     var photo: PhotoIdentifyResult? = nil
+    /// Word / chunk breakdown + what the line asks you to do.
+    var breakdown: SiteChatBreakdown? = nil
 }
 
 /// Structured site-photo ID: object first, then OCR/translate.
@@ -31,6 +61,10 @@ struct PhotoIdentifyResult: Equatable {
     var siteTipEN: String
     var siteTipRU: String
     var unclear: Bool
+    /// Name split the way people say it on site: Angle — угол, Bracket — крепление.
+    var parts: [SiteGlossChunk] = []
+    /// Questions to ask the lads, e.g. Do we have more angle brackets?
+    var askLines: [SiteReplyLine] = []
 
     var listenEN: String {
         let tip = siteTipEN.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -116,6 +150,53 @@ enum TranslationService {
 
         let offline = translateOffline(recognized: recognized)
         if offline.matched { return offline }
+
+        guard settings.geminiEnabledAndReady else {
+            var o = offline
+            if settings.useGemini && !settings.hasGeminiKey {
+                o.geminiErrorRU = "Нет ключа Gemini в Настройках"
+            } else if !settings.useGemini {
+                o.geminiErrorRU = "Включи Gemini в Настройках"
+            }
+            return o
+        }
+
+        let hint: TranslateSourceHint = kind == .russian ? .ru : .en
+        do {
+            return try await GeminiSiteCoachService.shared.translateThrowing(
+                text: recognized,
+                sourceHint: hint
+            )
+        } catch let e as GeminiRequestError {
+            var o = offline
+            o.geminiErrorRU = e.shortRU
+            return o
+        } catch {
+            var o = offline
+            o.geminiErrorRU = "Нет сети / таймаут Gemini"
+            return o
+        }
+    }
+
+    /// Translator screen: site breakdown even when the offline bank already has a short hit.
+    /// Watch / other callers keep `translate` (bank first, no extra Gemini).
+    static func translateForBreakdown(recognized: String, settings: AppSettings) async -> TranslationResult {
+        let kind = LanguageDetect.classify(recognized)
+        if kind == .garbage || kind == .empty {
+            return TranslationResult(
+                sourceText: recognized,
+                translatedText: "",
+                sourceIsRussian: false,
+                matched: false,
+                tipRu: "",
+                tag: .other,
+                fallbackSpokenRU: nil,
+                viaGemini: false,
+                geminiErrorRU: "Не расслышал — скажи ещё раз"
+            )
+        }
+
+        let offline = translateOffline(recognized: recognized)
 
         guard settings.geminiEnabledAndReady else {
             var o = offline
