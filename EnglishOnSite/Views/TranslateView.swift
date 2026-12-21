@@ -44,6 +44,7 @@ struct TranslateView: View {
                     micReviewCard
                 }
                 translateButton
+                askButton
                 if !note.isEmpty {
                     Text(note)
                         .font(.footnote.weight(.semibold))
@@ -395,6 +396,17 @@ struct TranslateView: View {
         }
         .buttonStyle(.borderedProminent)
         .disabled(isWorking || isListening)
+    }
+
+    private var askButton: some View {
+        NavigationLink {
+            AskView()
+        } label: {
+            Text("Спросить")
+                .font(.system(size: 20, weight: .bold))
+                .frame(maxWidth: .infinity, minHeight: 52)
+        }
+        .buttonStyle(.bordered)
     }
 
     @ToolbarContentBuilder

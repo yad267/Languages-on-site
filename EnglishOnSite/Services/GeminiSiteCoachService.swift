@@ -1058,6 +1058,64 @@ final class GeminiSiteCoachService {
         )
     }
 
+    /// Ask in Russian: what is this, what is it called in English, how to say it.
+    func askEnglish(question: String, imageJPEG: Data?) async throws -> AskEnglishAnswer {
+        let q = question.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !q.isEmpty || imageJPEG != nil else { throw GeminiRequestError.tooShort }
+        let system = """
+        You help a Russian speaker on an Ireland building site learn English.
+        Answer ONLY the question. Say what the thing is, the English name, and one short English line they can say.
+        If a photo is attached, identify the object first.
+        If you are not sure, set unclear=true and say so in Russian. Do not guess a name.
+        Output ONLY JSON. No markdown.
+        """
+        let user = """
+        Вопрос по-русски: \(q.isEmpty ? "Что это и как это называется по-английски?" : q)
+        \(imageJPEG == nil ? "Фото нет." : "К вопросу приложено фото.")
+        Ответ ТОЛЬКО JSON:
+        {
+          "what_ru":"что это, коротко по-русски",
+          "name_en":"английское название",
+          "say_en":"короткая фраза, которую можно сказать",
+          "note_ru":"одна короткая подсказка или пусто",
+          "unclear":false
+        }
+        """
+        let raw = try await generateJSON(
+            userText: user,
+            system: system,
+            timeout: GeminiConfig.timeout,
+            maxTokens: 700,
+            temperature: 0.2,
+            skipRateLimit: false,
+            imageJPEG: imageJPEG
+        )
+        guard let data = raw.data(using: .utf8),
+              let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
+            throw GeminiRequestError.badJSON
+        }
+        func str(_ key: String) -> String {
+            (obj[key] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+        }
+        let unclear: Bool = {
+            if let b = obj["unclear"] as? Bool { return b }
+            if let n = obj["unclear"] as? NSNumber { return n.boolValue }
+            return false
+        }()
+        let what = str("what_ru")
+        let name = str("name_en")
+        if what.isEmpty && name.isEmpty {
+            throw GeminiRequestError.badJSON
+        }
+        return AskEnglishAnswer(
+            whatRu: what,
+            nameEn: name,
+            sayEn: str("say_en"),
+            noteRu: str("note_ru"),
+            unclear: unclear
+        )
+    }
+
     private func extractOCR(from raw: String) -> String? {
         guard let data = raw.data(using: .utf8),
               let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],

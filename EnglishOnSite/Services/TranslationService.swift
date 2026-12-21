@@ -15,6 +15,15 @@ struct TranslationResult {
     var photo: PhotoIdentifyResult? = nil
 }
 
+/// Answer to «Спросить»: what it is and what it is called in English.
+struct AskEnglishAnswer: Equatable {
+    var whatRu: String
+    var nameEn: String
+    var sayEn: String
+    var noteRu: String
+    var unclear: Bool
+}
+
 /// Structured site-photo ID: object first, then OCR/translate.
 struct PhotoIdentifyResult: Equatable {
     var nameEN: String
