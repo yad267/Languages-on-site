@@ -136,13 +136,12 @@ struct TutorPhrasalLadderView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                Text("Лесенка phrasal · от пропуска к своему предложению")
+                Text("Выбери phrasal. Верно — перевод сразу здесь.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
 
                 verbChips
                 pageChips
-                stagePicker
 
                 if pageItems.isEmpty {
                     Text("Нет phrasal в этой группе")
@@ -150,7 +149,7 @@ struct TutorPhrasalLadderView: View {
                     Button("Обновить") { reloadPool(resetPage: true) }
                         .buttonStyle(.borderedProminent)
                 } else if let p = current {
-                    Text(stage.hint)
+                    Text("Вставь phrasal в предложение — выбери из списка")
                         .font(.caption.weight(.semibold))
                         .foregroundStyle(.secondary)
 
@@ -312,8 +311,6 @@ struct TutorPhrasalLadderView: View {
 
     @ViewBuilder
     private func stageBody(_ p: PhrasalEntry) -> some View {
-        switch stage {
-        case .gap:
             tappablePhrase(passed ? targetSentence : gapSentence, speakText: passed ? targetSentence : gapSentence)
             if passed {
                 sentenceTranslationCard
@@ -349,98 +346,6 @@ struct TutorPhrasalLadderView: View {
             Text("Выбрать — ответ. Неверно — жми другой вариант. Верно — перевод сразу здесь.")
                 .font(.caption2)
                 .foregroundStyle(.tertiary)
-
-        case .translate:
-            Text("По-русски · переведи на EN")
-                .font(.caption.weight(.bold))
-                .foregroundStyle(.secondary)
-                .textCase(.uppercase)
-
-            // Always show the short meaning so the learner knows what the phrasal means.
-            if !meaningRu.isEmpty {
-                Button {
-                    speak(meaningRu)
-                } label: {
-                    HStack(alignment: .firstTextBaseline, spacing: 8) {
-                        Text("Значение")
-                            .font(.caption.weight(.bold))
-                            .foregroundStyle(.secondary)
-                        Text(meaningRu)
-                            .font(.title3.weight(.semibold))
-                            .foregroundStyle(.primary)
-                            .multilineTextAlignment(.leading)
-                        Spacer(minLength: 0)
-                        Image(systemName: "speaker.wave.2.fill")
-                            .foregroundStyle(Color.accentColor)
-                    }
-                    .padding(12)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(
-                        RoundedRectangle(cornerRadius: 12, style: .continuous)
-                            .fill(Color(.tertiarySystemBackground))
-                    )
-                }
-                .buttonStyle(.plain)
-            }
-
-            tappablePhrase(russianPrompt(for: p), speakText: russianPrompt(for: p))
-
-            Text("Нужен phrasal: \(p.en)")
-                .font(.subheadline.weight(.semibold))
-            Button {
-                speak(p.en)
-            } label: {
-                Label(p.en, systemImage: "speaker.wave.2.fill")
-            }
-            .buttonStyle(.bordered)
-
-            // Do not reveal the EN example until after a pass (it is the answer).
-            if passed {
-                Text("Образец EN: \(targetSentence)")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-            }
-
-            TextField("EN предложение", text: $typed, axis: .vertical)
-                .lineLimit(2...4)
-                .textFieldStyle(.roundedBorder)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .disabled(passed)
-                .submitLabel(.done)
-                .onSubmit { NavChrome.dismissKeyboard(); checkTranslate(for: p) }
-
-        case .produce:
-            Text("Глагол / phrasal")
-                .font(.caption.weight(.bold))
-                .foregroundStyle(.secondary)
-                .textCase(.uppercase)
-            Button {
-                speak(p.en)
-            } label: {
-                Text(p.en)
-                    .font(.system(size: 28, weight: .bold))
-                    .frame(maxWidth: .infinity, alignment: .leading)
-            }
-            .buttonStyle(.plain)
-            Button {
-                speak(p.ru)
-            } label: {
-                Text(p.ru)
-                    .font(.title3)
-                    .foregroundStyle(.secondary)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-            }
-            .buttonStyle(.plain)
-            TextField("Своё EN предложение с «\(p.en)»", text: $typed, axis: .vertical)
-                .lineLimit(2...5)
-                .textFieldStyle(.roundedBorder)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .disabled(passed)
-                .submitLabel(.done)
-                .onSubmit { NavChrome.dismissKeyboard(); checkProduce(for: p) }
-        }
     }
 
     private var sentenceTranslationCard: some View {
@@ -465,9 +370,7 @@ struct TutorPhrasalLadderView: View {
     /// Translation of the completed sentence, shown on this same screen after a correct choice.
     private var sentenceRu: String {
         guard let p = current else { return "" }
-        let ex = p.exampleRu.trimmingCharacters(in: .whitespacesAndNewlines)
-        if !ex.isEmpty { return ex }
-        return p.ru.trimmingCharacters(in: .whitespacesAndNewlines)
+        return p.exampleRu.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     private func tappablePhrase(_ display: String, speakText: String) -> some View {
@@ -510,31 +413,13 @@ struct TutorPhrasalLadderView: View {
 
     private func hearTexts(for p: PhrasalEntry) -> [String] {
         var out: [String] = []
-        switch stage {
-        case .gap:
-            if passed {
-                let ex = targetSentence.trimmingCharacters(in: .whitespacesAndNewlines)
-                if !ex.isEmpty { out.append(ex) }
-                let ru = sentenceRu
-                if !ru.isEmpty { out.append(ru) }
-            } else {
-                out.append(gapSentence)
-            }
-        case .translate:
-            // RU first — never spoil with the EN example before pass.
-            let prompt = russianPrompt(for: p)
-            if !prompt.isEmpty { out.append(prompt) }
-            let gloss = p.ru.trimmingCharacters(in: .whitespacesAndNewlines)
-            if !gloss.isEmpty, gloss.lowercased() != prompt.lowercased() { out.append(gloss) }
-            out.append(p.en)
-            if passed {
-                let ex = targetSentence.trimmingCharacters(in: .whitespacesAndNewlines)
-                if !ex.isEmpty, ex.lowercased() != p.en.lowercased() { out.append(ex) }
-            }
-        case .produce:
-            out.append(p.en)
-            let gloss = p.ru.trimmingCharacters(in: .whitespacesAndNewlines)
-            if !gloss.isEmpty { out.append(gloss) }
+        if passed {
+            let ex = targetSentence.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !ex.isEmpty { out.append(ex) }
+            let ru = sentenceRu
+            if !ru.isEmpty { out.append(ru) }
+        } else {
+            out.append(gapSentence)
         }
         if !typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             out.append(typed.trimmingCharacters(in: .whitespacesAndNewlines))
@@ -545,17 +430,6 @@ struct TutorPhrasalLadderView: View {
 
     private var actionRow: some View {
         HStack(spacing: 10) {
-            if stage == .gap {
-                // choice buttons already check
-            } else {
-                Button("Проверить") {
-                    guard let p = current else { return }
-                    if stage == .translate { checkTranslate(for: p) }
-                    else { checkProduce(for: p) }
-                }
-                .buttonStyle(.borderedProminent)
-                .disabled(passed || typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-            }
             if passed {
                 Button(itemIndex + 1 >= pageItems.count ? "Стр. дальше / снова" : "Дальше") {
                     advanceAfterPass()
@@ -607,9 +481,6 @@ struct TutorPhrasalLadderView: View {
 
     private func registerSuccess() {
         stageStreak += 1
-        if stageStreak >= streakToAdvance, let next = Stage(rawValue: stage.rawValue + 1) {
-            stageUnlocks.insert(next)
-        }
     }
 
     private func advanceAfterPass() {
@@ -617,11 +488,6 @@ struct TutorPhrasalLadderView: View {
             itemIndex += 1
             resetItemState()
             return
-        }
-        // End of page: wrap or bump stage if unlocked
-        if stageStreak >= streakToAdvance, let next = Stage(rawValue: stage.rawValue + 1), stageUnlocks.contains(next) {
-            stage = next
-            stageStreak = 0
         }
         itemIndex = 0
         pageItems.shuffle()
