@@ -6,6 +6,8 @@ struct TranslationResult {
     let sourceIsRussian: Bool
     let matched: Bool
     let tipRu: String
+    /// Light game-style note: why this English, not another.
+    var explainRu: String = ""
     let tag: LibraryTag
     let fallbackSpokenRU: String?
     var viaGemini: Bool = false
@@ -13,6 +15,16 @@ struct TranslationResult {
     var geminiErrorRU: String? = nil
     /// Photo pipeline (§2): what is on the snapshot.
     var photo: PhotoIdentifyResult? = nil
+}
+
+/// Answer to «Спросить»: what it is and what it is called in English.
+struct AskEnglishAnswer: Equatable {
+    var whatRu: String
+    var nameEn: String
+    var sayEn: String
+    var noteRu: String
+    var explainRu: String
+    var unclear: Bool
 }
 
 /// Structured site-photo ID: object first, then OCR/translate.

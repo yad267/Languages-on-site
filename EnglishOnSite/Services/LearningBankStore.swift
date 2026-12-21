@@ -37,7 +37,10 @@ enum LearningBankStore {
     }
 
     static func sitePhrasals() -> [LearningBankEntry] {
-        load(resource: "learning_phrasals_site_v1", type: .phrasal) { row in
+        let saved = AskSaveStore.phrasals().map { p in
+            LearningBankEntry(en: p.en, ru: p.ru, example: p.exampleEn, meta: "спросил", type: .phrasal)
+        }
+        return saved + load(resource: "learning_phrasals_site_v1", type: .phrasal) { row in
             LearningBankEntry(
                 en: row.en,
                 ru: row.ru ?? "",
@@ -49,7 +52,16 @@ enum LearningBankStore {
     }
 
     static func sentences() -> [LearningBankEntry] {
-        load(resource: "learning_sentences_v1", type: .sentence) { row in
+        let saved = AskSaveStore.sentences().map { p in
+            LearningBankEntry(
+                en: p.exampleEn.isEmpty ? p.en : p.exampleEn,
+                ru: p.exampleRu.isEmpty ? p.ru : p.exampleRu,
+                example: "",
+                meta: "спросил",
+                type: .sentence
+            )
+        }
+        return saved + load(resource: "learning_sentences_v1", type: .sentence) { row in
             LearningBankEntry(
                 en: row.en,
                 ru: row.ru ?? "",
