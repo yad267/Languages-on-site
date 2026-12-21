@@ -7,7 +7,7 @@
   },
   {
     "en": "La cinta número tres, a la derecha.",
-    "ru": "Лента номер три, направо.",
+    "ru": "Лента номер три, справа.",
     "tag": "airport",
     "tip_ru": ""
   },
@@ -85,19 +85,19 @@
   },
   {
     "en": "Perfecto. ¿Quiere cobertura completa?",
-    "ru": "Отлично. Нужна полная страховка?",
+    "ru": "Отлично. Нужно полное покрытие?",
     "tag": "airport",
-    "tip_ru": "cobertura = страховка/покрытие"
+    "tip_ru": "cobertura = покрытие"
   },
   {
     "en": "Sí, la cobertura completa, por favor.",
-    "ru": "Да, полную страховку, пожалуйста.",
+    "ru": "Да, полное покрытие, пожалуйста.",
     "tag": "airport",
     "tip_ru": ""
   },
   {
     "en": "El coche está en la zona B. Le acompaño con las llaves.",
-    "ru": "Машина в зоне B. Пройдём с ключами.",
+    "ru": "Машина в зоне B. Я провожу вас с ключами.",
     "tag": "airport",
     "tip_ru": ""
   },
@@ -151,7 +151,7 @@
   },
   {
     "en": "De acuerdo. ¿Va con maletas?",
-    "ru": "Хорошо. С чемоданами?",
+    "ru": "Хорошо. Вы с чемоданами?",
     "tag": "airport",
     "tip_ru": ""
   },
@@ -163,9 +163,9 @@
   },
   {
     "en": "Suba. ¿Prefiere autopista?",
-    "ru": "Садитесь. По трассе?",
+    "ru": "Садитесь. Предпочитаете автомагистраль?",
     "tag": "airport",
-    "tip_ru": "autopista = платная трасса"
+    "tip_ru": "autopista = автомагистраль"
   },
   {
     "en": "La más rápida, da igual.",
@@ -193,7 +193,7 @@
   },
   {
     "en": "¿Me deja el pasaporte un momento?",
-    "ru": "Оставите паспорт на минуту?",
+    "ru": "Дадите паспорт на минуту?",
     "tag": "hostel",
     "tip_ru": ""
   },
@@ -379,7 +379,7 @@
   },
   {
     "en": "Perdone, ¿me puede dar una copia sellada?",
-    "ru": "Извините, можете дать заверенную копию?",
+    "ru": "Извините, можете дать копию с печатью?",
     "tag": "documents",
     "tip_ru": "copia sellada = с печатью"
   },
@@ -559,7 +559,7 @@
   },
   {
     "en": "Siga todo recto dos manzanas y gire a la izquierda.",
-    "ru": "Прямо две квартала и налево.",
+    "ru": "Идите прямо два квартала и поверните налево.",
     "tag": "city",
     "tip_ru": "manzana = квартал"
   },
@@ -673,7 +673,7 @@
   },
   {
     "en": "Solo dolor. También un poco de estómago.",
-    "ru": "Только боль. И немного желудок.",
+    "ru": "Только боль. И немного болит желудок.",
     "tag": "help",
     "tip_ru": ""
   },
@@ -763,7 +763,7 @@
   },
   {
     "en": "Wifi, por favor. ¿El número de emergencias?",
-    "ru": "Вайфай, пожалуйста. Номер экстренных?",
+    "ru": "Вайфай, пожалуйста. Номер экстренной службы?",
     "tag": "help",
     "tip_ru": ""
   },
@@ -787,7 +787,7 @@
   },
   {
     "en": "¿El número de emergencias?",
-    "ru": "Номер экстренных?",
+    "ru": "Номер экстренной службы?",
     "tag": "help",
     "tip_ru": ""
   },

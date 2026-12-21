@@ -93,7 +93,7 @@
         },
         {
           "en": "La cinta número tres, a la derecha.",
-          "ru": "Лента номер три, направо.",
+          "ru": "Лента номер три, справа.",
           "role": "staff",
           "tip_ru": null,
           "practice": false
@@ -196,21 +196,21 @@
         },
         {
           "en": "Perfecto. ¿Quiere cobertura completa?",
-          "ru": "Отлично. Нужна полная страховка?",
+          "ru": "Отлично. Нужно полное покрытие?",
           "role": "agent",
-          "tip_ru": "cobertura = страховка/покрытие",
+          "tip_ru": "cobertura = покрытие",
           "practice": false
         },
         {
           "en": "Sí, la cobertura completa, por favor.",
-          "ru": "Да, полную страховку, пожалуйста.",
+          "ru": "Да, полное покрытие, пожалуйста.",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "El coche está en la zona B. Le acompaño con las llaves.",
-          "ru": "Машина в зоне B. Пройдём с ключами.",
+          "ru": "Машина в зоне B. Я провожу вас с ключами.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -285,7 +285,7 @@
         },
         {
           "en": "De acuerdo. ¿Va con maletas?",
-          "ru": "Хорошо. С чемоданами?",
+          "ru": "Хорошо. Вы с чемоданами?",
           "role": "driver",
           "tip_ru": null,
           "practice": false
@@ -299,9 +299,9 @@
         },
         {
           "en": "Suba. ¿Prefiere autopista?",
-          "ru": "Садитесь. По трассе?",
+          "ru": "Садитесь. Предпочитаете автомагистраль?",
           "role": "driver",
-          "tip_ru": "autopista = платная трасса",
+          "tip_ru": "autopista = автомагистраль",
           "practice": false
         },
         {
@@ -359,7 +359,7 @@
         },
         {
           "en": "¿Me deja el pasaporte un momento?",
-          "ru": "Оставите паспорт на минуту?",
+          "ru": "Дадите паспорт на минуту?",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -616,7 +616,7 @@
       "lines": [
         {
           "en": "Perdone, ¿me puede dar una copia sellada?",
-          "ru": "Извините, можете дать заверенную копию?",
+          "ru": "Извините, можете дать копию с печатью?",
           "role": "traveler",
           "tip_ru": "copia sellada = с печатью",
           "practice": true
@@ -887,7 +887,7 @@
         },
         {
           "en": "Siga todo recto dos manzanas y gire a la izquierda.",
-          "ru": "Прямо две квартала и налево.",
+          "ru": "Идите прямо два квартала и поверните налево.",
           "role": "local",
           "tip_ru": "manzana = квартал",
           "practice": false
@@ -1072,7 +1072,7 @@
         },
         {
           "en": "Solo dolor. También un poco de estómago.",
-          "ru": "Только боль. И немного желудок.",
+          "ru": "Только боль. И немного болит желудок.",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
@@ -1188,7 +1188,7 @@
         },
         {
           "en": "Wifi, por favor. ¿El número de emergencias?",
-          "ru": "Вайфай, пожалуйста. Номер экстренных?",
+          "ru": "Вайфай, пожалуйста. Номер экстренной службы?",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
@@ -1212,7 +1212,7 @@
         },
         {
           "en": "¿El número de emergencias?",
-          "ru": "Номер экстренных?"
+          "ru": "Номер экстренной службы?"
         }
       ],
       "created_by": "pack_spain",

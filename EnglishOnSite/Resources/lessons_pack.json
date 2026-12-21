@@ -125,7 +125,7 @@
         },
         {
           "en": "Who is the first aider?",
-          "ru": "Кто отвечает за первую помощь?",
+          "ru": "Кто дежурный по первой помощи?",
           "role": "electrician",
           "practice": true
         },
@@ -185,7 +185,7 @@
         },
         {
           "en": "Hard hat, hi-vis, and safety boots?",
-          "ru": "Каска, жилет и защитные ботинки?",
+          "ru": "Каска, сигнальный жилет и защитные ботинки?",
           "role": "electrician",
           "practice": true,
           "tip_ru": "hi-vis = high-visibility vest"
@@ -235,11 +235,11 @@
       "cards": [
         {
           "en": "cable tray",
-          "ru": "лоток для кабеля (tray)"
+          "ru": "кабельный лоток"
         },
         {
           "en": "cable basket",
-          "ru": "корзина / сетчатый лоток (basket)"
+          "ru": "сетчатый кабельный лоток"
         },
         {
           "en": "containment",
@@ -253,24 +253,24 @@
       "lines": [
         {
           "en": "We need cable tray to the plant room.",
-          "ru": "Нужен tray до щитовой.",
+          "ru": "Нужен кабельный лоток до технического помещения.",
           "role": "foreman",
-          "tip_ru": "plant room = щитовая / техпомещение"
+          "tip_ru": "plant room = техническое помещение"
         },
         {
           "en": "Basket or tray?",
-          "ru": "Basket или tray?",
+          "ru": "Сетчатый лоток или кабельный лоток?",
           "role": "electrician",
           "practice": true
         },
         {
           "en": "Tray on the main run. Basket for the short drop.",
-          "ru": "Tray на основной трассе. Basket на короткий спуск.",
+          "ru": "Кабельный лоток на основной трассе. Сетчатый лоток на короткий спуск.",
           "role": "foreman"
         },
         {
           "en": "How many metres of tray?",
-          "ru": "Сколько метров tray?",
+          "ru": "Сколько метров кабельного лотка?",
           "role": "electrician",
           "practice": true
         },
@@ -283,11 +283,11 @@
       "say_today": [
         {
           "en": "Do we need basket or tray here?",
-          "ru": "Нам нужен basket или tray здесь?"
+          "ru": "Нам здесь нужен сетчатый лоток или кабельный лоток?"
         },
         {
           "en": "How many metres of tray?",
-          "ru": "Сколько метров tray?"
+          "ru": "Сколько метров кабельного лотка?"
         }
       ]
     },
@@ -306,7 +306,7 @@
       "cards": [
         {
           "en": "trunking",
-          "ru": "кабель-канал / короб (trunking)"
+          "ru": "кабельный короб"
         },
         {
           "en": "lid",
@@ -324,7 +324,7 @@
       "lines": [
         {
           "en": "Run trunking along this wall.",
-          "ru": "Веди trunking вдоль этой стены.",
+          "ru": "Проложи кабельный короб вдоль этой стены.",
           "role": "foreman"
         },
         {
@@ -395,7 +395,7 @@
       "lines": [
         {
           "en": "Hang the tray on Unistrut.",
-          "ru": "Подвесь tray на Unistrut.",
+          "ru": "Подвесь кабельный лоток на Unistrut.",
           "role": "foreman"
         },
         {
@@ -417,7 +417,7 @@
         },
         {
           "en": "Tighten them before you load the tray.",
-          "ru": "Затяни до того, как грузить tray.",
+          "ru": "Затяни их, прежде чем нагружать кабельный лоток.",
           "role": "foreman"
         }
       ],
@@ -547,7 +547,7 @@
         },
         {
           "en": "Every metre and a half on this tray.",
-          "ru": "Каждые полтора метра на этом tray.",
+          "ru": "Каждые полтора метра на этом кабельном лотке.",
           "role": "foreman"
         },
         {
@@ -606,24 +606,24 @@
       "lines": [
         {
           "en": "Bond the tray to earth.",
-          "ru": "Свяжи tray с землёй.",
+          "ru": "Соедини кабельный лоток с заземлением.",
           "role": "foreman",
           "tip_ru": "earth bond = перемычка на заземление"
         },
         {
           "en": "Where do I land the bond?",
-          "ru": "Куда сажать перемычку?",
+          "ru": "Куда подключить перемычку заземления?",
           "role": "electrician",
           "practice": true
         },
         {
           "en": "On the steel and on the tray joint.",
-          "ru": "На сталь и на стык tray.",
+          "ru": "На сталь и на стык кабельного лотка.",
           "role": "foreman"
         },
         {
           "en": "Continuity looks good.",
-          "ru": "Непрерывность в порядке.",
+          "ru": "Целостность цепи в порядке.",
           "role": "electrician",
           "practice": true
         },
@@ -636,11 +636,11 @@
       "say_today": [
         {
           "en": "Where do I land the bond?",
-          "ru": "Куда сажать перемычку?"
+          "ru": "Куда подключить перемычку заземления?"
         },
         {
           "en": "Continuity looks good.",
-          "ru": "Непрерывность в порядке."
+          "ru": "Целостность цепи в порядке."
         }
       ]
     }

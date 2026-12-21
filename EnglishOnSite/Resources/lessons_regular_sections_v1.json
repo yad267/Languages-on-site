@@ -152,7 +152,7 @@
         },
         {
           "en": "Aisle four, on the left.",
-          "ru": "Четвёртый ряд, слева.",
+          "ru": "Четвёртый проход, слева.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -320,7 +320,7 @@
         },
         {
           "en": "Refund to your card in three days.",
-          "ru": "Возврат на карту за три дня.",
+          "ru": "Возврат на карту в течение трёх дней.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -495,7 +495,7 @@
       "lines": [
         {
           "en": "My card keeps declining.",
-          "ru": "Карта всё время отклоняется.",
+          "ru": "Карта всё время не проходит.",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -516,7 +516,7 @@
         },
         {
           "en": "No problem. Receipt with you or in the bag?",
-          "ru": "Ничего. Чек с собой или в пакет?",
+          "ru": "Ничего. Чек с собой или положить в пакет?",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -539,7 +539,7 @@
       "say_today": [
         {
           "en": "My card keeps declining.",
-          "ru": "Карта отклоняется."
+          "ru": "Карта всё время не проходит."
         },
         {
           "en": "In the bag, please.",
@@ -1202,7 +1202,7 @@
         },
         {
           "en": "Room may be ready after one.",
-          "ru": "Номер может быть после часа.",
+          "ru": "Номер может быть готов после часа.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1230,7 +1230,7 @@
         },
         {
           "en": "On your key card sleeve.",
-          "ru": "На конверте от ключа.",
+          "ru": "На чехле ключ-карты.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1278,7 +1278,7 @@
           "practice": false
         },
         {
-          "en": "Here's both.",
+          "en": "Here are both.",
           "ru": "Вот оба.",
           "role": "traveller",
           "tip_ru": null,
@@ -1356,7 +1356,7 @@
         },
         {
           "en": "Basic is included; excess is five hundred.",
-          "ru": "Базовая да; франшиза пятьсот.",
+          "ru": "Базовая включена; франшиза — пятьсот.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1412,7 +1412,7 @@
         },
         {
           "en": "Straight, then left at the lights.",
-          "ru": "Прямо, потом налево на светофоре.",
+          "ru": "Прямо, потом налево у светофора.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1482,7 +1482,7 @@
         },
         {
           "en": "Passport needed over five hundred.",
-          "ru": "Паспорт если больше пятисот.",
+          "ru": "Паспорт нужен, если сумма больше пятисот.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1503,7 +1503,7 @@
         },
         {
           "en": "OK, go ahead.",
-          "ru": "Ок, меняйте.",
+          "ru": "Хорошо, продолжайте.",
           "role": "traveller",
           "tip_ru": null,
           "practice": true
@@ -1720,7 +1720,7 @@
         },
         {
           "en": "Done. Gate B12.",
-          "ru": "Готово. Выход B12.",
+          "ru": "Готово. Выход на посадку B12.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -2181,7 +2181,7 @@
           "practice": true
         },
         {
-          "en": "Is the router lights normal?",
+          "en": "Are the router lights normal?",
           "ru": "Индикаторы роутера в норме?",
           "role": "landlord",
           "tip_ru": null,
@@ -2350,7 +2350,7 @@
         },
         {
           "en": "Message me their names for the gate.",
-          "ru": "Напиши имена для шлагбаума.",
+          "ru": "Напиши мне их имена для ворот.",
           "role": "landlord",
           "tip_ru": null,
           "practice": false
@@ -2455,7 +2455,7 @@
       "lines": [
         {
           "en": "Someone blocked my space.",
-          "ru": "Кто-то занял моё место.",
+          "ru": "Кто-то перекрыл моё место.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2499,7 +2499,7 @@
       "say_today": [
         {
           "en": "Someone blocked my space.",
-          "ru": "Заняли моё место."
+          "ru": "Кто-то перекрыл моё место."
         },
         {
           "en": "Number 14.",
@@ -3232,14 +3232,14 @@
         },
         {
           "en": "Thanks, I just got it.",
-          "ru": "Спасибо, только купил(а).",
+          "ru": "Спасибо, только что приобрёл(а).",
           "role": "them",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Where from?",
-          "ru": "Где?",
+          "ru": "Откуда?",
           "role": "you",
           "tip_ru": null,
           "practice": true
@@ -3260,7 +3260,7 @@
         },
         {
           "en": "Appreciate it.",
-          "ru": "Приятно.",
+          "ru": "Спасибо.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3386,7 +3386,7 @@
         },
         {
           "en": "None. Take care.",
-          "ru": "Конечно. Береги себя.",
+          "ru": "Нет. Береги себя.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3666,21 +3666,21 @@
         },
         {
           "en": "Mild. We can add chilli.",
-          "ru": "Мягкая. Можно добавить чили.",
+          "ru": "Неострая. Можно добавить чили.",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Mild is fine. I'll take it.",
-          "ru": "Мягкая ок. Возьму.",
+          "ru": "Неострая, нормально. Возьму.",
           "role": "guest",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Side salad or chips?",
-          "ru": "Салат или картошка?",
+          "ru": "Салат или картофель фри?",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
@@ -3693,7 +3693,7 @@
         },
         {
           "en": "Mild is fine.",
-          "ru": "Мягкая ок."
+          "ru": "Неострая, нормально."
         }
       ],
       "created_by": "pack_section",
@@ -3715,7 +3715,7 @@
       "lines": [
         {
           "en": "Can I change the fries to salad?",
-          "ru": "Можно вместо картошки салат?",
+          "ru": "Можно вместо картофеля фри салат?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3743,7 +3743,7 @@
         },
         {
           "en": "How long for the mains?",
-          "ru": "Сколько ждать основное?",
+          "ru": "Сколько ждать основные блюда?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3759,7 +3759,7 @@
       "say_today": [
         {
           "en": "Fries to salad?",
-          "ru": "Вместо картошки салат?"
+          "ru": "Вместо картофеля фри салат?"
         },
         {
           "en": "No onions, please.",
@@ -3813,7 +3813,7 @@
         },
         {
           "en": "Is service included?",
-          "ru": "Сервис включён?",
+          "ru": "Обслуживание включено?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3833,7 +3833,7 @@
         },
         {
           "en": "Is service included?",
-          "ru": "Сервис включён?"
+          "ru": "Обслуживание включено?"
         }
       ],
       "created_by": "pack_section",
@@ -4492,7 +4492,7 @@
         },
         {
           "en": "I have a conflict at three.",
-          "ru": "В три конфликт.",
+          "ru": "В три у меня другая встреча.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4569,14 +4569,14 @@
         },
         {
           "en": "Can someone cover the standup?",
-          "ru": "Кто‑то может закрыть стендап?",
+          "ru": "Кто-нибудь может провести стендап?",
           "role": "employee",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "I'll cover it.",
-          "ru": "Я закрою.",
+          "ru": "Я проведу.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4603,7 +4603,7 @@
         },
         {
           "en": "Someone cover standup?",
-          "ru": "Кто закроет стендап?"
+          "ru": "Кто проведёт стендап?"
         }
       ],
       "created_by": "pack_section",
@@ -4940,7 +4940,7 @@
         },
         {
           "en": "Copy me on that message.",
-          "ru": "Скопируй меня в том сообщении.",
+          "ru": "Поставь меня в копию этого сообщения.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5045,7 +5045,7 @@
       "lines": [
         {
           "en": "My payslip looks short this month.",
-          "ru": "Зарплатный лист в этом месяце меньше.",
+          "ru": "В этом месяце зарплатный лист меньше, чем должен быть.",
           "role": "employee",
           "tip_ru": null,
           "practice": true
@@ -5089,7 +5089,7 @@
       "say_today": [
         {
           "en": "Payslip looks short.",
-          "ru": "Зарплата меньше."
+          "ru": "Зарплатный лист меньше, чем должен быть."
         },
         {
           "en": "Overtime missing.",
@@ -5122,7 +5122,7 @@
         },
         {
           "en": "Follow up with the vendor tomorrow.",
-          "ru": "Завтра дожми вендора.",
+          "ru": "Завтра свяжись с поставщиком.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5163,7 +5163,7 @@
         },
         {
           "en": "Follow up with the vendor.",
-          "ru": "Дожми вендора."
+          "ru": "Свяжись с поставщиком."
         }
       ],
       "created_by": "pack_section",

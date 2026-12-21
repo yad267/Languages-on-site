@@ -117,14 +117,15 @@
     },
     {
       "en": "call out",
-      "ru": "вызвать аварию",
-      "example_en": "Can you call out the cable tray?"
+      "ru": "вызвать; зачитать вслух",
+      "example_en": "Can you call out the levels?",
+      "example_ru": "Можешь зачитать отметки вслух?"
     },
     {
       "en": "carry on",
       "ru": "продолжать",
       "example_en": "Carry on with the trays.",
-      "example_ru": "Продолжайте монтировать короба."
+      "example_ru": "Продолжайте работу с кабельными лотками."
     },
     {
       "en": "carry out",
@@ -150,7 +151,7 @@
       "en": "catch up",
       "ru": "догнать / наверстать",
       "example_en": "Let's catch up after lunch.",
-      "example_ru": "Созвонимся после обеда."
+      "example_ru": "Давай наверстаем после обеда."
     },
     {
       "en": "chase out",
@@ -164,13 +165,13 @@
       "en": "check in",
       "ru": "зарегистрироваться",
       "example_en": "Check in online.",
-      "example_ru": "Отметьтесь у супервайзера."
+      "example_ru": "Зарегистрируйся онлайн."
     },
     {
       "en": "check out",
       "ru": "выселиться / глянуть",
       "example_en": "Check out this cafe.",
-      "example_ru": "Сначала проверьте допуск."
+      "example_ru": "Посмотри это кафе."
     },
     {
       "en": "clamp down",
@@ -184,13 +185,13 @@
       "en": "clean up",
       "ru": "убрать",
       "example_en": "Clean up the scrap.",
-      "example_ru": "Сразу убирайте масляные пятна."
+      "example_ru": "Убери обрезки."
     },
     {
       "en": "clear away",
       "ru": "убрать с прохода",
-      "example_en": "Can you clear away the cable tray?",
-      "example_ru": "Уберите мусор."
+      "example_en": "Clear away the waste from the walkway.",
+      "example_ru": "Убери отходы с прохода."
     },
     {
       "en": "clear out",
@@ -440,9 +441,9 @@
     },
     {
       "en": "earth out",
-      "ru": "посадить на землю",
+      "ru": "заземлить",
       "example_en": "Can you earth out the cable tray?",
-      "example_ru": "Заземлите лоток."
+      "example_ru": "Можешь заземлить кабельный лоток?"
     },
     {
       "en": "end up",
@@ -474,7 +475,7 @@
       "example_en": "Don't fall over the cable.",
       "root": "over",
       "tier": 1,
-      "example_ru": "Не упади через кабель."
+      "example_ru": "Не споткнись о кабель и не упади."
     },
     {
       "en": "fence off",
@@ -488,19 +489,19 @@
       "en": "figure out",
       "ru": "понять; разобраться",
       "example_en": "Figure out the drawing.",
-      "example_ru": "Разберитесь, почему выбивает автомат."
+      "example_ru": "Разберись с чертежом."
     },
     {
       "en": "fill in",
       "ru": "заполнить",
       "example_en": "Fill in the form.",
-      "example_ru": "Заполните форму инструктажа."
+      "example_ru": "Заполни форму."
     },
     {
       "en": "fill out",
       "ru": "заполнить (анкету)",
       "example_en": "Fill out the induction form.",
-      "example_ru": "Заполните отчёт о почти-аварии."
+      "example_ru": "Заполни форму инструктажа."
     },
     {
       "en": "find out",
@@ -512,7 +513,7 @@
       "en": "follow up",
       "ru": "уточнить / проверить позже",
       "example_en": "I will follow up with the supervisor.",
-      "example_ru": "Проконтролируйте поставку."
+      "example_ru": "Я уточню это у руководителя позже."
     },
     {
       "en": "freeze over",
@@ -738,7 +739,7 @@
       "en": "go through",
       "ru": "пройти через / разобрать",
       "example_en": "We'll go through the plan.",
-      "example_ru": "Пройдите method statement."
+      "example_ru": "Мы пройдём план."
     },
     {
       "en": "ground out",
@@ -752,7 +753,7 @@
       "en": "hand in",
       "ru": "сдать",
       "example_en": "Hand in your Safe Pass.",
-      "example_ru": "Сдайте копию Safe Pass."
+      "example_ru": "Сдай свой Safe Pass."
     },
     {
       "en": "hand over",
@@ -784,7 +785,7 @@
       "en": "hold on",
       "ru": "подождать",
       "example_en": "Hold on a second.",
-      "example_ru": "Подожди — жди «всё чисто»."
+      "example_ru": "Подожди секунду."
     },
     {
       "en": "hold up",
@@ -804,13 +805,13 @@
       "en": "hurry up",
       "ru": "поторопись",
       "example_en": "Hurry up.",
-      "example_ru": "Поторопись — заливка готова."
+      "example_ru": "Поторопись."
     },
     {
       "en": "iron out",
       "ru": "устранить шероховатости",
       "example_en": "Let us iron out the cable routes first.",
-      "example_ru": "Давай сначала уладим трассы кабеля."
+      "example_ru": "Давай сначала устраним недочёты в трассах кабеля."
     },
     {
       "en": "keep off",
@@ -828,7 +829,7 @@
       "en": "keep up",
       "ru": "не отставать",
       "example_en": "Keep up with the team.",
-      "example_ru": "Успевайте за графиком."
+      "example_ru": "Не отставай от бригады."
     },
     {
       "en": "kit out",
@@ -842,7 +843,7 @@
       "en": "knock off",
       "ru": "закончить смену (разг.)",
       "example_en": "What time do you knock off?",
-      "example_ru": "Мы заканчиваем в пять."
+      "example_ru": "Во сколько ты заканчиваешь смену?"
     },
     {
       "en": "knock over",
@@ -862,14 +863,15 @@
     },
     {
       "en": "lay down",
-      "ru": "разложить",
-      "example_en": "Lay down the workplace."
+      "ru": "уложить",
+      "example_en": "Lay down the cables.",
+      "example_ru": "Уложи кабели."
     },
     {
       "en": "lay out",
       "ru": "разложить",
       "example_en": "Can you lay out the cable tray?",
-      "example_ru": "Можешь разложить cable tray?"
+      "example_ru": "Можешь разметить кабельный лоток?"
     },
     {
       "en": "level up",
@@ -891,19 +893,19 @@
       "en": "lock out",
       "ru": "блокировать (LOTO)",
       "example_en": "Lock out before you work.",
-      "example_ru": "Заблокируйте щит перед работой."
+      "example_ru": "Заблокируй оборудование перед работой."
     },
     {
       "en": "log in",
       "ru": "войти в систему",
-      "example_en": "Can you log in the cable tray?",
-      "example_ru": "Войдите в планшет на объекте."
+      "example_en": "Log in to the site tablet.",
+      "example_ru": "Войди в планшет объекта."
     },
     {
       "en": "log out",
       "ru": "выйти из системы",
-      "example_en": "Can you log out the cable tray?",
-      "example_ru": "Выйдите из системы, когда закончите."
+      "example_en": "Log out when you finish.",
+      "example_ru": "Выйди из системы, когда закончишь."
     },
     {
       "en": "look after",
@@ -911,7 +913,7 @@
       "example_en": "Can you look after the kids?",
       "root": "look",
       "tier": 1,
-      "example_ru": "Присмотри за новичком."
+      "example_ru": "Можешь присмотреть за детьми?"
     },
     {
       "en": "look around",
@@ -979,7 +981,7 @@
       "example_en": "I'll look into it.",
       "root": "look",
       "tier": 1,
-      "example_ru": "Разберитесь с неисправностью сигнала."
+      "example_ru": "Я в этом разберусь."
     },
     {
       "en": "look on",
@@ -1067,13 +1069,13 @@
       "en": "mark out",
       "ru": "разметить",
       "example_en": "Mark out the holes.",
-      "example_ru": "Разметьте трассу кабеля."
+      "example_ru": "Разметь отверстия."
     },
     {
       "en": "measure up",
       "ru": "отмерить",
       "example_en": "Measure up the length.",
-      "example_ru": "Промерьте проём дважды."
+      "example_ru": "Отмерь длину."
     },
     {
       "en": "move over",
@@ -1446,8 +1448,8 @@
     {
       "en": "pack away",
       "ru": "убрать инструменты",
-      "example_en": "Can you pack away the cable tray?",
-      "example_ru": "Сложите инструмент в конце смены."
+      "example_en": "Pack away the tools at the end of the shift.",
+      "example_ru": "Убери инструмент в конце смены."
     },
     {
       "en": "pack up",
@@ -1489,7 +1491,7 @@
       "en": "phase out",
       "ru": "постепенно убрать",
       "example_en": "We will phase out the old trunking.",
-      "example_ru": "Мы постепенно уберём старый trunking."
+      "example_ru": "Мы постепенно уберём старый кабельный короб."
     },
     {
       "en": "pick out",
@@ -1501,7 +1503,7 @@
       "en": "pick up",
       "ru": "поднять / забрать",
       "example_en": "Can you pick me up?",
-      "example_ru": "Заберите поставку у ворот."
+      "example_ru": "Можешь меня забрать?"
     },
     {
       "en": "plug in",
@@ -1512,13 +1514,14 @@
     {
       "en": "plug out",
       "ru": "вынуть из розетки",
-      "example_en": "Can you plug out the cable tray?"
+      "example_en": "Plug the charger out of the socket.",
+      "example_ru": "Вынь зарядку из розетки."
     },
     {
       "en": "point out",
       "ru": "указать",
       "example_en": "Point out the mark.",
-      "example_ru": "Укажите на опасность."
+      "example_ru": "Укажи на отметку."
     },
     {
       "en": "pour out",
@@ -1531,19 +1534,20 @@
     {
       "en": "power down",
       "ru": "снять питание",
-      "example_en": "Can you power down the cable tray?",
-      "example_ru": "Обесточьте щит."
+      "example_en": "Power down the board.",
+      "example_ru": "Обесточь щит."
     },
     {
       "en": "power up",
       "ru": "подать питание",
-      "example_en": "Can you power up the cable tray?",
-      "example_ru": "Подавайте питание только после проверок."
+      "example_en": "Power up the board only after checks.",
+      "example_ru": "Подавай питание на щит только после проверок."
     },
     {
       "en": "prove dead",
-      "ru": "доказать отсутствие напряжения",
-      "example_en": "Can you prove dead the cable tray?"
+      "ru": "проверить отсутствие напряжения",
+      "example_en": "Prove the circuit dead before you touch it.",
+      "example_ru": "Проверь, что цепь без напряжения, прежде чем касаться."
     },
     {
       "en": "pull out",
@@ -1683,7 +1687,7 @@
       "example_en": "Can you put up the cable tray?",
       "root": "put",
       "tier": 1,
-      "example_ru": "Можешь смонтировать cable tray?"
+      "example_ru": "Можешь смонтировать кабельный лоток?"
     },
     {
       "en": "put up with",
@@ -1805,7 +1809,7 @@
       "en": "set up",
       "ru": "настроить / основать",
       "example_en": "Set up your phone.",
-      "example_ru": "Организуйте зону отчуждения."
+      "example_ru": "Настрой свой телефон."
     },
     {
       "en": "shore up",
@@ -1819,13 +1823,13 @@
       "en": "show up",
       "ru": "появиться",
       "example_en": "He didn't show up.",
-      "example_ru": "Приходи вовремя на инструктаж."
+      "example_ru": "Он не появился."
     },
     {
       "en": "shut down",
       "ru": "выключить; остановить",
       "example_en": "Shut down the power.",
-      "example_ru": "Заглушите генератор."
+      "example_ru": "Отключи питание."
     },
     {
       "en": "shut off",
@@ -1843,7 +1847,7 @@
       "en": "sign off",
       "ru": "подписать / закрыть задачу",
       "example_en": "Sign off the permit before you leave.",
-      "example_ru": "Закрой разрешение перед уходом."
+      "example_ru": "Подпиши закрытие наряда перед уходом."
     },
     {
       "en": "sign off on",
@@ -1855,7 +1859,7 @@
       "en": "sign out",
       "ru": "расписаться на выход",
       "example_en": "Sign out when you leave.",
-      "example_ru": "Отметьтесь перед уходом с объекта."
+      "example_ru": "Отметься на выходе, когда уходишь."
     },
     {
       "en": "sit down",
@@ -1875,7 +1879,7 @@
       "en": "slow down",
       "ru": "замедлить",
       "example_en": "Slow down.",
-      "example_ru": "Сбавьте темп у ворот."
+      "example_ru": "Замедлись."
     },
     {
       "en": "smooth over",
@@ -1999,9 +2003,9 @@
     },
     {
       "en": "tag out",
-      "ru": "бирка (LOTO)",
+      "ru": "повесить бирку (LOTO)",
       "example_en": "Tag out the panel.",
-      "example_ru": "Снимите отметку в конце смены."
+      "example_ru": "Повесь бирку на щит."
     },
     {
       "en": "take after",
@@ -2175,7 +2179,7 @@
       "en": "tidy up",
       "ru": "убрать",
       "example_en": "Tidy up before you leave.",
-      "example_ru": "Наведите порядок на месте работ."
+      "example_ru": "Убери перед уходом."
     },
     {
       "en": "tighten up",
@@ -2357,13 +2361,13 @@
       "en": "wire up",
       "ru": "развести проводку",
       "example_en": "Wire up the tray.",
-      "example_ru": "Разведи проводку на tray."
+      "example_ru": "Разведи проводку на кабельном лотке."
     },
     {
       "en": "work out",
       "ru": "тренироваться / получиться",
       "example_en": "I work out twice a week.",
-      "example_ru": "Посчитайте длину кабеля."
+      "example_ru": "Я тренируюсь два раза в неделю."
     },
     {
       "en": "work over",

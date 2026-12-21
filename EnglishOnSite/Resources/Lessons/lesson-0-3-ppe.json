@@ -36,7 +36,7 @@
     },
     {
       "en": "Hard hat, hi-vis, and safety boots?",
-      "ru": "Каска, жилет и защитные ботинки?",
+      "ru": "Каска, сигнальный жилет и защитные ботинки?",
       "role": "electrician",
       "practice": true,
       "tip_ru": "hi-vis = high-visibility vest"

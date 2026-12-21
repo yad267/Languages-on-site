@@ -131,9 +131,9 @@
     },
     {
       "en": "call out",
-      "ru": "вызвать аварию",
-      "example_en": "Can you call out the cable tray?",
-      "example_ru": "",
+      "ru": "вызвать; зачитать вслух",
+      "example_en": "Can you call out the levels?",
+      "example_ru": "Можешь зачитать отметки вслух?",
       "root": "call",
       "tier": 1
     },
@@ -141,7 +141,7 @@
       "en": "carry on",
       "ru": "продолжать",
       "example_en": "Carry on with the trunking.",
-      "example_ru": "Продолжайте монтировать короба.",
+      "example_ru": "Продолжайте работу с кабельным коробом.",
       "root": "carry",
       "tier": 1
     },
@@ -491,9 +491,9 @@
     },
     {
       "en": "earth out",
-      "ru": "заземлить (IE)",
+      "ru": "заземлить",
       "example_en": "Earth out the tray.",
-      "example_ru": "Заземлите лоток.",
+      "example_ru": "Заземли кабельный лоток.",
       "root": "earth",
       "tier": 1
     },
@@ -535,7 +535,7 @@
       "example_en": "Don't fall over the cable.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не споткнись о кабель и не упади."
     },
     {
       "en": "fence off",
@@ -979,9 +979,9 @@
     },
     {
       "en": "lay down",
-      "ru": "разложить",
-      "example_en": "Lay down the workplace.",
-      "example_ru": "",
+      "ru": "уложить",
+      "example_en": "Lay down the cables.",
+      "example_ru": "Уложи кабели.",
       "root": "lay",
       "tier": 1
     },
@@ -1668,8 +1668,8 @@
     {
       "en": "plug out",
       "ru": "вынуть из розетки",
-      "example_en": "Can you plug out the cable tray?",
-      "example_ru": "",
+      "example_en": "Plug the charger out of the socket.",
+      "example_ru": "Вынь зарядку из розетки.",
       "root": "plug",
       "tier": 1
     },
@@ -1707,9 +1707,9 @@
     },
     {
       "en": "prove dead",
-      "ru": "доказать отсутствие напряжения",
-      "example_en": "Can you prove dead the cable tray?",
-      "example_ru": "",
+      "ru": "проверить отсутствие напряжения",
+      "example_en": "Prove the circuit dead before you touch it.",
+      "example_ru": "Проверь, что цепь без напряжения, прежде чем касаться.",
       "root": "prove",
       "tier": 1
     },
@@ -2219,7 +2219,7 @@
     },
     {
       "en": "tag out",
-      "ru": "снять отметку / выйти",
+      "ru": "повесить бирку (LOTO)",
       "example_en": "Tag out when your shift ends.",
       "example_ru": "Снимите отметку в конце смены.",
       "root": "tag",

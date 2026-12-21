@@ -147,13 +147,13 @@
     },
     {
       "en": "need",
-      "ru": "нуждаться",
+      "ru": "нужно; нуждаться",
       "example": "I need PPE.",
       "part_of_speech": "verb / глагол"
     },
     {
       "en": "guy",
-      "ru": "парни, ребята",
+      "ru": "парень",
       "example": "Hey guys.",
       "part_of_speech": "verb / глагол"
     },
@@ -489,7 +489,7 @@
     },
     {
       "en": "stuff",
-      "ru": "материал; хлам (разг )",
+      "ru": "вещи",
       "example": "Move your stuff.",
       "part_of_speech": "noun / существительное"
     },
@@ -591,7 +591,7 @@
     },
     {
       "en": "phone",
-      "ru": "звонить по телефону",
+      "ru": "телефон; звонить",
       "example": "Phone the office.",
       "part_of_speech": "verb / глагол"
     },
@@ -855,7 +855,7 @@
     },
     {
       "en": "hard",
-      "ru": "жёсткий; сильный",
+      "ru": "трудный; твёрдый",
       "example": "Hard hat.",
       "part_of_speech": "adjective / прилагательное"
     },
@@ -975,7 +975,7 @@
     },
     {
       "en": "miss",
-      "ru": "пропускать",
+      "ru": "скучать; пропустить",
       "example": "I'm sorry I missed your party, again.",
       "part_of_speech": "verb / глагол"
     },
@@ -1035,7 +1035,7 @@
     },
     {
       "en": "sound",
-      "ru": "звучать",
+      "ru": "звук; звучать",
       "example": "I know it sounds crazy, but still.",
       "part_of_speech": "verb / глагол"
     },
@@ -1143,13 +1143,13 @@
     },
     {
       "en": "sometime",
-      "ru": "иногда",
+      "ru": "когда-нибудь",
       "example": "I mean, sometimes persistence pays off.",
       "part_of_speech": "adverb / наречие"
     },
     {
       "en": "pick",
-      "ru": "выбирать",
+      "ru": "выбирать; поднимать",
       "example": "I'm really glad I picked you guys.",
       "part_of_speech": "verb / глагол"
     },
@@ -1185,7 +1185,7 @@
     },
     {
       "en": "realize",
-      "ru": "осуществлять; осознавать",
+      "ru": "осознавать",
       "example": "She's realized she's made a huge mistake.",
       "part_of_speech": "verb / глагол"
     },
@@ -1359,7 +1359,7 @@
     },
     {
       "en": "drive",
-      "ru": "ездить",
+      "ru": "водить; ехать",
       "example": "Were you going to drive there?",
       "part_of_speech": "verb / глагол"
     },
@@ -1407,7 +1407,7 @@
     },
     {
       "en": "fire",
-      "ru": "уволить",
+      "ru": "огонь; уволить",
       "example": "Where is the fire exit?",
       "part_of_speech": "verb / глагол"
     },
@@ -1425,7 +1425,7 @@
     },
     {
       "en": "mind",
-      "ru": "ум",
+      "ru": "ум; возражать",
       "example": "More blessings could make me lose",
       "part_of_speech": "noun / существительное"
     },
@@ -1485,7 +1485,7 @@
     },
     {
       "en": "while",
-      "ru": "промежуток времени",
+      "ru": "пока; некоторое время",
       "example": "I’ll be here for a while.",
       "part_of_speech": "noun / существительное"
     },
@@ -1557,7 +1557,7 @@
     },
     {
       "en": "pants",
-      "ru": "брюки",
+      "ru": "брюки (США); нижнее бельё (Ирландия и Британия)",
       "example": "Even they don't want those pants back.",
       "part_of_speech": "noun / существительное"
     },
@@ -1635,7 +1635,7 @@
     },
     {
       "en": "save",
-      "ru": "экономить, копить",
+      "ru": "сохранить; экономить",
       "example": "And also, it saves gas money.",
       "part_of_speech": "verb / глагол"
     },
@@ -1737,7 +1737,7 @@
     },
     {
       "en": "stick",
-      "ru": "липнуть; придерживаться",
+      "ru": "палка; прилипать",
       "example": "The leather sticks to my butt.",
       "part_of_speech": "verb / глагол"
     },
@@ -1761,7 +1761,7 @@
     },
     {
       "en": "free",
-      "ru": "свободный",
+      "ru": "свободный; бесплатный",
       "example": "Ministers don't ride the subway for free.",
       "part_of_speech": "adjective / прилагательное"
     },
@@ -1779,7 +1779,7 @@
     },
     {
       "en": "rest",
-      "ru": "остаток",
+      "ru": "отдых; остаток",
       "example": "What do you wanna do the rest of the day?",
       "part_of_speech": "noun / существительное"
     },
@@ -1797,7 +1797,7 @@
     },
     {
       "en": "half",
-      "ru": "половинный",
+      "ru": "половина",
       "example": "Four and a half stories per week.",
       "part_of_speech": "adjective / прилагательное"
     }
