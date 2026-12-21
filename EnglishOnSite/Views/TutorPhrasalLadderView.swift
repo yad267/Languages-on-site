@@ -350,12 +350,13 @@ struct TutorPhrasalLadderView: View {
 
     private var sentenceTranslationCard: some View {
         let ru = sentenceRu
+        let gloss = current?.ru.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         return VStack(alignment: .leading, spacing: 6) {
-            Text("Перевод")
+            Text(ru.isEmpty ? "Значение" : "Перевод")
                 .font(.caption.weight(.bold))
                 .foregroundStyle(.secondary)
                 .textCase(.uppercase)
-            Text(ru.isEmpty ? "Перевода этого предложения нет" : ru)
+            Text(ru.isEmpty ? (gloss.isEmpty ? "Перевода этого предложения нет" : gloss) : ru)
                 .font(.title3.weight(.semibold))
                 .fixedSize(horizontal: false, vertical: true)
         }
