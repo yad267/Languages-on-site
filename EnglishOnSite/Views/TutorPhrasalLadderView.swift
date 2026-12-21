@@ -90,18 +90,47 @@ struct TutorPhrasalLadderView: View {
 
     private var gapSentence: String {
         guard let p = current else { return "" }
-        let ex = targetSentence
-        if let regex = try? NSRegularExpression(
-            pattern: NSRegularExpression.escapedPattern(for: p.en),
-            options: [.caseInsensitive]
-        ) {
-            let full = NSRange(ex.startIndex..<ex.endIndex, in: ex)
-            if let match = regex.firstMatch(in: ex, options: [], range: full),
-               let r = Range(match.range, in: ex) {
-                return ex.replacingCharacters(in: r, with: "______")
-            }
+        return Self.blankPhrasal(in: targetSentence, phrasal: p.en)
+    }
+
+    /// Blank the phrasal even when it is split ("sort it out") or inflected ("called off").
+    /// Never append the full English answer after the blank.
+    static func blankPhrasal(in sentence: String, phrasal: String) -> String {
+        let ex = sentence.trimmingCharacters(in: .whitespacesAndNewlines)
+        let phrase = phrasal.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !ex.isEmpty, !phrase.isEmpty else { return "______" }
+        if let r = ex.range(of: phrase, options: [.caseInsensitive]) {
+            return ex.replacingCharacters(in: r, with: "______")
         }
-        return "______ — \(ex)"
+        let parts = phrase.split(separator: " ").map(String.init)
+        guard parts.count >= 2 else { return "______" }
+        let verb = parts[0]
+        let particle = parts.dropFirst().joined(separator: " ")
+        let verbPat = Self.verbFormPattern(verb)
+        let particlePat = NSRegularExpression.escapedPattern(for: particle)
+        let pattern = "\\b\(verbPat)\\b(?:\\s+\\w+){0,3}\\s+\(particlePat)\\b"
+        guard let regex = try? NSRegularExpression(pattern: pattern, options: [.caseInsensitive]) else {
+            return "______"
+        }
+        let full = NSRange(ex.startIndex..<ex.endIndex, in: ex)
+        guard let match = regex.firstMatch(in: ex, options: [], range: full),
+              let r = Range(match.range, in: ex) else {
+            return "______"
+        }
+        return ex.replacingCharacters(in: r, with: "______")
+    }
+
+    private static func verbFormPattern(_ verb: String) -> String {
+        let v = NSRegularExpression.escapedPattern(for: verb)
+        if verb.hasSuffix("e") {
+            let stem = NSRegularExpression.escapedPattern(for: String(verb.dropLast()))
+            return "(?:\(v)|\(v)s|\(v)d|\(stem)ing)"
+        }
+        if verb.hasSuffix("y"), verb.count > 2 {
+            let stem = NSRegularExpression.escapedPattern(for: String(verb.dropLast()))
+            return "(?:\(v)|\(v)s|\(stem)ied|\(v)ing)"
+        }
+        return "(?:\(v)|\(v)s|\(v)ed|\(v)ing)"
     }
 
     var body: some View {
@@ -285,7 +314,10 @@ struct TutorPhrasalLadderView: View {
     private func stageBody(_ p: PhrasalEntry) -> some View {
         switch stage {
         case .gap:
-            tappablePhrase(gapSentence, speakText: targetSentence)
+            tappablePhrase(passed ? targetSentence : gapSentence, speakText: passed ? targetSentence : gapSentence)
+            if passed {
+                sentenceTranslationCard
+            }
             Text("Варианты")
                 .font(.caption.weight(.bold))
                 .foregroundStyle(.secondary)
@@ -314,7 +346,7 @@ struct TutorPhrasalLadderView: View {
                     }
                 }
             }
-            Text("Тап по фразе — только слушать. «Выбрать» — ответ.")
+            Text("Выбрать — ответ. Неверно — жми другой вариант. Верно — перевод сразу здесь.")
                 .font(.caption2)
                 .foregroundStyle(.tertiary)
 
@@ -411,6 +443,33 @@ struct TutorPhrasalLadderView: View {
         }
     }
 
+    private var sentenceTranslationCard: some View {
+        let ru = sentenceRu
+        return VStack(alignment: .leading, spacing: 6) {
+            Text("Перевод")
+                .font(.caption.weight(.bold))
+                .foregroundStyle(.secondary)
+                .textCase(.uppercase)
+            Text(ru.isEmpty ? "Перевода этого предложения нет" : ru)
+                .font(.title3.weight(.semibold))
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .fill(Color.green.opacity(0.12))
+        )
+    }
+
+    /// Translation of the completed sentence, shown on this same screen after a correct choice.
+    private var sentenceRu: String {
+        guard let p = current else { return "" }
+        let ex = p.exampleRu.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !ex.isEmpty { return ex }
+        return p.ru.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
     private func tappablePhrase(_ display: String, speakText: String) -> some View {
         Button {
             speak(speakText)
@@ -453,11 +512,14 @@ struct TutorPhrasalLadderView: View {
         var out: [String] = []
         switch stage {
         case .gap:
-            out.append(p.en)
-            let ex = targetSentence.trimmingCharacters(in: .whitespacesAndNewlines)
-            if !ex.isEmpty, ex.lowercased() != p.en.lowercased() { out.append(ex) }
-            let gloss = p.ru.trimmingCharacters(in: .whitespacesAndNewlines)
-            if !gloss.isEmpty { out.append(gloss) }
+            if passed {
+                let ex = targetSentence.trimmingCharacters(in: .whitespacesAndNewlines)
+                if !ex.isEmpty { out.append(ex) }
+                let ru = sentenceRu
+                if !ru.isEmpty { out.append(ru) }
+            } else {
+                out.append(gapSentence)
+            }
         case .translate:
             // RU first — never spoil with the EN example before pass.
             let prompt = russianPrompt(for: p)
@@ -508,7 +570,7 @@ struct TutorPhrasalLadderView: View {
     private func checkGap(_ option: String, for p: PhrasalEntry) {
         let ok = normalize(option) == normalize(p.en)
         passed = ok
-        feedback = ok ? "Верно · \(p.en)" : "Нет — нужен «\(p.en)»"
+        feedback = ok ? "Верно" : "Нет. Выбери ещё раз."
         if ok {
             speak(targetSentence)
             registerSuccess()
@@ -547,7 +609,6 @@ struct TutorPhrasalLadderView: View {
         stageStreak += 1
         if stageStreak >= streakToAdvance, let next = Stage(rawValue: stage.rawValue + 1) {
             stageUnlocks.insert(next)
-            feedback = (feedback ?? "") + " · открыт \(next.title)"
         }
     }
 
