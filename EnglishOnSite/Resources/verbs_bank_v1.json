@@ -197,7 +197,7 @@
       "pp": "isolated",
       "third": "isolates",
       "type": "do",
-      "ru": "обесточить"
+      "ru": "изолировать; обесточить"
     },
     {
       "lemma": "switch",
@@ -422,7 +422,7 @@
       "pp": "fed",
       "third": "feeds",
       "type": "do",
-      "ru": "затянуть кабель"
+      "ru": "подать кабель"
     },
     {
       "lemma": "terminate",
@@ -458,7 +458,7 @@
       "pp": "proved",
       "third": "proves",
       "type": "do",
-      "ru": "доказать dead"
+      "ru": "проверить отсутствие напряжения"
     },
     {
       "lemma": "wear",

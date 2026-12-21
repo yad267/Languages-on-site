@@ -117,6 +117,11 @@ struct LearningBankView: View {
                     .font(.caption)
                     .foregroundStyle(.tertiary)
             }
+            if !entry.exampleRu.isEmpty {
+                Text(entry.exampleRu)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
             HStack(spacing: 8) {
                 Button("▶") {
                     speaker?.updateSettings(settings)

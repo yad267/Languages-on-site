@@ -66,17 +66,17 @@ final class LessonRepository {
                 id: "stub-tray-run",
                 title: "Tray на трассе (шаблон)",
                 tags: ["electrical", "containment"],
-                scene: "Подвеска tray к щитовой.",
+                scene: "Подвеска кабельного лотка к техническому помещению.",
                 topic: "cable tray",
                 lines: [
-                    .init(en: "We need cable tray to the plant room.", ru: "Нужен tray до щитовой.", role: "foreman"),
-                    .init(en: "Basket or tray?", ru: "Basket или tray?", role: "electrician", practice: true),
-                    .init(en: "Tray on the main run.", ru: "Tray на основной трассе.", role: "foreman"),
-                    .init(en: "How many metres of tray?", ru: "Сколько метров tray?", role: "electrician", practice: true),
+                    .init(en: "We need cable tray to the plant room.", ru: "Нужен кабельный лоток до технического помещения.", role: "foreman"),
+                    .init(en: "Basket or tray?", ru: "Сетчатый лоток или кабельный лоток?", role: "electrician", practice: true),
+                    .init(en: "Tray on the main run.", ru: "Кабельный лоток на основной трассе.", role: "foreman"),
+                    .init(en: "How many metres of tray?", ru: "Сколько метров кабельного лотка?", role: "electrician", practice: true),
                 ],
                 say: [
-                    .init(en: "Basket or tray?", ru: "Basket или tray?"),
-                    .init(en: "How many metres of tray?", ru: "Сколько метров tray?"),
+                    .init(en: "Basket or tray?", ru: "Сетчатый лоток или кабельный лоток?"),
+                    .init(en: "How many metres of tray?", ru: "Сколько метров кабельного лотка?"),
                 ]
             ),
         ]

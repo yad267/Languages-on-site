@@ -145,7 +145,7 @@
       "lines": [
         {
           "en": "Excuse me, where is the dairy aisle?",
-          "ru": "Извините, где молочный отдел?",
+          "ru": "Извините, где проход с молочными продуктами?",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -189,7 +189,7 @@
       "say_today": [
         {
           "en": "Where is the dairy aisle?",
-          "ru": "Где молочный отдел?"
+          "ru": "Где проход с молочными продуктами?"
         },
         {
           "en": "Do you have oat milk?",
@@ -362,7 +362,7 @@
         },
         {
           "en": "Buy one get one half price.",
-          "ru": "Второй за полцены.",
+          "ru": "Купи один — второй за полцены.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -425,7 +425,7 @@
       "lines": [
         {
           "en": "Do you have this in a medium?",
-          "ru": "Есть такой же medium?",
+          "ru": "Есть такой же размера M?",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -446,7 +446,7 @@
         },
         {
           "en": "Blue and grey in medium.",
-          "ru": "Синий и серый в medium.",
+          "ru": "Синий и серый размера M.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -469,7 +469,7 @@
       "say_today": [
         {
           "en": "Do you have this in a medium?",
-          "ru": "Есть medium?"
+          "ru": "Есть такой же размера M?"
         },
         {
           "en": "Blue, please.",
@@ -502,7 +502,7 @@
         },
         {
           "en": "Try contactless again, or chip.",
-          "ru": "Попробуй ещё contactless или чип.",
+          "ru": "Попробуй ещё раз бесконтактную оплату или чип.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -565,7 +565,7 @@
       "lines": [
         {
           "en": "The machine says unexpected item.",
-          "ru": "Аппарат пишет unexpected item.",
+          "ru": "Аппарат пишет: неожиданный предмет.",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -609,7 +609,7 @@
       "say_today": [
         {
           "en": "Unexpected item.",
-          "ru": "Unexpected item."
+          "ru": "Неожиданный предмет."
         },
         {
           "en": "Do I need to weigh the fruit?",
@@ -782,7 +782,7 @@
         },
         {
           "en": "Paper bags are by the till.",
-          "ru": "Бумажные у кассы.",
+          "ru": "Бумажные пакеты у кассы.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -1636,7 +1636,7 @@
         },
         {
           "en": "No, stay on.",
-          "ru": "Нет, оставайтесь.",
+          "ru": "Нет, оставайтесь в транспорте.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1650,7 +1650,7 @@
         },
         {
           "en": "Press stop when you see the park.",
-          "ru": "Нажмите stop у парка.",
+          "ru": "Нажмите кнопку остановки, когда увидите парк.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -2112,7 +2112,7 @@
         },
         {
           "en": "I can cut a new one for twenty euro.",
-          "ru": "Могу сделать новый за двадцать евро.",
+          "ru": "Могу вырезать новый за двадцать евро.",
           "role": "landlord",
           "tip_ru": null,
           "practice": false
@@ -2189,7 +2189,7 @@
         },
         {
           "en": "WAN light is red.",
-          "ru": "WAN красный.",
+          "ru": "Индикатор WAN красный.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2223,7 +2223,7 @@
         },
         {
           "en": "WAN light is red.",
-          "ru": "WAN красный."
+          "ru": "Индикатор WAN красный."
         }
       ],
       "created_by": "pack_section",
@@ -2289,7 +2289,7 @@
       "say_today": [
         {
           "en": "Washing machine leaked.",
-          "ru": "Стиралка течёт."
+          "ru": "Стиралка протекла."
         },
         {
           "en": "Turn off water and power.",
@@ -2609,7 +2609,7 @@
         },
         {
           "en": "Professional clean mandatory?",
-          "ru": "Профчистка обязательна?",
+          "ru": "Профессиональная уборка обязательна?",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2623,7 +2623,7 @@
         },
         {
           "en": "I'll book a cleaner anyway.",
-          "ru": "Всё равно вызову клинера.",
+          "ru": "Всё равно вызову уборщика.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2643,7 +2643,7 @@
         },
         {
           "en": "I'll book a cleaner.",
-          "ru": "Вызову клинера."
+          "ru": "Вызову уборщика."
         }
       ],
       "created_by": "pack_section",
@@ -2700,7 +2700,7 @@
         },
         {
           "en": "Sounds good.",
-          "ru": "Договорились.",
+          "ru": "Звучит хорошо.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -2763,7 +2763,7 @@
         },
         {
           "en": "Thanks for being flexible.",
-          "ru": "Спасибо, что гибко.",
+          "ru": "Спасибо за гибкость.",
           "role": "you",
           "tip_ru": null,
           "practice": true
@@ -2783,7 +2783,7 @@
         },
         {
           "en": "Thanks for being flexible.",
-          "ru": "Спасибо, что гибко."
+          "ru": "Спасибо за гибкость."
         }
       ],
       "created_by": "pack_section",
@@ -2952,7 +2952,7 @@
         },
         {
           "en": "I can get this one.",
-          "ru": "Этот могу я.",
+          "ru": "Этот счёт могу оплатить я.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3435,7 +3435,7 @@
       "lines": [
         {
           "en": "Let's meet in a public cafe first.",
-          "ru": "Давай сначала в публичном кафе.",
+          "ru": "Давай сначала встретимся в кафе, в людном месте.",
           "role": "you",
           "tip_ru": null,
           "practice": true
@@ -4226,7 +4226,7 @@
         },
         {
           "en": "Five minutes, or I can comp a drink.",
-          "ru": "Минут пять, или комплимент‑напиток.",
+          "ru": "Минут пять, или я могу угостить напитком.",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
@@ -4660,7 +4660,7 @@
         },
         {
           "en": "Ping me when it's up.",
-          "ru": "Напиши, когда будет.",
+          "ru": "Напиши мне, когда выложишь.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4786,7 +4786,7 @@
         },
         {
           "en": "Call facilities on extension 200.",
-          "ru": "Позвони facilities на 200.",
+          "ru": "Позвони в хозяйственную службу на добавочный 200.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4813,7 +4813,7 @@
         },
         {
           "en": "Call facilities.",
-          "ru": "Позвони facilities."
+          "ru": "Позвони в хозяйственную службу."
         }
       ],
       "created_by": "pack_section",
@@ -4996,7 +4996,7 @@
         },
         {
           "en": "I'll lock slides by five.",
-          "ru": "Закрою слайды к пяти.",
+          "ru": "Зафиксирую слайды к пяти.",
           "role": "employee",
           "tip_ru": null,
           "practice": true
@@ -5023,7 +5023,7 @@
         },
         {
           "en": "Lock slides by five.",
-          "ru": "Закрою слайды к пяти."
+          "ru": "Зафиксирую слайды к пяти."
         }
       ],
       "created_by": "pack_section",
@@ -5052,7 +5052,7 @@
         },
         {
           "en": "Overtime missing?",
-          "ru": "Овертайм не учли?",
+          "ru": "Сверхурочные не учли?",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5066,7 +5066,7 @@
         },
         {
           "en": "Send timesheet to payroll today.",
-          "ru": "Отправь табель в payroll сегодня.",
+          "ru": "Отправь табель в расчётный отдел сегодня.",
           "role": "manager",
           "tip_ru": null,
           "practice": false

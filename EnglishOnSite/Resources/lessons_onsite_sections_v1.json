@@ -274,7 +274,7 @@
           "en": "Yes. Live works behind that tape.",
           "ru": "Да. За той лентой идут работы под напряжением.",
           "role": "foreman",
-          "tip_ru": null,
+          "tip_ru": "Live works — работы под напряжением.",
           "practice": false
         },
         {
@@ -733,7 +733,7 @@
         },
         {
           "en": "Anything left open?",
-          "ru": "Что-то осталось открытым?"
+          "ru": "Что-нибудь осталось незакрытым?"
         }
       ],
       "created_by": "pack_section",
@@ -1266,7 +1266,7 @@
         },
         {
           "en": "Left a bit… stop. Tilt down.",
-          "ru": "Чуть влево… стоп. Ниже.",
+          "ru": "Чуть влево… стоп. Наклони вниз.",
           "role": "client",
           "tip_ru": null,
           "practice": false
@@ -1359,7 +1359,7 @@
       "say_today": [
         {
           "en": "The image is washed out.",
-          "ru": "Картинка засвечена."
+          "ru": "Изображение выбелено."
         },
         {
           "en": "Faces are readable now.",
@@ -1483,7 +1483,7 @@
         },
         {
           "en": "It connected. Live view works.",
-          "ru": "Подключилось. Лайв работает.",
+          "ru": "Подключилось. Живое изображение работает.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1503,7 +1503,7 @@
         },
         {
           "en": "Live view works.",
-          "ru": "Лайв работает."
+          "ru": "Живое изображение работает."
         }
       ],
       "created_by": "pack_section",
@@ -1623,7 +1623,7 @@
         },
         {
           "en": "Done. Old defaults are disabled.",
-          "ru": "Готово. Старые заводские настройки отключены.",
+          "ru": "Готово. Старые заводские пароли отключены.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1643,7 +1643,7 @@
         },
         {
           "en": "Old defaults are disabled.",
-          "ru": "Старые заводские настройки отключены."
+          "ru": "Старые заводские пароли отключены."
         }
       ],
       "created_by": "pack_section",
@@ -1812,7 +1812,7 @@
         },
         {
           "en": "Have you got your Safe Pass with you?",
-          "ru": "Safe Pass с собой?",
+          "ru": "У тебя Safe Pass с собой?",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2113,7 +2113,7 @@
         },
         {
           "en": "Tester shows zero. Safe to proceed?",
-          "ru": "Тестер ноль. Можно продолжать?",
+          "ru": "Тестер показывает ноль. Можно продолжать?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2225,7 +2225,7 @@
       "lines": [
         {
           "en": "Can I use a ladder for that light?",
-          "ru": "Можно лестницу для того светильника?",
+          "ru": "Можно воспользоваться лестницей для того светильника?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2309,7 +2309,7 @@
         },
         {
           "en": "This solvent needs gloves and goggles.",
-          "ru": "Для этого растворителя нужны перчатки и очки.",
+          "ru": "Для этого растворителя нужны перчатки и защитные очки.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2533,7 +2533,7 @@
         },
         {
           "en": "I'll stay clear and watch the area.",
-          "ru": "Отойду и прослежу зону.",
+          "ru": "Буду держаться в стороне и следить за зоной.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2659,14 +2659,14 @@
         },
         {
           "en": "I'll lock it off and prove dead.",
-          "ru": "Отключу его и проверю отсутствие напряжения.",
+          "ru": "Заблокирую его замком и проверю отсутствие напряжения.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Tag it with your name and time.",
-          "ru": "Бирка с именем и временем.",
+          "ru": "Повесь бирку с именем и временем.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2693,7 +2693,7 @@
         },
         {
           "en": "I'll lock it off and prove dead.",
-          "ru": "Отключу его и проверю отсутствие напряжения."
+          "ru": "Заблокирую его замком и проверю отсутствие напряжения."
         }
       ],
       "created_by": "pack_section",
@@ -3912,7 +3912,7 @@
         },
         {
           "en": "Use a 110 volt lead only.",
-          "ru": "Только 110‑вольтовый.",
+          "ru": "Используй только удлинитель на 110 вольт.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3926,14 +3926,14 @@
         },
         {
           "en": "No. One lead, correct length.",
-          "ru": "Нет. Один, нужной длины.",
+          "ru": "Нет. Один удлинитель нужной длины.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "I'll get the 20 metre yellow lead.",
-          "ru": "Возьму жёлтый на 20 метров.",
+          "ru": "Возьму жёлтый удлинитель на 20 метров.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true

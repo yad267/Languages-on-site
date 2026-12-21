@@ -5,511 +5,596 @@
       "en": "put on",
       "ru": "надеть",
       "example": "Put on your hard hat.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Надень каску."
     },
     {
       "en": "take off",
       "ru": "снять",
       "example": "Take off your gloves.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Сними перчатки."
     },
     {
       "en": "turn on",
       "ru": "включить",
       "example": "Turn on the light.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Включи свет."
     },
     {
       "en": "turn off",
       "ru": "выключить",
       "example": "Turn off the power.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Выключи питание."
     },
     {
       "en": "switch on",
       "ru": "включить",
       "example": "Switch on the drill.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Включи дрель."
     },
     {
       "en": "switch off",
       "ru": "выключить",
       "example": "Switch off the machine.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Выключи машину."
     },
     {
       "en": "shut down",
       "ru": "выключить; остановить",
       "example": "Shut down the power.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отключи питание."
     },
     {
       "en": "plug in",
       "ru": "включить в розетку",
       "example": "Plug in the charger.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вставь зарядку в розетку."
     },
     {
       "en": "unplug",
       "ru": "вынуть из розетки",
       "example": "Unplug it first.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Сначала вынь из розетки."
     },
     {
       "en": "pick up",
       "ru": "поднять; забрать",
       "example": "Pick up that clamp.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Подними этот зажим."
     },
     {
       "en": "put down",
       "ru": "положить; опустить",
       "example": "Put the tray down.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Положи кабельный лоток."
     },
     {
       "en": "put away",
       "ru": "убрать на место",
       "example": "Put the tools away.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Убери инструмент на место."
     },
     {
       "en": "take out",
       "ru": "вынуть; вынести",
       "example": "Take out the old bolts.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вынь старые болты."
     },
     {
       "en": "hand over",
       "ru": "передать",
       "example": "Hand over the drill.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Передай дрель."
     },
     {
       "en": "hand in",
       "ru": "сдать",
       "example": "Hand in your Safe Pass.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Сдай свой Safe Pass."
     },
     {
       "en": "hold on",
       "ru": "подержать; подожди",
       "example": "Hold on — don't let go.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Держи — не отпускай."
     },
     {
       "en": "hang on",
       "ru": "подожди; подержи",
       "example": "Hang on a second.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Подожди секунду."
     },
     {
       "en": "look for",
       "ru": "искать",
       "example": "Look for the Unistrut.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Ищи Unistrut."
     },
     {
       "en": "look out",
       "ru": "осторожно",
       "example": "Look out!",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Осторожно!"
     },
     {
       "en": "watch out",
       "ru": "осторожно",
       "example": "Watch out for the cable.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Осторожно, кабель."
     },
     {
       "en": "look at",
       "ru": "смотреть на",
       "example": "Look at the mark.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Посмотри на отметку."
     },
     {
       "en": "stand by",
       "ru": "быть наготове",
       "example": "Stand by.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Будь наготове."
     },
     {
       "en": "stand clear",
       "ru": "отойти",
       "example": "Stand clear.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отойди."
     },
     {
       "en": "stand up",
       "ru": "встать",
       "example": "Stand up for the briefing.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Встань для брифинга."
     },
     {
       "en": "sit down",
       "ru": "сесть",
       "example": "Sit down in the cabin.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Сядь в вагончике."
     },
     {
       "en": "come in",
       "ru": "войти",
       "example": "Come in.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Входи."
     },
     {
       "en": "get in",
       "ru": "войти; сесть",
       "example": "Get in the van.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Садись в фургон."
     },
     {
       "en": "get out",
       "ru": "выйти",
       "example": "Get out of the way.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Уйди с дороги."
     },
     {
       "en": "come back",
       "ru": "вернуться",
       "example": "Come back after break.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вернись после перерыва."
     },
     {
       "en": "get back",
       "ru": "вернуться",
       "example": "Get back to the workplace.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вернись на рабочее место."
     },
     {
       "en": "go back",
       "ru": "вернуться назад",
       "example": "Go back to the bay.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вернись в отсек."
     },
     {
       "en": "go ahead",
       "ru": "давай; продолжай",
       "example": "Go ahead.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Давай."
     },
     {
       "en": "go on",
       "ru": "продолжать",
       "example": "Go on.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Продолжай."
     },
     {
       "en": "carry on",
       "ru": "продолжать",
       "example": "Carry on with the trays.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Продолжай работу с кабельными лотками."
     },
     {
       "en": "keep on",
       "ru": "продолжать",
       "example": "Keep on holding it.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Продолжай держать."
     },
     {
       "en": "set up",
       "ru": "установить; настроить",
       "example": "Set up the workplace.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Подготовь рабочее место."
     },
     {
       "en": "lay down",
-      "ru": "разложить",
+      "ru": "уложить",
       "example": "Lay down the workplace.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Уложи рабочее место."
     },
     {
       "en": "tidy up",
       "ru": "убрать",
       "example": "Tidy up before you leave.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Убери перед уходом."
     },
     {
       "en": "clean up",
       "ru": "убрать",
       "example": "Clean up the scrap.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Убери обрезки."
     },
     {
       "en": "pack up",
       "ru": "собрать вещи",
       "example": "Pack up for today.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Собирайся, на сегодня всё."
     },
     {
       "en": "clear out",
       "ru": "очистить",
       "example": "Clear out the area.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Очисти зону."
     },
     {
       "en": "check in",
       "ru": "отметиться",
       "example": "Check in at the gate.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отметься у ворот."
     },
     {
       "en": "check out",
       "ru": "проверить",
       "example": "Check out the drawing.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Посмотри чертёж."
     },
     {
       "en": "sign in",
       "ru": "расписаться на вход",
       "example": "Sign in at the cabin.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отметься в вагончике."
     },
     {
       "en": "sign out",
       "ru": "расписаться на выход",
       "example": "Sign out when you leave.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отметься на выходе, когда уходишь."
     },
     {
       "en": "find out",
       "ru": "узнать",
       "example": "Find out who is in charge.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Узнай, кто здесь главный."
     },
     {
       "en": "point out",
       "ru": "указать",
       "example": "Point out the mark.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Укажи на отметку."
     },
     {
       "en": "write down",
       "ru": "записать",
       "example": "Write down the measurement.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Запиши замер."
     },
     {
       "en": "fill in",
       "ru": "заполнить",
       "example": "Fill in the form.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Заполни форму."
     },
     {
       "en": "make sure",
       "ru": "убедиться",
       "example": "Make sure it's tight.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Убедись, что затянуто."
     },
     {
       "en": "give a hand",
       "ru": "помочь",
       "example": "Do you want me to give you a hand?",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Тебе помочь?"
     },
     {
       "en": "wire up",
       "ru": "развести проводку",
       "example": "Wire up the tray.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разведи проводку на кабельном лотке."
     },
     {
       "en": "screw in",
       "ru": "вкрутить",
       "example": "Screw in the bolt.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вкрути болт."
     },
     {
       "en": "tighten up",
       "ru": "затянуть",
       "example": "Tighten up that clamp.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Затяни этот зажим."
     },
     {
       "en": "measure up",
       "ru": "отмерить",
       "example": "Measure up the length.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отмерь длину."
     },
     {
       "en": "mark out",
       "ru": "разметить",
       "example": "Mark out the holes.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разметь отверстия."
     },
     {
       "en": "cut off",
       "ru": "отрезать; отключить",
       "example": "Cut off the power.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отключи питание."
     },
     {
       "en": "pull out",
       "ru": "вытянуть",
       "example": "Pull out the old screw.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вытащи старый шуруп."
     },
     {
       "en": "push in",
       "ru": "вдавить",
       "example": "Push it in.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Вдави это."
     },
     {
       "en": "put together",
       "ru": "собрать",
       "example": "Put the frame together.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Собери раму."
     },
     {
       "en": "take apart",
       "ru": "разобрать",
       "example": "Take it apart carefully.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разбери это осторожно."
     },
     {
       "en": "lock out",
       "ru": "блокировать (LOTO)",
       "example": "Lock out before you work.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Заблокируй оборудование перед работой."
     },
     {
       "en": "tag out",
       "ru": "бирка (LOTO)",
       "example": "Tag out the panel.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Повесь бирку на щит."
     },
     {
       "en": "climb up",
       "ru": "залезть",
       "example": "Climb up the ladder.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Залезь по лестнице."
     },
     {
       "en": "climb down",
       "ru": "слезть",
       "example": "Climb down slowly.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Спускайся медленно."
     },
     {
       "en": "slow down",
       "ru": "замедлить",
       "example": "Slow down.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Замедлись."
     },
     {
       "en": "hurry up",
       "ru": "поторопись",
       "example": "Hurry up.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Поторопись."
     },
     {
       "en": "break down",
       "ru": "сломаться",
       "example": "The drill broke down.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Дрель сломалась."
     },
     {
       "en": "run out",
       "ru": "закончиться",
       "example": "We've run out of clamps.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "У нас закончились зажимы."
     },
     {
       "en": "show up",
       "ru": "появиться",
       "example": "Show up on time.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Приходи вовремя."
     },
     {
       "en": "fall off",
       "ru": "упасть (с чего-то)",
       "example": "Don't let it fall off.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Не дай ему упасть."
     },
     {
       "en": "fall down",
       "ru": "упасть",
       "example": "Watch you don't fall down.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Смотри не упади."
     },
     {
       "en": "keep off",
       "ru": "не наступать",
       "example": "Keep off the wet floor.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Не наступай на мокрый пол."
     },
     {
       "en": "stay away",
       "ru": "держаться подальше",
       "example": "Stay away from the edge.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Держись подальше от края."
     },
     {
       "en": "cool down",
       "ru": "остыть",
       "example": "Let it cool down.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Дай ему остыть."
     },
     {
       "en": "get up",
       "ru": "встать (утром)",
       "example": "Get up early for induction.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Встань рано на инструктаж."
     },
     {
       "en": "wake up",
       "ru": "проснуться",
       "example": "Wake up — induction at eight.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Просыпайся — инструктаж в восемь."
     },
     {
       "en": "give back",
       "ru": "вернуть",
       "example": "Give back the keys.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Верни ключи."
     },
     {
       "en": "put back",
       "ru": "положить обратно",
       "example": "Put it back.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Положи обратно."
     },
     {
       "en": "take back",
       "ru": "забрать обратно",
       "example": "Take it back to the van.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Отнеси обратно в фургон."
     },
     {
       "en": "come with",
       "ru": "идти с",
       "example": "Come with me.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Иди со мной."
     },
     {
       "en": "deal with",
       "ru": "иметь дело с",
       "example": "Deal with the supervisor.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разберись с руководителем."
     },
     {
       "en": "sort out",
       "ru": "уладить; разобраться",
       "example": "Sort out the problem.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разберись с проблемой."
     },
     {
       "en": "look after",
       "ru": "присматривать за",
       "example": "Look after the tools.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Присмотри за инструментом."
     },
     {
       "en": "figure out",
       "ru": "понять; разобраться",
       "example": "Figure out the drawing.",
-      "category": "site"
+      "category": "site",
+      "example_ru": "Разберись с чертежом."
     }
   ]
 }

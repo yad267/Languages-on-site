@@ -406,7 +406,7 @@ enum TutorBankStore {
             "turn on": ("Can you turn on the light?", "Можешь включить свет?", 1),
             "turn off": ("Please turn off the power.", "Пожалуйста, выключи питание.", 1),
             "switch on": ("Switch on the panel.", "Включи щит.", 1),
-            "switch off": ("Switch off the isolator.", "Обесточь изолятор.", 1),
+            "switch off": ("Switch off the isolator.", "Выключи разъединитель.", 1),
             "put on": ("Put on your hard hat.", "Надень каску.", 1),
             "take off": ("Take off your gloves first.", "Сначала сними перчатки.", 1),
             "put back": ("Put the tools back.", "Положи инструменты обратно.", 1),
@@ -446,8 +446,9 @@ enum TutorBankStore {
             }
             let enEx = p.exampleEn.trimmingCharacters(in: .whitespacesAndNewlines)
             let ruEx = p.exampleRu.trimmingCharacters(in: .whitespacesAndNewlines)
-            let useEn = (enEx.isEmpty || enEx.localizedCaseInsensitiveContains("cable tray")) ? pre.en : enEx
-            let useRu = ruEx.isEmpty ? pre.ru : ruEx
+            let replaceExample = enEx.isEmpty || enEx.localizedCaseInsensitiveContains("cable tray")
+            let useEn = replaceExample ? pre.en : enEx
+            let useRu = (replaceExample || ruEx.isEmpty) ? pre.ru : ruEx
             return PhrasalEntry(
                 en: p.en, ru: p.ru,
                 exampleEn: useEn, exampleRu: useRu,

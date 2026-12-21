@@ -387,7 +387,7 @@
         },
         {
           "en": "De ocho a diez. La cocina está libre todo el día.",
-          "ru": "С восьми до десяти. Кухня весь день.",
+          "ru": "С восьми до десяти. Кухня свободна весь день.",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -489,7 +489,7 @@
         },
         {
           "en": "Hay una papelería a dos calles. Abre a las nueve.",
-          "ru": "Канцтовары через две улицы. Открывается в девять.",
+          "ru": "Канцелярский магазин через две улицы. Открывается в девять.",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
