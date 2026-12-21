@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Репетитор: phrasal ladder — gap → перевод → своё предложение + tap-to-hear (без проверки TTS).
+/// Репетитор: один экран — выбрать phrasal, при верном ответе сразу показать перевод.
 struct TutorPhrasalLadderView: View {
     var contentMode: TutorContentMode = .site
 
