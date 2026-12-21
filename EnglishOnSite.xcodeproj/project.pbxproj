@@ -111,6 +111,7 @@
 		EFD010FDDEAE4815810CFC39 /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 806B2BCEBA4B4D578DDBE38A /* Lesson.swift */; };
 		FC768F53D4014E7093A8E29F /* TranslateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28810E1B112840A3829F24AD /* TranslateView.swift */; };
 		A5KVBUTTONBUILD01 /* AskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5KVBUTTONFILE01 /* AskView.swift */; };
+		A5KVSAVESTOREB01 /* AskSaveStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5KVSAVESTOREF01 /* AskSaveStore.swift */; };
 		F101A2B3C4D5E6F708090A1C /* RoleplayScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = F101A2B3C4D5E6F708090A1B /* RoleplayScript.swift */; };
 		F102A2B3C4D5E6F708090A1C /* DocumentTextExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F102A2B3C4D5E6F708090A1B /* DocumentTextExtractor.swift */; };
 		F103A2B3C4D5E6F708090A1C /* RoleplayRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F103A2B3C4D5E6F708090A1B /* RoleplayRepository.swift */; };
@@ -210,6 +211,7 @@
 		1D4726A37135493386B965D0 /* SpeechSpeaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechSpeaker.swift; sourceTree = "<group>"; };
 		28810E1B112840A3829F24AD /* TranslateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslateView.swift; sourceTree = "<group>"; };
 		A5KVBUTTONFILE01 /* AskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskView.swift; sourceTree = "<group>"; };
+		A5KVSAVESTOREF01 /* AskSaveStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskSaveStore.swift; sourceTree = "<group>"; };
 		2C13E06267EB48959D5C7865 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
 		2EE0D6926DA44C44962EB7D4 /* VoiceCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCommands.swift; sourceTree = "<group>"; };
 		30BF5B1CD4A547C289A5DC8F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
@@ -483,6 +485,7 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				2C13E06267EB48959D5C7865 /* KeychainStore.swift */,
 				5D21590B68D2410C976EEBA1 /* LessonPlayer.swift */,
 				B66042CDB5E44E3B9EA8029A /* LibraryStore.swift */,
+				A5KVSAVESTOREF01 /* AskSaveStore.swift */,
 				L2BANKSWIFTFILE0002 /* LearningBankStore.swift */,
 				L1AUDIOSWIFTFILE0001 /* LibraryAudioStore.swift */,
 				FEAC115E41E945E098E09B0B /* PhoneLessonRelay.swift */,
@@ -771,6 +774,7 @@ C1BANKSTOREFILE001 /* TutorBankStore.swift */,
 				82EE3E4D3BDB4C3D9B45D318 /* SettingsView.swift in Sources */,
 				FC768F53D4014E7093A8E29F /* TranslateView.swift in Sources */,
 				A5KVBUTTONBUILD01 /* AskView.swift in Sources */,
+				A5KVSAVESTOREB01 /* AskSaveStore.swift in Sources */,
 			
 				L9ESPPRACTBUILD01 /* SpainPhrasePracticeView.swift in Sources */,
 			);

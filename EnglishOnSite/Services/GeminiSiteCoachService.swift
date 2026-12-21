@@ -272,7 +272,7 @@ final class GeminiSiteCoachService {
         \(langLine)source_hint: \(sourceHint.rawValue)
         text: \(trimmed)
         Ответ ТОЛЬКО JSON:
-        {"en":"...полный EN...","ru":"...полный RU...","tip_ru":"...","tag":"electrical","say_it":"...","colloquial_note_ru":null}
+        {"en":"...полный EN...","ru":"...полный RU...","tip_ru":"...","explain_ru":"1–2 коротких предложения по-русски, лёгкий тон: почему так, а не иначе; если фразовый — почему звучит именно так; если история реальная и короткая — скажи; если просто запомнить — скажи прямо. Не выдумывай историю.","tag":"electrical","say_it":"...","colloquial_note_ru":null}
         """
 
         let raw = try await generateJSON(
@@ -303,6 +303,7 @@ final class GeminiSiteCoachService {
             }
         }
 
+        let explain = explainFromJSON(raw)
         if sourceIsRU {
             return TranslationResult(
                 sourceText: trimmed,
@@ -310,6 +311,7 @@ final class GeminiSiteCoachService {
                 sourceIsRussian: true,
                 matched: true,
                 tipRu: analysis.tipRu,
+                explainRu: explain,
                 tag: analysis.tag,
                 fallbackSpokenRU: nil,
                 viaGemini: true
@@ -321,10 +323,18 @@ final class GeminiSiteCoachService {
             sourceIsRussian: false,
             matched: true,
             tipRu: analysis.tipRu,
+            explainRu: explain,
             tag: analysis.tag,
             fallbackSpokenRU: nil,
             viaGemini: true
         )
+    }
+
+    private func explainFromJSON(_ raw: String) -> String {
+        guard let data = raw.data(using: .utf8),
+              let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let text = obj["explain_ru"] as? String else { return "" }
+        return text.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     /// B17: canon conversational EN + RU (not telegraph; not raw STT).
@@ -1067,6 +1077,10 @@ final class GeminiSiteCoachService {
         Answer ONLY the question. Say what the thing is, the English name, and one short English line they can say.
         If a photo is attached, identify the object first.
         If you are not sure, set unclear=true and say so in Russian. Do not guess a name.
+        explain_ru: 1–2 short Russian sentences, light game-hint tone, not a lecture.
+        Say why this English and not another. If it is a phrasal, say why it sounds like that.
+        If the history is real and short, mention it. If it is only something to memorise, say that plainly.
+        Do not invent history. If unsure about the reason, say it is worth remembering, do not guess a story.
         Output ONLY JSON. No markdown.
         """
         let user = """
@@ -1078,6 +1092,7 @@ final class GeminiSiteCoachService {
           "name_en":"английское название",
           "say_en":"короткая фраза, которую можно сказать",
           "note_ru":"одна короткая подсказка или пусто",
+          "explain_ru":"лёгкое объяснение: почему так, фразовый или просто запомнить",
           "unclear":false
         }
         """
@@ -1112,6 +1127,7 @@ final class GeminiSiteCoachService {
             nameEn: name,
             sayEn: str("say_en"),
             noteRu: str("note_ru"),
+            explainRu: str("explain_ru"),
             unclear: unclear
         )
     }

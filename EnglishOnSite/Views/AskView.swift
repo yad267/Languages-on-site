@@ -1,10 +1,12 @@
 import SwiftUI
+import SwiftData
 import PhotosUI
 import UIKit
 
 /// «Спросить»: вопрос по-русски, можно с фото. Ответ — что это и как по-английски.
 struct AskView: View {
     @Environment(AppSettings.self) private var settings
+    @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
 
     @State private var question = ""
@@ -145,6 +147,14 @@ struct AskView: View {
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
+                if !a.explainRu.isEmpty {
+                    Text("Почему так")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(.secondary)
+                    Text(a.explainRu)
+                        .font(.body)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
             }
 
             Button {
@@ -158,12 +168,63 @@ struct AskView: View {
             }
             .buttonStyle(.bordered)
             .disabled(a.nameEn.isEmpty && a.sayEn.isEmpty)
+
+            if !a.unclear, !(a.nameEn.isEmpty && a.sayEn.isEmpty) {
+                Text("Сохранить")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(.secondary)
+                Button("В мои фразы") { save(a, to: .phrase) }
+                    .buttonStyle(.borderedProminent)
+                Button("Во фразовые") { save(a, to: .phrasal) }
+                    .buttonStyle(.bordered)
+                Button("В лесенку") { save(a, to: .ladder) }
+                    .buttonStyle(.bordered)
+            }
         }
         .padding(12)
         .background(
             RoundedRectangle(cornerRadius: 14, style: .continuous)
                 .fill(Color(.secondarySystemBackground))
         )
+    }
+
+    private enum SavePlace { case phrase, phrasal, ladder }
+
+    private func save(_ a: AskEnglishAnswer, to place: SavePlace) {
+        let name = a.nameEn.trimmingCharacters(in: .whitespacesAndNewlines)
+        let say = a.sayEn.trimmingCharacters(in: .whitespacesAndNewlines)
+        let ru = a.whatRu.trimmingCharacters(in: .whitespacesAndNewlines)
+        let phrase = say.isEmpty ? name : say
+        guard !phrase.isEmpty else { return }
+        switch place {
+        case .phrase:
+            LibraryStore.add(
+                context: modelContext,
+                source: .manual,
+                en: phrase,
+                ru: ru,
+                tipRu: a.noteRu,
+                tag: .other,
+                itemType: .myPhrase
+            )
+            note = "Сохранено в мои фразы"
+        case .phrasal:
+            let head = name.isEmpty ? phrase : name
+            if AskSaveStore.savePhrasal(en: head, ru: ru, exampleEn: phrase, exampleRu: ru) {
+                TutorBankStore.reload()
+                note = "Сохранено во фразовые"
+            } else {
+                note = "Не сохранилось"
+            }
+        case .ladder:
+            let head = name.isEmpty ? phrase : name
+            if AskSaveStore.saveSentence(en: head, ru: ru, exampleEn: phrase, exampleRu: ru) {
+                TutorBankStore.reload()
+                note = "Сохранено в лесенку"
+            } else {
+                note = "Не сохранилось"
+            }
+        }
     }
 
     private func clearPhoto() {

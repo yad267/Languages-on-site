@@ -6,6 +6,8 @@ struct TranslationResult {
     let sourceIsRussian: Bool
     let matched: Bool
     let tipRu: String
+    /// Light game-style note: why this English, not another.
+    var explainRu: String = ""
     let tag: LibraryTag
     let fallbackSpokenRU: String?
     var viaGemini: Bool = false
@@ -21,6 +23,7 @@ struct AskEnglishAnswer: Equatable {
     var nameEn: String
     var sayEn: String
     var noteRu: String
+    var explainRu: String
     var unclear: Bool
 }
 

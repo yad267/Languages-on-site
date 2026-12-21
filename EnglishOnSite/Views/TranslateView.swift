@@ -559,6 +559,15 @@ struct TranslateView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
 
+            if !r.explainRu.isEmpty {
+                Text("Почему так")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(.secondary)
+                Text(r.explainRu)
+                    .font(.body)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
             Button {
                 let en = r.sourceIsRussian ? r.translatedText : r.sourceText
                 speaker?.updateSettings(settings)

@@ -141,6 +141,15 @@ enum TutorBankStore {
             return true
         }
         phrasals = Self.enrichPhrasalExamples(phrasals)
+        let extras = AskSaveStore.phrasals() + AskSaveStore.sentences()
+        if !extras.isEmpty {
+            var seen = Set(phrasals.map { $0.en.lowercased() + "|" + $0.exampleEn.lowercased() })
+            for extra in extras {
+                let key = extra.en.lowercased() + "|" + extra.exampleEn.lowercased()
+                guard seen.insert(key).inserted else { continue }
+                phrasals.insert(extra, at: 0)
+            }
+        }
     }
 
     static func ensureLoaded() {
