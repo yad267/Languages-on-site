@@ -137,7 +137,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Найти отдел.",
       "your_role": "learner",
@@ -207,7 +208,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нет цены на товаре.",
       "your_role": "learner",
@@ -277,7 +279,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Вернуть товар.",
       "your_role": "learner",
@@ -347,7 +350,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Скидка / акция.",
       "your_role": "learner",
@@ -417,7 +421,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нужна помощь с размером.",
       "your_role": "learner",
@@ -487,7 +492,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Оплата картой не проходит.",
       "your_role": "learner",
@@ -557,7 +563,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Самообслуживание — помощь.",
       "your_role": "learner",
@@ -627,7 +634,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Спросить про аллергены.",
       "your_role": "learner",
@@ -697,7 +705,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Заказать торт.",
       "your_role": "learner",
@@ -767,7 +776,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Пакеты / экология.",
       "your_role": "learner",
@@ -837,7 +847,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Товар закончился.",
       "your_role": "learner",
@@ -907,7 +918,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Попросить отложить товар.",
       "your_role": "learner",
@@ -977,7 +989,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Билет на поезд.",
       "your_role": "learner",
@@ -1047,7 +1060,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Задержка рейса.",
       "your_role": "learner",
@@ -1117,7 +1131,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Такси / трансфер.",
       "your_role": "learner",
@@ -1187,7 +1202,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отель — ранний заезд.",
       "your_role": "learner",
@@ -1257,7 +1273,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Потерянный багаж.",
       "your_role": "learner",
@@ -1292,8 +1309,8 @@
           "practice": false
         },
         {
-          "en": "How long usually?",
-          "ru": "Обычно сколько ждать?",
+          "en": "How long does it usually take?",
+          "ru": "Обычно сколько это занимает?",
           "role": "traveller",
           "tip_ru": null,
           "practice": true
@@ -1327,7 +1344,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда авто.",
       "your_role": "learner",
@@ -1397,7 +1415,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Спросить дорогу.",
       "your_role": "learner",
@@ -1467,7 +1486,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обмен валюты.",
       "your_role": "learner",
@@ -1537,7 +1557,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Билет в музей.",
       "your_role": "learner",
@@ -1607,7 +1628,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Пропущенная остановка.",
       "your_role": "learner",
@@ -1677,7 +1699,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Регистрация на рейс онлайн не работает.",
       "your_role": "learner",
@@ -1747,7 +1770,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отмена брони отеля.",
       "your_role": "learner",
@@ -1817,7 +1841,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Протечка крана.",
       "your_role": "learner",
@@ -1838,8 +1863,8 @@
           "practice": false
         },
         {
-          "en": "Steady under the handle.",
-          "ru": "Струя из‑под ручки.",
+          "en": "There is a steady stream under the handle.",
+          "ru": "Из-под ручки идёт постоянная струя.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -1887,7 +1912,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отопление не работает.",
       "your_role": "learner",
@@ -1957,7 +1983,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Соседи шумят.",
       "your_role": "learner",
@@ -1992,8 +2019,8 @@
           "practice": false
         },
         {
-          "en": "OK, I'll note tonight.",
-          "ru": "Ок, сегодня оставлю записку.",
+          "en": "OK, I'll leave a note tonight.",
+          "ru": "Хорошо, сегодня вечером оставлю записку.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2012,8 +2039,8 @@
           "ru": "Соседи шумят после одиннадцати."
         },
         {
-          "en": "I'll note tonight.",
-          "ru": "Сегодня оставлю записку."
+          "en": "I'll leave a note tonight.",
+          "ru": "Сегодня вечером оставлю записку."
         }
       ],
       "created_by": "pack_section",
@@ -2027,7 +2054,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда — продление.",
       "your_role": "learner",
@@ -2097,7 +2125,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ключи / доступ.",
       "your_role": "learner",
@@ -2167,7 +2196,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Интернет дома.",
       "your_role": "learner",
@@ -2237,7 +2267,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Стиралка течёт.",
       "your_role": "learner",
@@ -2307,7 +2338,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Гости / правила дома.",
       "your_role": "learner",
@@ -2377,7 +2409,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Счёт за электричество.",
       "your_role": "learner",
@@ -2447,7 +2480,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Парковка у дома.",
       "your_role": "learner",
@@ -2517,7 +2551,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Заселение — опись.",
       "your_role": "learner",
@@ -2587,7 +2622,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Выселение — уборка.",
       "your_role": "learner",
@@ -2657,7 +2693,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Предложить встречу.",
       "your_role": "learner",
@@ -2727,7 +2764,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Перенести встречу.",
       "your_role": "learner",
@@ -2797,7 +2835,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Выбрать место.",
       "your_role": "learner",
@@ -2867,7 +2906,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Первый разговор — хобби.",
       "your_role": "learner",
@@ -2937,7 +2977,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Оплатить счёт.",
       "your_role": "learner",
@@ -3007,7 +3048,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Знакомство с друзьями.",
       "your_role": "learner",
@@ -3077,7 +3119,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Границы — медленнее.",
       "your_role": "learner",
@@ -3147,7 +3190,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Онлайн‑чат — предложить звонок.",
       "your_role": "learner",
@@ -3217,7 +3261,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Комплимент без давления.",
       "your_role": "learner",
@@ -3287,7 +3332,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "После встречи — follow‑up.",
       "your_role": "learner",
@@ -3315,8 +3361,8 @@
           "practice": true
         },
         {
-          "en": "Yes. Midweek?",
-          "ru": "Да. Середина недели?",
+          "en": "Yes. In the middle of the week?",
+          "ru": "Да. В середине недели?",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3357,7 +3403,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отказ вежливо.",
       "your_role": "learner",
@@ -3427,7 +3474,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Безопасность первой встречи.",
       "your_role": "learner",
@@ -3441,8 +3489,8 @@
           "practice": true
         },
         {
-          "en": "Agreed. Daytime?",
-          "ru": "Согласен. Днём?",
+          "en": "Agreed. Shall we meet in the daytime?",
+          "ru": "Согласен. Встретимся днём?",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3497,7 +3545,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Стол на двоих.",
       "your_role": "learner",
@@ -3567,7 +3616,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аллергия.",
       "your_role": "learner",
@@ -3637,7 +3687,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Рекомендация блюда.",
       "your_role": "learner",
@@ -3707,7 +3758,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изменить заказ.",
       "your_role": "learner",
@@ -3777,7 +3829,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Счёт и чаевые.",
       "your_role": "learner",
@@ -3847,7 +3900,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Бронь не нашли.",
       "your_role": "learner",
@@ -3917,7 +3971,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Брать с собой.",
       "your_role": "learner",
@@ -3987,7 +4042,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Кофейня — заказ.",
       "your_role": "learner",
@@ -4057,7 +4113,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Блюдо не то.",
       "your_role": "learner",
@@ -4127,7 +4184,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Веган‑опции.",
       "your_role": "learner",
@@ -4197,7 +4255,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Слишком долго ждать.",
       "your_role": "learner",
@@ -4267,7 +4326,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Десерт / кофе после.",
       "your_role": "learner",
@@ -4302,7 +4362,7 @@
           "practice": false
         },
         {
-          "en": "Two americano.",
+          "en": "Two Americanos.",
           "ru": "Два американо.",
           "role": "guest",
           "tip_ru": null,
@@ -4337,7 +4397,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Статус задачи.",
       "your_role": "learner",
@@ -4407,7 +4468,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Просить дедлайн.",
       "your_role": "learner",
@@ -4477,7 +4539,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Созвон / календарь.",
       "your_role": "learner",
@@ -4547,7 +4610,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Больничный.",
       "your_role": "learner",
@@ -4617,7 +4681,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обратная связь.",
       "your_role": "learner",
@@ -4687,7 +4752,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Новый коллега.",
       "your_role": "learner",
@@ -4757,7 +4823,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Принтер / офисная техника.",
       "your_role": "learner",
@@ -4827,7 +4894,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Удалёнка.",
       "your_role": "learner",
@@ -4897,7 +4965,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конфликт приоритетов.",
       "your_role": "learner",
@@ -4967,7 +5036,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Подготовка к презентации.",
       "your_role": "learner",
@@ -5037,7 +5107,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Зарплата / payroll вопрос.",
       "your_role": "learner",
@@ -5107,7 +5178,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец дня — хэндовер.",
       "your_role": "learner",

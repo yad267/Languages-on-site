@@ -72,12 +72,25 @@ enum SectionLessonStore {
         pack(for: track).sections
     }
 
-    static func lessons(sectionId: String, track: AppLearningMode) -> [Lesson] {
+    static func lessons(sectionId: String, track: AppLearningMode, level: CEFRLevel? = nil) -> [Lesson] {
         let pack = pack(for: track)
         let ids = Set(pack.sections.first(where: { $0.id == sectionId })?.lessonIds ?? [])
         return pack.lessons
             .filter { ids.contains($0.id) }
+            .filter { lesson in
+                guard let level else { return true }
+                return lesson.tags.contains(level.rawValue)
+            }
             .sorted { ($0.order ?? 0) < ($1.order ?? 0) }
+    }
+
+    static func levels(track: AppLearningMode) -> [CEFRLevel] {
+        let tags = Set(pack(for: track).lessons.flatMap(\.tags))
+        return CEFRLevel.allCases.filter { tags.contains($0.rawValue) }
+    }
+
+    static func lessonCount(sectionId: String, track: AppLearningMode, level: CEFRLevel) -> Int {
+        lessons(sectionId: sectionId, track: track, level: level).count
     }
 
     static func lesson(id: String) -> Lesson? {

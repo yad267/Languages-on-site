@@ -9,7 +9,8 @@
       "title_ru": "Ворота и Safe Pass",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · первый день. Ворота / КПП на объекте в Ireland.",
       "your_role": "electrician",
@@ -81,7 +82,8 @@
       "title_ru": "Инструктаж и аварийный сбор",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · правила объекта и аварийный сбор (Ireland).",
       "your_role": "electrician",
@@ -153,7 +155,8 @@
       "title_ru": "СИЗ — можно на объект",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · полный СИЗ и допуск на сайт (Ireland).",
       "your_role": "electrician",
@@ -227,7 +230,8 @@
       "title_ru": "Tray и basket",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · кабель на объекте Ireland. Tray и basket.",
       "your_role": "electrician",
@@ -298,7 +302,8 @@
       "title_ru": "Trunking",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · trunking по стене / потолку.",
       "your_role": "electrician",
@@ -369,7 +374,8 @@
       "title_ru": "Unistrut и шпилька",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · Unistrut и threaded rod под потолком.",
       "your_role": "electrician",
@@ -439,7 +445,8 @@
       "title_ru": "Замер и резка",
       "tags": [
         "tools",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · замер и резка tray / Unistrut.",
       "your_role": "electrician",
@@ -510,7 +517,8 @@
       "title_ru": "Подвесить tray",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · подвеска tray на объекте.",
       "your_role": "electrician",
@@ -580,7 +588,8 @@
       "title_ru": "Земля и порядок",
       "tags": [
         "safety",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · заземление лотка и уборка трассы.",
       "your_role": "electrician",

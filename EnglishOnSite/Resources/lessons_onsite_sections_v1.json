@@ -117,7 +117,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Утренний брифинг: план на день.",
       "your_role": "electrician",
@@ -187,7 +188,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Подъём материалов — куда нести.",
       "your_role": "electrician",
@@ -257,7 +259,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Опасная зона — нельзя заходить.",
       "your_role": "electrician",
@@ -271,8 +274,8 @@
           "practice": true
         },
         {
-          "en": "Yes. Live works behind that tape.",
-          "ru": "Да. За той лентой идут работы под напряжением.",
+          "en": "Yes. There is live electrical work behind that tape.",
+          "ru": "Да. За той лентой идут электромонтажные работы под напряжением.",
           "role": "foreman",
           "tip_ru": "Live works — работы под напряжением.",
           "practice": false
@@ -327,7 +330,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Доступ к кабельному лотку — лестница-платформа.",
       "your_role": "electrician",
@@ -369,7 +373,7 @@
           "practice": true
         },
         {
-          "en": "Someone foot the base if it wobbles.",
+          "en": "If it wobbles, someone should hold the base.",
           "ru": "Если шатается, пусть кто-нибудь держит основание.",
           "role": "foreman",
           "tip_ru": null,
@@ -397,7 +401,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Поставка кабельного короба опаздывает.",
       "your_role": "electrician",
@@ -467,7 +472,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ветер на крыше — стоп работы.",
       "your_role": "electrician",
@@ -537,7 +543,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Разметка перед сверлением.",
       "your_role": "electrician",
@@ -607,7 +614,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сантехники в том же стояке.",
       "your_role": "electrician",
@@ -677,7 +685,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец смены — уборка и передача.",
       "your_role": "electrician",
@@ -747,7 +756,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Порез — аптечка и акт.",
       "your_role": "electrician",
@@ -817,7 +827,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Клиент на площадке — коротко.",
       "your_role": "electrician",
@@ -887,7 +898,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ночной тихий режим у жилья.",
       "your_role": "electrician",
@@ -957,7 +969,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обход с заказчиком — точки камер.",
       "your_role": "electrician",
@@ -1027,7 +1040,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Питание камеры — PoE.",
       "your_role": "electrician",
@@ -1097,7 +1111,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Витая пара без заломов.",
       "your_role": "electrician",
@@ -1132,8 +1147,8 @@
           "practice": false
         },
         {
-          "en": "Loop at both ends, labelled.",
-          "ru": "Петля с обоих концов, с маркировкой.",
+          "en": "Leave a loop at both ends, and label it.",
+          "ru": "Оставь петлю с обоих концов и промаркируй её.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1167,7 +1182,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "NVR — пароль и удалёнка.",
       "your_role": "electrician",
@@ -1218,8 +1234,8 @@
       ],
       "say_today": [
         {
-          "en": "Need the admin password.",
-          "ru": "Нужен пароль админа."
+          "en": "I need the admin password.",
+          "ru": "Мне нужен пароль администратора."
         },
         {
           "en": "I'll create two user accounts.",
@@ -1237,7 +1253,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Камера смотрит в стену.",
       "your_role": "electrician",
@@ -1307,7 +1324,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ночная засветка.",
       "your_role": "electrician",
@@ -1377,7 +1395,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Запись остановилась.",
       "your_role": "electrician",
@@ -1447,7 +1466,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Приложение не находит NVR.",
       "your_role": "electrician",
@@ -1517,7 +1537,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Кабель перерезали.",
       "your_role": "electrician",
@@ -1587,7 +1608,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Передача объекта.",
       "your_role": "electrician",
@@ -1657,7 +1679,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ложные тревоги по движению.",
       "your_role": "electrician",
@@ -1727,7 +1750,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ещё одна камера на склад.",
       "your_role": "electrician",
@@ -1762,7 +1786,7 @@
           "practice": false
         },
         {
-          "en": "Licensed and recording.",
+          "en": "It is licensed and recording.",
           "ru": "Лицензия есть, запись идёт.",
           "role": "technician",
           "tip_ru": null,
@@ -1797,7 +1821,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Регистрация на induction.",
       "your_role": "electrician",
@@ -1867,7 +1892,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "PPE — что надеть.",
       "your_role": "electrician",
@@ -1937,7 +1963,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Аварийные выходы.",
       "your_role": "electrician",
@@ -1979,7 +2006,7 @@
           "practice": true
         },
         {
-          "en": "Your supervisor with your name checked off.",
+          "en": "Report to your supervisor after your name is checked off.",
           "ru": "Своему руководителю — после того как вас отметили в списке.",
           "role": "supervisor",
           "tip_ru": null,
@@ -2007,7 +2034,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Разрешения на работы.",
       "your_role": "electrician",
@@ -2077,7 +2105,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изоляция / LOTO.",
       "your_role": "electrician",
@@ -2147,7 +2176,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сообщить об опасности.",
       "your_role": "electrician",
@@ -2217,7 +2247,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Работа на высоте.",
       "your_role": "electrician",
@@ -2287,7 +2318,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Химия / SDS.",
       "your_role": "electrician",
@@ -2301,7 +2333,7 @@
           "practice": true
         },
         {
-          "en": "Folder on the wall in the store.",
+          "en": "The folder is on the wall in the store.",
           "ru": "Папка на стене на складе.",
           "role": "supervisor",
           "tip_ru": null,
@@ -2357,7 +2389,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Первая помощь.",
       "your_role": "electrician",
@@ -2427,7 +2460,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Транспорт на площадке.",
       "your_role": "electrician",
@@ -2497,7 +2531,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Электричество — чужие щиты.",
       "your_role": "electrician",
@@ -2567,7 +2602,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец induction — вопросы.",
       "your_role": "electrician",
@@ -2637,7 +2673,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изоляция фидера перед работой.",
       "your_role": "electrician",
@@ -2707,7 +2744,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Кабель не тот сечением.",
       "your_role": "electrician",
@@ -2777,7 +2815,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Розетка не работает — диагностика.",
       "your_role": "electrician",
@@ -2847,15 +2886,16 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Подключение светильников.",
       "your_role": "electrician",
       "partner_role": "foreman",
       "lines": [
         {
-          "en": "Are these fittings LED drivers included?",
-          "ru": "В этих светильниках драйверы в комплекте?",
+          "en": "Are LED drivers included with these fittings?",
+          "ru": "В комплекте с этими светильниками есть светодиодные драйверы?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -2917,7 +2957,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Щит — маркировка.",
       "your_role": "electrician",
@@ -2945,8 +2986,8 @@
           "practice": true
         },
         {
-          "en": "Temporary OK, permanent tomorrow.",
-          "ru": "Временные ок, постоянные завтра.",
+          "en": "Temporary tags are fine. Permanent labels tomorrow.",
+          "ru": "Временные бирки можно. Постоянные подписи — завтра.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2987,7 +3028,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Генератор на время отключения.",
       "your_role": "electrician",
@@ -3057,7 +3099,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Трасса в штробе — глубина.",
       "your_role": "electrician",
@@ -3127,7 +3170,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Тест УЗО.",
       "your_role": "electrician",
@@ -3169,8 +3213,8 @@
           "practice": false
         },
         {
-          "en": "Retest passed. Logged.",
-          "ru": "Повторный тест ок. Записал.",
+          "en": "The retest passed. I logged it.",
+          "ru": "Повторная проверка пройдена. Я это записал.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3197,7 +3241,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Клиент просит доп. розетки.",
       "your_role": "electrician",
@@ -3267,7 +3312,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Короткое замыкание при включении.",
       "your_role": "electrician",
@@ -3337,7 +3383,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Уличное освещение.",
       "your_role": "electrician",
@@ -3407,7 +3454,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сдача электрики — документы.",
       "your_role": "electrician",
@@ -3477,7 +3525,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нет нужного бита.",
       "your_role": "electrician",
@@ -3547,7 +3596,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Лазерный уровень сел.",
       "your_role": "electrician",
@@ -3617,7 +3667,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Дрель греется.",
       "your_role": "electrician",
@@ -3687,7 +3738,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Мультиметр чужой — не брать.",
       "your_role": "electrician",
@@ -3757,7 +3809,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Стремянка повреждена.",
       "your_role": "electrician",
@@ -3827,7 +3880,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Нужен кабельный нож / стриппер.",
       "your_role": "electrician",
@@ -3855,8 +3909,8 @@
           "practice": true
         },
         {
-          "en": "Still usable? Or replace?",
-          "ru": "Ещё можно? Или менять?",
+          "en": "Is it still usable, or should I replace it?",
+          "ru": "Им ещё можно пользоваться или заменить?",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3870,7 +3924,7 @@
         },
         {
           "en": "Put the order on the board.",
-          "ru": "Заявку на доску.",
+          "ru": "Повесь заявку на доску.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3897,7 +3951,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Генераторный удлинитель.",
       "your_role": "electrician",
@@ -3967,7 +4022,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аккумуляторы разряжены.",
       "your_role": "electrician",
@@ -4037,7 +4093,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда перфоратора.",
       "your_role": "electrician",
@@ -4107,7 +4164,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Калибровка динамометрического ключа.",
       "your_role": "electrician",
@@ -4177,7 +4235,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Порядок на тележке.",
       "your_role": "electrician",
@@ -4247,7 +4306,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сдача инструмента в конце дня.",
       "your_role": "electrician",
@@ -4318,7 +4378,8 @@
         "onsite",
         "construction",
         "dialogue",
-        "site_commands"
+        "site_commands",
+        "A1"
       ],
       "scene_ru": "Бригадир даёт короткие команды на объекте.",
       "your_role": "electrician",

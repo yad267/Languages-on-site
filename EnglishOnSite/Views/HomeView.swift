@@ -26,11 +26,20 @@ struct HomeView: View {
 
             switch mode {
             case .onSite:
-                onsiteSections
+                Group {
+                    levelSections(track: .onSite, title: "Уровни · Onsite")
+                    onsiteSections
+                }
             case .regular:
-                regularSections
+                Group {
+                    levelSections(track: .regular, title: "Уровни · Regular")
+                    regularSections
+                }
             case .spain:
-                spainSections
+                Group {
+                    levelSections(track: .spain, title: "Уровни · España")
+                    spainSections
+                }
             }
         }
         .listStyle(.insetGrouped)
@@ -117,6 +126,28 @@ struct HomeView: View {
     }
 
     @ViewBuilder
+    private func levelSections(track: AppLearningMode, title: String) -> some View {
+        let levels = SectionLessonStore.levels(track: track)
+        if !levels.isEmpty {
+            Section(title) {
+                ForEach(levels) { level in
+                    NavigationLink {
+                        LevelSectionsListView(track: track, level: level)
+                    } label: {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(level.titleRU).font(.headline)
+                            Text(level.blurbRU)
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding(.vertical, 2)
+                    }
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
     private var spainSections: some View {
         Section("Разделы · España · Валенсия") {
             ForEach(SectionLessonStore.sections(track: .spain)) { sec in
@@ -150,12 +181,55 @@ struct HomeView: View {
     }
 }
 
+struct LevelSectionsListView: View {
+    let track: AppLearningMode
+    let level: CEFRLevel
+
+    private var sections: [LessonSectionInfo] {
+        SectionLessonStore.sections(track: track).filter {
+            SectionLessonStore.lessonCount(sectionId: $0.id, track: track, level: level) > 0
+        }
+    }
+
+    var body: some View {
+        List {
+            Section {
+                Text(level.blurbRU)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+            Section("Разделы · \(level.rawValue)") {
+                ForEach(sections) { sec in
+                    NavigationLink {
+                        SectionLessonsListView(track: track, section: sec, level: level)
+                    } label: {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(sec.titleRu).font(.headline)
+                            Text(sec.titleEn)
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                            Text("\(SectionLessonStore.lessonCount(sectionId: sec.id, track: track, level: level)) уроков")
+                                .font(.caption2.weight(.semibold))
+                                .foregroundStyle(.tertiary)
+                        }
+                        .padding(.vertical, 2)
+                    }
+                }
+            }
+        }
+        .listStyle(.insetGrouped)
+        .navigationTitle(level.titleRU)
+        .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
 struct SectionLessonsListView: View {
     let track: AppLearningMode
     let section: LessonSectionInfo
+    var level: CEFRLevel? = nil
 
     private var lessons: [Lesson] {
-        SectionLessonStore.lessons(sectionId: section.id, track: track)
+        SectionLessonStore.lessons(sectionId: section.id, track: track, level: level)
     }
 
     var body: some View {
@@ -182,6 +256,11 @@ struct SectionLessonsListView: View {
                                 .font(.caption)
                                 .foregroundStyle(.tertiary)
                                 .lineLimit(2)
+                            if let level = CEFRLevel.allCases.first(where: { lesson.tags.contains($0.rawValue) }) {
+                                Text(level.rawValue)
+                                    .font(.caption2.weight(.semibold))
+                                    .foregroundStyle(.secondary)
+                            }
                             if let first = lesson.lines.first?.en, !first.isEmpty {
                                 Text(first)
                                     .font(.caption2)
