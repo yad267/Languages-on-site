@@ -85,8 +85,7 @@ enum SectionLessonStore {
     }
 
     static func levels(track: AppLearningMode) -> [CEFRLevel] {
-        let tags = Set(pack(for: track).lessons.flatMap(\.tags))
-        return CEFRLevel.allCases.filter { tags.contains($0.rawValue) }
+        CEFRLevel.allCases
     }
 
     static func lessonCount(sectionId: String, track: AppLearningMode, level: CEFRLevel) -> Int {

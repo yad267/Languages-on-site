@@ -1414,5 +1414,431 @@
     "ru": "Да, после оплаты сбора, если норма не устанавливает бесплатность.",
     "tag": "spain",
     "tip_ru": ""
+  },
+  {
+    "en": "Solicito que revisen la negativa, porque el parte de entrega ya recogía el daño que ahora se me imputa.",
+    "ru": "Прошу пересмотреть отказ, потому что в акте выдачи уже было указано повреждение, которое мне теперь вменяют.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "El parte de devolución lo describe como un daño nuevo.",
+    "ru": "Акт возврата описывает его как новое повреждение.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Entonces compare las fotografías de entrega y de devolución antes de mantener el cargo.",
+    "ru": "Тогда сравните фотографии выдачи и возврата, прежде чем оставлять списание.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puedo pedir esa comparación, pero no puedo anular el cargo yo solo.",
+    "ru": "Я могу запросить это сравнение, но сам не могу отменить списание.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Le agradecería que la solicitud quede registrada y que la respuesta indique el motivo por escrito.",
+    "ru": "Я был бы признателен, если бы запрос зарегистрировали и в ответе письменно указали причину.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Queda registrada. Le responderemos cuando se hayan comparado las fotografías.",
+    "ru": "Запрос зарегистрирован. Мы ответим вам, когда фотографии будут сравнены.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "En la reserva no figuraba ningún recargo nocturno, y aun así se ha cobrado.",
+    "ru": "В брони не была указана никакая ночная доплата, и тем не менее её списали.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "El recargo se aplica si la llegada es después de medianoche.",
+    "ru": "Доплата применяется, если прибытие после полуночи.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Llegué a las once y media, y el registro de entrada lo confirma. El recargo no debería aplicarse.",
+    "ru": "Я прибыл в половине двенадцатого, и запись о заселении это подтверждает. Доплату не следует применять.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Voy a revisar el registro.",
+    "ru": "Я проверю запись.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Si el registro confirma la hora, le pido que anule el recargo y me lo confirme por escrito.",
+    "ru": "Если запись подтверждает время, прошу отменить доплату и подтвердить это письменно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "El registro confirma las once y media. Anulo el recargo y le doy el justificante.",
+    "ru": "Запись подтверждает половину двенадцатого. Я отменяю доплату и даю вам подтверждение.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Buenos días. ¿Dónde está el mostrador de documentos?",
+    "ru": "Доброе утро. Где стойка документов?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Al fondo, a la derecha.",
+    "ru": "В глубине, справа.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Necesito cita?",
+    "ru": "Мне нужна предварительная запись?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. ¿Tiene la confirmación?",
+    "ru": "Да. У вас есть подтверждение?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, aquí está.",
+    "ru": "Да, вот оно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias. Espere cuando llamen su número.",
+    "ru": "Спасибо. Подождите, когда назовут ваш номер.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Antes de pagar, ¿puede confirmar que este plato se preparó sin frutos secos?",
+    "ru": "Прежде чем платить, можете подтвердить, что это блюдо приготовили без орехов?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, la cocina lo preparó aparte.",
+    "ru": "Да, кухня приготовила его отдельно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias. En la cuenta también aparece un postre que no pedí.",
+    "ru": "Спасибо. В счёте также есть десерт, который я не заказывал.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Tiene razón. Lo quito ahora.",
+    "ru": "Вы правы. Я сейчас его уберу.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Puede traerme la cuenta corregida?",
+    "ru": "Можете принести исправленный счёт?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Aquí tiene. El total ya está corregido.",
+    "ru": "Вот. Итог уже исправлен.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Quiero que quede constancia de que el plato llegó con un ingrediente que yo había excluido por alergia.",
+    "ru": "Я хочу, чтобы было зафиксировано, что блюдо принесли с ингредиентом, который я исключил из-за аллергии.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "La cocina dice que fue un error de montaje.",
+    "ru": "Кухня говорит, что это была ошибка при сборке блюда.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Lo acepto como explicación, pero necesito que el encargado lo anote y que no se cobre el plato.",
+    "ru": "Я принимаю это как объяснение, но мне нужно, чтобы ответственный это записал и чтобы блюдо не включали в счёт.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puedo retirar el plato de la cuenta.",
+    "ru": "Я могу убрать блюдо из счёта.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias. También le pido una nota breve con la hora y lo ocurrido.",
+    "ru": "Спасибо. Также прошу короткую запись со временем и тем, что произошло.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Se la preparo ahora.",
+    "ru": "Я подготовлю её сейчас.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "No le pido una garantía absoluta. Le pido que la cocina confirme, antes de servir, que el plato no ha estado en contacto con frutos secos.",
+    "ru": "Я не прошу абсолютной гарантии. Я прошу, чтобы кухня до подачи подтвердила, что блюдо не контактировало с орехами.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "No podemos garantizarlo al cien por cien.",
+    "ru": "Мы не можем гарантировать это на сто процентов.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Entonces no puedo aceptar el plato. Prefiero una alternativa que la cocina sí pueda confirmar.",
+    "ru": "Тогда я не могу принять это блюдо. Я предпочитаю вариант, который кухня действительно может подтвердить.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puedo ofrecer una ensalada preparada aparte.",
+    "ru": "Я могу предложить салат, приготовленный отдельно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, siempre que confirmen que los utensilios también se han cambiado.",
+    "ru": "Да, при условии что подтвердят, что приборы тоже заменили.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Lo confirmo con la cocina y se lo digo antes de prepararla.",
+    "ru": "Я уточню это на кухне и скажу вам, прежде чем его готовить.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Presento esta reclamación porque el ticket estaba en vigor cuando se impuso la multa.",
+    "ru": "Я подаю эту жалобу, потому что талон действовал в момент, когда был выписан штраф.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Tiene el ticket y la hora exacta?",
+    "ru": "У вас есть талон и точное время?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí. El ticket cubría hasta las ocho, y la multa indica las siete y media.",
+    "ru": "Да. Талон действовал до восьми, а в штрафе указано половина восьмого.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puede dejar la documentación aquí.",
+    "ru": "Вы можете оставить документы здесь.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Cuál es el plazo para recibir una respuesta?",
+    "ru": "Какой срок для получения ответа?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "La respuesta suele llegar en un mes.",
+    "ru": "Ответ обычно приходит в течение месяца.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Solicito acceso a las fotografías y al registro horario en los que se basa la multa, porque la documentación que tengo apunta a otra hora.",
+    "ru": "Прошу предоставить доступ к фотографиям и к записи времени, на которых основан штраф, потому что имеющиеся у меня документы указывают на другое время.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "El acceso puede solicitarse por escrito.",
+    "ru": "Доступ можно запросить письменно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Entonces dejo la solicitud ahora. Si se deniega alguna parte, necesito que la denegación indique el motivo.",
+    "ru": "Тогда я оставляю заявление сейчас. Если в какой-либо части откажут, мне нужно, чтобы в отказе была указана причина.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "La solicitud queda registrada.",
+    "ru": "Заявление зарегистрировано.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿En qué plazo debo recibir la respuesta?",
+    "ru": "В какой срок я должен получить ответ?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "En el plazo indicado en el resguardo que le voy a entregar.",
+    "ru": "В срок, указанный в подтверждении, которое я вам сейчас выдам.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Cada cuántas horas tomo esta medicina?",
+    "ru": "Каждые сколько часов принимать это лекарство?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Cada ocho horas, con agua.",
+    "ru": "Каждые восемь часов, запивая водой.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿La tomo antes o después de comer?",
+    "ru": "Принимать до еды или после?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Después de comer.",
+    "ru": "После еды.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Si mañana sigo igual, ¿vuelvo aquí o voy al médico?",
+    "ru": "Если завтра мне будет так же, вернуться сюда или идти к врачу?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Si no mejora, vaya al médico.",
+    "ru": "Если не станет лучше, идите к врачу.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "He perdido el pasaporte y ya he avisado al hostal y a la policía local.",
+    "ru": "Я потерял паспорт и уже сообщил в хостел и в местную полицию.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Tiene el número de la denuncia?",
+    "ru": "У вас есть номер заявления?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Todavía no. Me lo darán esta tarde. Mientras tanto, necesito saber qué documento puedo mostrar.",
+    "ru": "Пока нет. Мне дадут его сегодня вечером. А пока мне нужно знать, какой документ я могу показать.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puede mostrar una copia y la denuncia cuando la tenga.",
+    "ru": "Вы можете показать копию и заявление, когда оно у вас будет.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Gracias. ¿Debo bloquear también la tarjeta si estaba con el pasaporte?",
+    "ru": "Спасибо. Нужно ли также заблокировать карту, если она была вместе с паспортом?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, bloquéela si no la encuentra.",
+    "ru": "Да, заблокируйте её, если не найдёте.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Tomo otro medicamento cada mañana. ¿Puedo tomar este también, o debo consultar antes al médico?",
+    "ru": "Я принимаю другое лекарство каждое утро. Могу ли я принимать и это, или сначала нужно проконсультироваться с врачом?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "¿Qué medicamento toma por la mañana?",
+    "ru": "Какое лекарство вы принимаете утром?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Un anticoagulante. Por eso no quiero mezclar nada sin confirmarlo.",
+    "ru": "Антикоагулянт. Поэтому я не хочу ничего смешивать без подтверждения.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "En ese caso, no tome este medicamento sin hablar antes con el médico.",
+    "ru": "В таком случае не принимайте это лекарство, не поговорив сначала с врачом.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "De acuerdo. ¿Hay algo que sí pueda tomar mientras tanto para el dolor?",
+    "ru": "Хорошо. Есть ли что-то, что я всё же могу принять пока от боли?",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Eso también debe confirmarlo el médico, precisamente por el anticoagulante.",
+    "ru": "Это тоже должен подтвердить врач, именно из-за антикоагулянта.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Solicito que la negativa a emitir el justificante quede motivada por escrito, porque la necesito para el seguro.",
+    "ru": "Прошу письменно обосновать отказ выдать справку, потому что она нужна мне для страховки.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "No emitimos justificantes para consultas sin receta.",
+    "ru": "Мы не выдаём справки по обращениям без рецепта.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Entiendo la norma, pero necesito que esa norma y su aplicación a mi caso consten por escrito.",
+    "ru": "Я понимаю правило, но мне нужно, чтобы это правило и его применение к моему случаю были изложены письменно.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Puedo darle una nota breve.",
+    "ru": "Я могу дать вам короткую запись.",
+    "tag": "spain",
+    "tip_ru": ""
+  },
+  {
+    "en": "Sí, por favor, con la fecha, la hora y el motivo de la negativa.",
+    "ru": "Да, пожалуйста, с датой, временем и причиной отказа.",
+    "tag": "spain",
+    "tip_ru": ""
   }
 ]
