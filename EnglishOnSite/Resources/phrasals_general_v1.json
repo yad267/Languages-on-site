@@ -13,7 +13,7 @@
       "en": "back out",
       "ru": "отказаться / выйти из договорённости",
       "example_en": "Do not back out of the isolation plan.",
-      "example_ru": "",
+      "example_ru": "Не отказывайся от плана изоляции.",
       "root": "back",
       "tier": 1
     },
@@ -101,7 +101,7 @@
       "en": "bring back",
       "ru": "вернуть / напомнить",
       "example_en": "Bring back the ladder.",
-      "example_ru": "",
+      "example_ru": "Верни лестницу.",
       "root": "bring",
       "tier": 1
     },
@@ -109,7 +109,7 @@
       "en": "bring up",
       "ru": "поднять тему / воспитать",
       "example_en": "Don't bring that up now.",
-      "example_ru": "",
+      "example_ru": "Не поднимай это сейчас.",
       "root": "bring",
       "tier": 1
     },
@@ -131,9 +131,9 @@
     },
     {
       "en": "call out",
-      "ru": "вызвать аварию",
-      "example_en": "Can you call out the cable tray?",
-      "example_ru": "",
+      "ru": "вызвать; зачитать вслух",
+      "example_en": "Can you call out the levels?",
+      "example_ru": "Можешь зачитать отметки вслух?",
       "root": "call",
       "tier": 1
     },
@@ -141,7 +141,7 @@
       "en": "carry on",
       "ru": "продолжать",
       "example_en": "Carry on with the trunking.",
-      "example_ru": "Продолжайте монтировать короба.",
+      "example_ru": "Продолжайте работу с кабельным коробом.",
       "root": "carry",
       "tier": 1
     },
@@ -149,7 +149,7 @@
       "en": "carry out",
       "ru": "выполнить",
       "example_en": "Carry out the isolation.",
-      "example_ru": "",
+      "example_ru": "Выполни изоляцию.",
       "root": "carry",
       "tier": 1
     },
@@ -165,7 +165,7 @@
       "en": "carry through",
       "ru": "довести до конца",
       "example_en": "We need to carry through the containment install.",
-      "example_ru": "",
+      "example_ru": "Нам нужно довести монтаж containment до конца.",
       "root": "carry",
       "tier": 1
     },
@@ -173,7 +173,7 @@
       "en": "catch up",
       "ru": "наверстать / созвониться",
       "example_en": "Catch up after lunch.",
-      "example_ru": "Созвонимся после обеда.",
+      "example_ru": "Наверстай после обеда.",
       "root": "catch",
       "tier": 1
     },
@@ -229,7 +229,7 @@
       "en": "clear out",
       "ru": "очистить",
       "example_en": "Clear out the area.",
-      "example_ru": "",
+      "example_ru": "Очисти зону.",
       "root": "clear",
       "tier": 1
     },
@@ -237,7 +237,7 @@
       "en": "climb down",
       "ru": "слезть",
       "example_en": "Climb down slowly.",
-      "example_ru": "",
+      "example_ru": "Спускайся медленно.",
       "root": "climb",
       "tier": 1
     },
@@ -245,7 +245,7 @@
       "en": "climb up",
       "ru": "залезть",
       "example_en": "Climb up the ladder.",
-      "example_ru": "",
+      "example_ru": "Залезь по лестнице.",
       "root": "climb",
       "tier": 1
     },
@@ -295,7 +295,7 @@
       "example_en": "How did that come about?",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Как это случилось?"
     },
     {
       "en": "come across",
@@ -303,7 +303,7 @@
       "example_en": "I came across this note.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Я наткнулся на эту записку."
     },
     {
       "en": "come along",
@@ -311,7 +311,7 @@
       "example_en": "Come along with me.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Иди со мной."
     },
     {
       "en": "come around",
@@ -319,7 +319,7 @@
       "example_en": "Come around later.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Зайди позже."
     },
     {
       "en": "come back",
@@ -335,7 +335,7 @@
       "example_en": "Come down carefully.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Спускайся осторожно."
     },
     {
       "en": "come from",
@@ -343,7 +343,7 @@
       "example_en": "Where do you come from?",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Откуда ты?"
     },
     {
       "en": "come in",
@@ -359,7 +359,7 @@
       "example_en": "Come into the office.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Зайди в офис."
     },
     {
       "en": "come off",
@@ -367,7 +367,7 @@
       "example_en": "The cover came off.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Крышка оторвалась."
     },
     {
       "en": "come on",
@@ -375,7 +375,7 @@
       "example_en": "Come on, we're late.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Давай, мы опаздываем."
     },
     {
       "en": "come out",
@@ -383,7 +383,7 @@
       "example_en": "Come out when you're done.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Выходи, когда закончишь."
     },
     {
       "en": "come over",
@@ -399,7 +399,7 @@
       "example_en": "The call came through.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Звонок прошёл."
     },
     {
       "en": "come up",
@@ -407,7 +407,7 @@
       "example_en": "A problem came up.",
       "root": "come",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Всплыла проблема."
     },
     {
       "en": "come up with",
@@ -421,7 +421,7 @@
       "en": "come with",
       "ru": "идти с",
       "example_en": "Come with me.",
-      "example_ru": "",
+      "example_ru": "Иди со мной.",
       "root": "come",
       "tier": 1
     },
@@ -429,7 +429,7 @@
       "en": "cool down",
       "ru": "остыть",
       "example_en": "Let it cool down.",
-      "example_ru": "",
+      "example_ru": "Дай ему остыть.",
       "root": "cool",
       "tier": 1
     },
@@ -453,7 +453,7 @@
       "en": "cut off",
       "ru": "отрезать; отключить",
       "example_en": "Cut off the power.",
-      "example_ru": "",
+      "example_ru": "Отключи питание.",
       "root": "cut",
       "tier": 1
     },
@@ -461,7 +461,7 @@
       "en": "cut out",
       "ru": "вырезать / заглохнуть",
       "example_en": "The engine cut out.",
-      "example_ru": "",
+      "example_ru": "Двигатель заглох.",
       "root": "cut",
       "tier": 1
     },
@@ -469,7 +469,7 @@
       "en": "deal with",
       "ru": "иметь дело с",
       "example_en": "Deal with the supervisor.",
-      "example_ru": "",
+      "example_ru": "Разберись с супервайзером.",
       "root": "deal",
       "tier": 1
     },
@@ -491,9 +491,9 @@
     },
     {
       "en": "earth out",
-      "ru": "заземлить (IE)",
+      "ru": "заземлить",
       "example_en": "Earth out the tray.",
-      "example_ru": "Заземлите лоток.",
+      "example_ru": "Заземли кабельный лоток.",
       "root": "earth",
       "tier": 1
     },
@@ -501,7 +501,7 @@
       "en": "end up",
       "ru": "оказаться",
       "example_en": "We ended up waiting an hour.",
-      "example_ru": "",
+      "example_ru": "В итоге мы ждали час.",
       "root": "end",
       "tier": 1
     },
@@ -509,7 +509,7 @@
       "en": "fall behind",
       "ru": "отстать",
       "example_en": "Don't fall behind on labels.",
-      "example_ru": "",
+      "example_ru": "Не отставай с бирками.",
       "root": "fall",
       "tier": 1
     },
@@ -517,7 +517,7 @@
       "en": "fall down",
       "ru": "упасть",
       "example_en": "Watch you don't fall down.",
-      "example_ru": "",
+      "example_ru": "Смотри не упади.",
       "root": "fall",
       "tier": 1
     },
@@ -525,7 +525,7 @@
       "en": "fall off",
       "ru": "упасть (с чего-то)",
       "example_en": "Don't let it fall off.",
-      "example_ru": "",
+      "example_ru": "Не дай ему упасть.",
       "root": "fall",
       "tier": 1
     },
@@ -535,7 +535,7 @@
       "example_en": "Don't fall over the cable.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не споткнись о кабель и не упади."
     },
     {
       "en": "fence off",
@@ -599,7 +599,7 @@
       "example_en": "Did I get my point across?",
       "root": "get",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Я понятно объяснил?"
     },
     {
       "en": "get ahead",
@@ -607,7 +607,7 @@
       "example_en": "She wants to get ahead at work.",
       "root": "get",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Она хочет продвинуться на работе."
     },
     {
       "en": "get along",
@@ -623,7 +623,7 @@
       "example_en": "How do you get around the city?",
       "root": "get",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Как ты передвигаешься по городу?"
     },
     {
       "en": "get away",
@@ -631,7 +631,7 @@
       "example_en": "I need to get away.",
       "root": "get",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Мне нужно уйти."
     },
     {
       "en": "get back",
@@ -655,7 +655,7 @@
       "example_en": "Get down from there.",
       "root": "get",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Слезь оттуда."
     },
     {
       "en": "get in",
@@ -733,7 +733,7 @@
       "en": "give a hand",
       "ru": "помочь",
       "example_en": "Do you want me to give you a hand?",
-      "example_ru": "",
+      "example_ru": "Тебе помочь?",
       "root": "give",
       "tier": 1
     },
@@ -757,7 +757,7 @@
       "en": "give in",
       "ru": "уступить",
       "example_en": "He finally gave in.",
-      "example_ru": "",
+      "example_ru": "Он наконец уступил.",
       "root": "give",
       "tier": 1
     },
@@ -823,13 +823,13 @@
       "example_en": "Go over the checklist.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Пройди чек-лист."
     },
     {
       "en": "go through",
       "ru": "пройти / разобрать",
       "example_en": "Go through the method statement.",
-      "example_ru": "Пройдите method statement.",
+      "example_ru": "Пройди описание метода работ.",
       "root": "go",
       "tier": 1
     },
@@ -855,7 +855,7 @@
       "example_en": "Hand over the drill.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Передай дрель."
     },
     {
       "en": "hang on",
@@ -877,7 +877,7 @@
       "en": "hang up",
       "ru": "повесить трубку / повесить",
       "example_en": "Don't hang up yet.",
-      "example_ru": "",
+      "example_ru": "Пока не клади трубку.",
       "root": "hang",
       "tier": 1
     },
@@ -917,7 +917,7 @@
       "en": "iron out",
       "ru": "устранить шероховатости",
       "example_en": "Let us iron out the cable routes first.",
-      "example_ru": "",
+      "example_ru": "Давай сначала устраним недочёты в трассах кабеля.",
       "root": "iron",
       "tier": 1
     },
@@ -925,7 +925,7 @@
       "en": "keep off",
       "ru": "не наступать",
       "example_en": "Keep off the wet floor.",
-      "example_ru": "",
+      "example_ru": "Не наступай на мокрый пол.",
       "root": "keep",
       "tier": 1
     },
@@ -933,7 +933,7 @@
       "en": "keep on",
       "ru": "продолжать",
       "example_en": "Keep on holding it.",
-      "example_ru": "",
+      "example_ru": "Продолжай держать.",
       "root": "keep",
       "tier": 1
     },
@@ -957,7 +957,7 @@
       "en": "knock off",
       "ru": "закончить смену",
       "example_en": "We knock off at five.",
-      "example_ru": "Мы заканчиваем в пять.",
+      "example_ru": "Мы заканчиваем смену в пять.",
       "root": "knock",
       "tier": 1
     },
@@ -967,7 +967,7 @@
       "example_en": "Don't knock over the paint.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не опрокинь краску."
     },
     {
       "en": "lash down",
@@ -979,9 +979,9 @@
     },
     {
       "en": "lay down",
-      "ru": "разложить",
-      "example_en": "Lay down the workplace.",
-      "example_ru": "",
+      "ru": "уложить",
+      "example_en": "Lay down the cables.",
+      "example_ru": "Уложи кабели.",
       "root": "lay",
       "tier": 1
     },
@@ -989,7 +989,7 @@
       "en": "lay out",
       "ru": "разложить",
       "example_en": "Can you lay out the cable tray?",
-      "example_ru": "",
+      "example_ru": "Можешь разметить кабельный лоток?",
       "root": "lay",
       "tier": 1
     },
@@ -1047,13 +1047,13 @@
       "example_en": "Look around the site.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Осмотри объект."
     },
     {
       "en": "look at",
       "ru": "смотреть на",
       "example_en": "Look at the mark.",
-      "example_ru": "",
+      "example_ru": "Посмотри на метку.",
       "root": "look",
       "tier": 1
     },
@@ -1063,7 +1063,7 @@
       "example_en": "He looked away.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Он отвёл взгляд."
     },
     {
       "en": "look back",
@@ -1071,7 +1071,7 @@
       "example_en": "Don't look back.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не оглядывайся."
     },
     {
       "en": "look down",
@@ -1079,7 +1079,7 @@
       "example_en": "Don't look down on juniors.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не смотри свысока на младших."
     },
     {
       "en": "look for",
@@ -1095,7 +1095,7 @@
       "example_en": "I look forward to Friday.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Я жду пятницу."
     },
     {
       "en": "look forward to",
@@ -1119,7 +1119,7 @@
       "example_en": "Don't just look on.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не стой просто в стороне."
     },
     {
       "en": "look out",
@@ -1135,7 +1135,7 @@
       "example_en": "Look out for loose cables.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Следи за незакреплёнными кабелями."
     },
     {
       "en": "look over",
@@ -1143,7 +1143,7 @@
       "example_en": "Look over the drawings.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Просмотри чертежи."
     },
     {
       "en": "look through",
@@ -1151,7 +1151,7 @@
       "example_en": "Look through the list.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Просмотри список."
     },
     {
       "en": "look up",
@@ -1167,7 +1167,7 @@
       "example_en": "They look up to the foreman.",
       "root": "look",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Они уважают прораба."
     },
     {
       "en": "make out",
@@ -1189,7 +1189,7 @@
       "en": "make sure",
       "ru": "убедиться",
       "example_en": "Make sure it's tight.",
-      "example_ru": "",
+      "example_ru": "Убедись, что затянуто.",
       "root": "make",
       "tier": 1
     },
@@ -1597,7 +1597,7 @@
       "en": "pack up",
       "ru": "собрать вещи",
       "example_en": "Pack up for today.",
-      "example_ru": "",
+      "example_ru": "Собирайся, на сегодня всё.",
       "root": "pack",
       "tier": 1
     },
@@ -1637,7 +1637,7 @@
       "en": "phase out",
       "ru": "постепенно убрать",
       "example_en": "We will phase out the old trunking.",
-      "example_ru": "",
+      "example_ru": "Мы постепенно уберём старый кабельный короб.",
       "root": "phase",
       "tier": 1
     },
@@ -1661,15 +1661,15 @@
       "en": "plug in",
       "ru": "включить в розетку",
       "example_en": "Plug in the charger.",
-      "example_ru": "",
+      "example_ru": "Вставь зарядку в розетку.",
       "root": "plug",
       "tier": 1
     },
     {
       "en": "plug out",
       "ru": "вынуть из розетки",
-      "example_en": "Can you plug out the cable tray?",
-      "example_ru": "",
+      "example_en": "Plug the charger out of the socket.",
+      "example_ru": "Вынь зарядку из розетки.",
       "root": "plug",
       "tier": 1
     },
@@ -1707,9 +1707,9 @@
     },
     {
       "en": "prove dead",
-      "ru": "доказать отсутствие напряжения",
-      "example_en": "Can you prove dead the cable tray?",
-      "example_ru": "",
+      "ru": "проверить отсутствие напряжения",
+      "example_en": "Prove the circuit dead before you touch it.",
+      "example_ru": "Проверь, что цепь без напряжения, прежде чем касаться.",
       "root": "prove",
       "tier": 1
     },
@@ -1717,7 +1717,7 @@
       "en": "pull out",
       "ru": "вытянуть",
       "example_en": "Pull out the old screw.",
-      "example_ru": "",
+      "example_ru": "Вытащи старый шуруп.",
       "root": "pull",
       "tier": 1
     },
@@ -1727,13 +1727,13 @@
       "example_en": "Pull over to the left.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Остановись слева у обочины."
     },
     {
       "en": "push in",
       "ru": "вдавить",
       "example_en": "Push it in.",
-      "example_ru": "",
+      "example_ru": "Вдави это.",
       "root": "push",
       "tier": 1
     },
@@ -1743,7 +1743,7 @@
       "example_en": "He put his idea across clearly.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Он ясно донёс свою мысль."
     },
     {
       "en": "put aside",
@@ -1751,7 +1751,7 @@
       "example_en": "Put aside five minutes.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Отложи пять минут."
     },
     {
       "en": "put away",
@@ -1783,7 +1783,7 @@
       "example_en": "She put forward a plan.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Она предложила план."
     },
     {
       "en": "put in",
@@ -1791,7 +1791,7 @@
       "example_en": "Put in a new fuse.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Поставь новый предохранитель."
     },
     {
       "en": "put off",
@@ -1823,7 +1823,7 @@
       "example_en": "He put the message over well.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Он хорошо донёс сообщение."
     },
     {
       "en": "put through",
@@ -1831,7 +1831,7 @@
       "example_en": "Can you put me through?",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Можешь меня соединить?"
     },
     {
       "en": "put together",
@@ -1847,7 +1847,7 @@
       "example_en": "Put it under the board.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Положи это под доску."
     },
     {
       "en": "put up",
@@ -1855,7 +1855,7 @@
       "example_en": "Put up the cable tray.",
       "root": "put",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Смонтируй кабельный лоток."
     },
     {
       "en": "put up with",
@@ -1925,7 +1925,7 @@
       "en": "run out of",
       "ru": "закончиться",
       "example_en": "We ran out of M10 bolts.",
-      "example_ru": "",
+      "example_ru": "У нас закончились болты M10.",
       "root": "run",
       "tier": 1
     },
@@ -1935,7 +1935,7 @@
       "example_en": "Let's run over the steps.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Давай быстро пройдём шаги."
     },
     {
       "en": "run through",
@@ -1949,7 +1949,7 @@
       "en": "screw in",
       "ru": "вкрутить",
       "example_en": "Screw in the bolt.",
-      "example_ru": "",
+      "example_ru": "Вкрути болт.",
       "root": "screw",
       "tier": 1
     },
@@ -2021,7 +2021,7 @@
       "en": "shut off",
       "ru": "перекрыть / выключить",
       "example_en": "Shut off the water.",
-      "example_ru": "",
+      "example_ru": "Перекрой воду.",
       "root": "shut",
       "tier": 1
     },
@@ -2037,7 +2037,7 @@
       "en": "sign off",
       "ru": "подписать / закрыть задачу",
       "example_en": "Sign off the permit before you leave.",
-      "example_ru": "",
+      "example_ru": "Подпиши закрытие наряда перед уходом.",
       "root": "sign",
       "tier": 1
     },
@@ -2045,7 +2045,7 @@
       "en": "sign off on",
       "ru": "утвердить",
       "example_en": "The engineer will sign off on the as-built.",
-      "example_ru": "",
+      "example_ru": "Инженер утвердит as-built.",
       "root": "sign",
       "tier": 1
     },
@@ -2071,7 +2071,7 @@
       "example_en": "Can I sleep over?",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Можно я останусь ночевать?"
     },
     {
       "en": "slow down",
@@ -2109,7 +2109,7 @@
       "en": "stand by",
       "ru": "быть наготове",
       "example_en": "Stand by.",
-      "example_ru": "",
+      "example_ru": "Будь наготове.",
       "root": "stand",
       "tier": 1
     },
@@ -2117,7 +2117,7 @@
       "en": "stand clear",
       "ru": "отойти",
       "example_en": "Stand clear.",
-      "example_ru": "",
+      "example_ru": "Отойди.",
       "root": "stand",
       "tier": 1
     },
@@ -2149,7 +2149,7 @@
       "en": "stay away",
       "ru": "держаться подальше",
       "example_en": "Stay away from the edge.",
-      "example_ru": "",
+      "example_ru": "Держись подальше от края.",
       "root": "stay",
       "tier": 1
     },
@@ -2197,7 +2197,7 @@
       "en": "switch off",
       "ru": "выключить",
       "example_en": "Switch off the machine.",
-      "example_ru": "",
+      "example_ru": "Выключи машину.",
       "root": "switch",
       "tier": 1
     },
@@ -2205,7 +2205,7 @@
       "en": "switch on",
       "ru": "включить",
       "example_en": "Switch on the drill.",
-      "example_ru": "",
+      "example_ru": "Включи дрель.",
       "root": "switch",
       "tier": 1
     },
@@ -2219,9 +2219,9 @@
     },
     {
       "en": "tag out",
-      "ru": "снять отметку / выйти",
+      "ru": "повесить бирку (LOTO)",
       "example_en": "Tag out when your shift ends.",
-      "example_ru": "Снимите отметку в конце смены.",
+      "example_ru": "Отметься на выходе, когда смена закончится.",
       "root": "tag",
       "tier": 1
     },
@@ -2239,7 +2239,7 @@
       "example_en": "Take along a spare battery.",
       "root": "take",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Возьми с собой запасную батарею."
     },
     {
       "en": "take apart",
@@ -2255,7 +2255,7 @@
       "example_en": "Can I take you aside?",
       "root": "take",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Можно тебя на минуту в сторону?"
     },
     {
       "en": "take away",
@@ -2295,7 +2295,7 @@
       "example_en": "Don't take me for a fool.",
       "root": "take",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не принимай меня за дурака."
     },
     {
       "en": "take in",
@@ -2359,7 +2359,7 @@
       "example_en": "I'll take you through the steps.",
       "root": "take",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Я проведу тебя по шагам."
     },
     {
       "en": "take up",
@@ -2375,7 +2375,7 @@
       "example_en": "We need to talk it over.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Нам нужно это обсудить."
     },
     {
       "en": "tape off",
@@ -2391,7 +2391,7 @@
       "example_en": "Think it over tonight.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Обдумай это сегодня вечером."
     },
     {
       "en": "tidy up",
@@ -2405,7 +2405,7 @@
       "en": "tighten up",
       "ru": "затянуть",
       "example_en": "Tighten up that clamp.",
-      "example_ru": "",
+      "example_ru": "Затяни этот хомут.",
       "root": "tighten",
       "tier": 1
     },
@@ -2415,7 +2415,7 @@
       "example_en": "The ladder might tip over.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Лестница может опрокинуться."
     },
     {
       "en": "tool up",
@@ -2431,7 +2431,7 @@
       "example_en": "The van turned about.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Фургон развернулся."
     },
     {
       "en": "turn against",
@@ -2439,7 +2439,7 @@
       "example_en": "Don't turn against the team.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не ополчайся против бригады."
     },
     {
       "en": "turn around",
@@ -2447,7 +2447,7 @@
       "example_en": "Turn around carefully.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Развернись осторожно."
     },
     {
       "en": "turn aside",
@@ -2455,7 +2455,7 @@
       "example_en": "He turned aside to talk.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Он отошёл в сторону поговорить."
     },
     {
       "en": "turn away",
@@ -2463,7 +2463,7 @@
       "example_en": "Don't turn away.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Не отворачивайся."
     },
     {
       "en": "turn back",
@@ -2471,7 +2471,7 @@
       "example_en": "We had to turn back.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Нам пришлось повернуть назад."
     },
     {
       "en": "turn down",
@@ -2487,7 +2487,7 @@
       "example_en": "Turn in the report.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Сдай отчёт."
     },
     {
       "en": "turn into",
@@ -2495,7 +2495,7 @@
       "example_en": "It turned into a mess.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Это превратилось в бардак."
     },
     {
       "en": "turn off",
@@ -2519,7 +2519,7 @@
       "example_en": "It turned out fine.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "В итоге всё вышло нормально."
     },
     {
       "en": "turn over",
@@ -2527,7 +2527,7 @@
       "example_en": "Turn over the page.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Переверни страницу."
     },
     {
       "en": "turn round",
@@ -2535,7 +2535,7 @@
       "example_en": "Turn round and look.",
       "root": "turn",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Развернись и посмотри."
     },
     {
       "en": "turn up",
@@ -2549,7 +2549,7 @@
       "en": "unplug",
       "ru": "вынуть из розетки",
       "example_en": "Unplug it first.",
-      "example_ru": "",
+      "example_ru": "Сначала вынь из розетки.",
       "root": "unplug",
       "tier": 1
     },
@@ -2573,7 +2573,7 @@
       "en": "watch out",
       "ru": "осторожно",
       "example_en": "Watch out for the cable.",
-      "example_ru": "",
+      "example_ru": "Осторожно, кабель.",
       "root": "watch",
       "tier": 1
     },
@@ -2583,13 +2583,13 @@
       "example_en": "He won the client over.",
       "root": "over",
       "tier": 1,
-      "example_ru": ""
+      "example_ru": "Он переубедил клиента."
     },
     {
       "en": "wire up",
       "ru": "развести проводку",
       "example_en": "Wire up the tray.",
-      "example_ru": "",
+      "example_ru": "Разведи проводку на кабельном лотке.",
       "root": "wire",
       "tier": 1
     },
@@ -2621,7 +2621,7 @@
       "en": "write down",
       "ru": "записать",
       "example_en": "Write down the measurement.",
-      "example_ru": "",
+      "example_ru": "Запиши замер.",
       "root": "write",
       "tier": 1
     }

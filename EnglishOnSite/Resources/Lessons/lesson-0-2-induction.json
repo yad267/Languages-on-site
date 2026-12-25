@@ -20,7 +20,7 @@
     },
     {
       "en": "first aider",
-      "ru": "человек с первой помощью"
+      "ru": "дежурный по первой помощи"
     },
     {
       "en": "report a hazard",
@@ -48,7 +48,7 @@
     },
     {
       "en": "Who is the first aider?",
-      "ru": "Кто отвечает за первую помощь?",
+      "ru": "Кто дежурный по первой помощи?",
       "role": "electrician",
       "practice": true
     },

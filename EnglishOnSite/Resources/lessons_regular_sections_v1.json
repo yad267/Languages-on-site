@@ -19,9 +19,13 @@
         "regular-shopping-09",
         "regular-shopping-10",
         "regular-shopping-11",
-        "regular-shopping-12"
+        "regular-shopping-12",
+        "regular-shopping-b1-01",
+        "regular-shopping-b2-01",
+        "regular-shopping-c1-01",
+        "regular-shopping-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 16
     },
     {
       "id": "travel",
@@ -40,9 +44,14 @@
         "regular-travel-09",
         "regular-travel-10",
         "regular-travel-11",
-        "regular-travel-12"
+        "regular-travel-12",
+        "regular-travel-b1-01",
+        "regular-travel-b2-01",
+        "regular-travel-c1-01",
+        "regular-travel-c2-01",
+        "regular-travel-a2-mind-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 17
     },
     {
       "id": "home",
@@ -61,9 +70,14 @@
         "regular-home-09",
         "regular-home-10",
         "regular-home-11",
-        "regular-home-12"
+        "regular-home-12",
+        "regular-home-b1-01",
+        "regular-home-b2-01",
+        "regular-home-c1-01",
+        "regular-home-c2-01",
+        "regular-home-b1-mind-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 17
     },
     {
       "id": "dating",
@@ -82,9 +96,13 @@
         "regular-dating-09",
         "regular-dating-10",
         "regular-dating-11",
-        "regular-dating-12"
+        "regular-dating-12",
+        "regular-dating-b1-01",
+        "regular-dating-b2-01",
+        "regular-dating-c1-01",
+        "regular-dating-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 16
     },
     {
       "id": "food",
@@ -103,9 +121,13 @@
         "regular-food-09",
         "regular-food-10",
         "regular-food-11",
-        "regular-food-12"
+        "regular-food-12",
+        "regular-food-b1-01",
+        "regular-food-b2-01",
+        "regular-food-c1-01",
+        "regular-food-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 16
     },
     {
       "id": "work_office",
@@ -124,9 +146,13 @@
         "regular-work_office-09",
         "regular-work_office-10",
         "regular-work_office-11",
-        "regular-work_office-12"
+        "regular-work_office-12",
+        "regular-work_office-b1-01",
+        "regular-work_office-b2-01",
+        "regular-work_office-c1-01",
+        "regular-work_office-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 16
     }
   ],
   "lessons": [
@@ -137,7 +163,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Найти отдел.",
       "your_role": "learner",
@@ -145,14 +172,14 @@
       "lines": [
         {
           "en": "Excuse me, where is the dairy aisle?",
-          "ru": "Извините, где молочный отдел?",
+          "ru": "Извините, где проход с молочными продуктами?",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Aisle four, on the left.",
-          "ru": "Четвёртый ряд, слева.",
+          "ru": "Четвёртый проход, слева.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -189,7 +216,7 @@
       "say_today": [
         {
           "en": "Where is the dairy aisle?",
-          "ru": "Где молочный отдел?"
+          "ru": "Где проход с молочными продуктами?"
         },
         {
           "en": "Do you have oat milk?",
@@ -207,7 +234,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нет цены на товаре.",
       "your_role": "learner",
@@ -277,7 +305,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Вернуть товар.",
       "your_role": "learner",
@@ -320,7 +349,7 @@
         },
         {
           "en": "Refund to your card in three days.",
-          "ru": "Возврат на карту за три дня.",
+          "ru": "Возврат на карту в течение трёх дней.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -347,7 +376,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Скидка / акция.",
       "your_role": "learner",
@@ -362,7 +392,7 @@
         },
         {
           "en": "Buy one get one half price.",
-          "ru": "Второй за полцены.",
+          "ru": "Купи один — второй за полцены.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -417,7 +447,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нужна помощь с размером.",
       "your_role": "learner",
@@ -425,7 +456,7 @@
       "lines": [
         {
           "en": "Do you have this in a medium?",
-          "ru": "Есть такой же medium?",
+          "ru": "Есть такой же размера M?",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -446,7 +477,7 @@
         },
         {
           "en": "Blue and grey in medium.",
-          "ru": "Синий и серый в medium.",
+          "ru": "Синий и серый размера M.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -469,7 +500,7 @@
       "say_today": [
         {
           "en": "Do you have this in a medium?",
-          "ru": "Есть medium?"
+          "ru": "Есть такой же размера M?"
         },
         {
           "en": "Blue, please.",
@@ -487,7 +518,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Оплата картой не проходит.",
       "your_role": "learner",
@@ -495,14 +527,14 @@
       "lines": [
         {
           "en": "My card keeps declining.",
-          "ru": "Карта всё время отклоняется.",
+          "ru": "Карта всё время не проходит.",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Try contactless again, or chip.",
-          "ru": "Попробуй ещё contactless или чип.",
+          "ru": "Попробуй ещё раз бесконтактную оплату или чип.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -516,7 +548,7 @@
         },
         {
           "en": "No problem. Receipt with you or in the bag?",
-          "ru": "Ничего. Чек с собой или в пакет?",
+          "ru": "Ничего. Чек с собой или положить в пакет?",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -539,7 +571,7 @@
       "say_today": [
         {
           "en": "My card keeps declining.",
-          "ru": "Карта отклоняется."
+          "ru": "Карта всё время не проходит."
         },
         {
           "en": "In the bag, please.",
@@ -557,7 +589,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Самообслуживание — помощь.",
       "your_role": "learner",
@@ -565,7 +598,7 @@
       "lines": [
         {
           "en": "The machine says unexpected item.",
-          "ru": "Аппарат пишет unexpected item.",
+          "ru": "Аппарат пишет: неожиданный предмет.",
           "role": "shopper",
           "tip_ru": null,
           "practice": true
@@ -609,7 +642,7 @@
       "say_today": [
         {
           "en": "Unexpected item.",
-          "ru": "Unexpected item."
+          "ru": "Неожиданный предмет."
         },
         {
           "en": "Do I need to weigh the fruit?",
@@ -627,7 +660,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Спросить про аллергены.",
       "your_role": "learner",
@@ -697,7 +731,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Заказать торт.",
       "your_role": "learner",
@@ -767,7 +802,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Пакеты / экология.",
       "your_role": "learner",
@@ -782,7 +818,7 @@
         },
         {
           "en": "Paper bags are by the till.",
-          "ru": "Бумажные у кассы.",
+          "ru": "Бумажные пакеты у кассы.",
           "role": "assistant",
           "tip_ru": null,
           "practice": false
@@ -837,7 +873,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Товар закончился.",
       "your_role": "learner",
@@ -907,7 +944,8 @@
       "tags": [
         "regular",
         "shopping",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Попросить отложить товар.",
       "your_role": "learner",
@@ -977,7 +1015,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Билет на поезд.",
       "your_role": "learner",
@@ -1047,7 +1086,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Задержка рейса.",
       "your_role": "learner",
@@ -1117,7 +1157,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Такси / трансфер.",
       "your_role": "learner",
@@ -1187,7 +1228,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отель — ранний заезд.",
       "your_role": "learner",
@@ -1202,7 +1244,7 @@
         },
         {
           "en": "Room may be ready after one.",
-          "ru": "Номер может быть после часа.",
+          "ru": "Номер может быть готов после часа.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1230,7 +1272,7 @@
         },
         {
           "en": "On your key card sleeve.",
-          "ru": "На конверте от ключа.",
+          "ru": "На чехле ключ-карты.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1257,7 +1299,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Потерянный багаж.",
       "your_role": "learner",
@@ -1278,7 +1321,7 @@
           "practice": false
         },
         {
-          "en": "Here's both.",
+          "en": "Here are both.",
           "ru": "Вот оба.",
           "role": "traveller",
           "tip_ru": null,
@@ -1292,8 +1335,8 @@
           "practice": false
         },
         {
-          "en": "How long usually?",
-          "ru": "Обычно сколько ждать?",
+          "en": "How long does it usually take?",
+          "ru": "Обычно сколько это занимает?",
           "role": "traveller",
           "tip_ru": null,
           "practice": true
@@ -1327,7 +1370,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда авто.",
       "your_role": "learner",
@@ -1356,7 +1400,7 @@
         },
         {
           "en": "Basic is included; excess is five hundred.",
-          "ru": "Базовая да; франшиза пятьсот.",
+          "ru": "Базовая включена; франшиза — пятьсот.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1397,7 +1441,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Спросить дорогу.",
       "your_role": "learner",
@@ -1412,7 +1457,7 @@
         },
         {
           "en": "Straight, then left at the lights.",
-          "ru": "Прямо, потом налево на светофоре.",
+          "ru": "Прямо, потом налево у светофора.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1467,7 +1512,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обмен валюты.",
       "your_role": "learner",
@@ -1482,7 +1528,7 @@
         },
         {
           "en": "Passport needed over five hundred.",
-          "ru": "Паспорт если больше пятисот.",
+          "ru": "Паспорт нужен, если сумма больше пятисот.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1503,7 +1549,7 @@
         },
         {
           "en": "OK, go ahead.",
-          "ru": "Ок, меняйте.",
+          "ru": "Хорошо, продолжайте.",
           "role": "traveller",
           "tip_ru": null,
           "practice": true
@@ -1537,7 +1583,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Билет в музей.",
       "your_role": "learner",
@@ -1607,7 +1654,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Пропущенная остановка.",
       "your_role": "learner",
@@ -1636,7 +1684,7 @@
         },
         {
           "en": "No, stay on.",
-          "ru": "Нет, оставайтесь.",
+          "ru": "Нет, оставайтесь в транспорте.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1650,7 +1698,7 @@
         },
         {
           "en": "Press stop when you see the park.",
-          "ru": "Нажмите stop у парка.",
+          "ru": "Нажмите кнопку остановки, когда увидите парк.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1677,7 +1725,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Регистрация на рейс онлайн не работает.",
       "your_role": "learner",
@@ -1720,7 +1769,7 @@
         },
         {
           "en": "Done. Gate B12.",
-          "ru": "Готово. Выход B12.",
+          "ru": "Готово. Выход на посадку B12.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -1747,7 +1796,8 @@
       "tags": [
         "regular",
         "travel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отмена брони отеля.",
       "your_role": "learner",
@@ -1817,7 +1867,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Протечка крана.",
       "your_role": "learner",
@@ -1838,8 +1889,8 @@
           "practice": false
         },
         {
-          "en": "Steady under the handle.",
-          "ru": "Струя из‑под ручки.",
+          "en": "There is a steady stream under the handle.",
+          "ru": "Из-под ручки идёт постоянная струя.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -1887,7 +1938,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отопление не работает.",
       "your_role": "learner",
@@ -1957,7 +2009,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Соседи шумят.",
       "your_role": "learner",
@@ -1992,8 +2045,8 @@
           "practice": false
         },
         {
-          "en": "OK, I'll note tonight.",
-          "ru": "Ок, сегодня оставлю записку.",
+          "en": "OK, I'll leave a note tonight.",
+          "ru": "Хорошо, сегодня вечером оставлю записку.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2012,8 +2065,8 @@
           "ru": "Соседи шумят после одиннадцати."
         },
         {
-          "en": "I'll note tonight.",
-          "ru": "Сегодня оставлю записку."
+          "en": "I'll leave a note tonight.",
+          "ru": "Сегодня вечером оставлю записку."
         }
       ],
       "created_by": "pack_section",
@@ -2027,7 +2080,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда — продление.",
       "your_role": "learner",
@@ -2097,7 +2151,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ключи / доступ.",
       "your_role": "learner",
@@ -2112,7 +2167,7 @@
         },
         {
           "en": "I can cut a new one for twenty euro.",
-          "ru": "Могу сделать новый за двадцать евро.",
+          "ru": "Могу вырезать новый за двадцать евро.",
           "role": "landlord",
           "tip_ru": null,
           "practice": false
@@ -2167,7 +2222,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Интернет дома.",
       "your_role": "learner",
@@ -2181,7 +2237,7 @@
           "practice": true
         },
         {
-          "en": "Is the router lights normal?",
+          "en": "Are the router lights normal?",
           "ru": "Индикаторы роутера в норме?",
           "role": "landlord",
           "tip_ru": null,
@@ -2189,7 +2245,7 @@
         },
         {
           "en": "WAN light is red.",
-          "ru": "WAN красный.",
+          "ru": "Индикатор WAN красный.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2223,7 +2279,7 @@
         },
         {
           "en": "WAN light is red.",
-          "ru": "WAN красный."
+          "ru": "Индикатор WAN красный."
         }
       ],
       "created_by": "pack_section",
@@ -2237,7 +2293,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Стиралка течёт.",
       "your_role": "learner",
@@ -2289,7 +2346,7 @@
       "say_today": [
         {
           "en": "Washing machine leaked.",
-          "ru": "Стиралка течёт."
+          "ru": "Стиралка протекла."
         },
         {
           "en": "Turn off water and power.",
@@ -2307,7 +2364,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Гости / правила дома.",
       "your_role": "learner",
@@ -2350,7 +2408,7 @@
         },
         {
           "en": "Message me their names for the gate.",
-          "ru": "Напиши имена для шлагбаума.",
+          "ru": "Напиши мне их имена для ворот.",
           "role": "landlord",
           "tip_ru": null,
           "practice": false
@@ -2377,7 +2435,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Счёт за электричество.",
       "your_role": "learner",
@@ -2447,7 +2506,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Парковка у дома.",
       "your_role": "learner",
@@ -2455,7 +2515,7 @@
       "lines": [
         {
           "en": "Someone blocked my space.",
-          "ru": "Кто-то занял моё место.",
+          "ru": "Кто-то перекрыл моё место.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2499,7 +2559,7 @@
       "say_today": [
         {
           "en": "Someone blocked my space.",
-          "ru": "Заняли моё место."
+          "ru": "Кто-то перекрыл моё место."
         },
         {
           "en": "Number 14.",
@@ -2517,7 +2577,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Заселение — опись.",
       "your_role": "learner",
@@ -2587,7 +2648,8 @@
       "tags": [
         "regular",
         "home",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Выселение — уборка.",
       "your_role": "learner",
@@ -2609,7 +2671,7 @@
         },
         {
           "en": "Professional clean mandatory?",
-          "ru": "Профчистка обязательна?",
+          "ru": "Профессиональная уборка обязательна?",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2623,7 +2685,7 @@
         },
         {
           "en": "I'll book a cleaner anyway.",
-          "ru": "Всё равно вызову клинера.",
+          "ru": "Всё равно вызову уборщика.",
           "role": "tenant",
           "tip_ru": null,
           "practice": true
@@ -2643,7 +2705,7 @@
         },
         {
           "en": "I'll book a cleaner.",
-          "ru": "Вызову клинера."
+          "ru": "Вызову уборщика."
         }
       ],
       "created_by": "pack_section",
@@ -2657,7 +2719,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Предложить встречу.",
       "your_role": "learner",
@@ -2700,7 +2763,7 @@
         },
         {
           "en": "Sounds good.",
-          "ru": "Договорились.",
+          "ru": "Звучит хорошо.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -2727,7 +2790,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Перенести встречу.",
       "your_role": "learner",
@@ -2763,7 +2827,7 @@
         },
         {
           "en": "Thanks for being flexible.",
-          "ru": "Спасибо, что гибко.",
+          "ru": "Спасибо за гибкость.",
           "role": "you",
           "tip_ru": null,
           "practice": true
@@ -2783,7 +2847,7 @@
         },
         {
           "en": "Thanks for being flexible.",
-          "ru": "Спасибо, что гибко."
+          "ru": "Спасибо за гибкость."
         }
       ],
       "created_by": "pack_section",
@@ -2797,7 +2861,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Выбрать место.",
       "your_role": "learner",
@@ -2867,7 +2932,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Первый разговор — хобби.",
       "your_role": "learner",
@@ -2937,7 +3003,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Оплатить счёт.",
       "your_role": "learner",
@@ -2952,7 +3019,7 @@
         },
         {
           "en": "I can get this one.",
-          "ru": "Этот могу я.",
+          "ru": "Этот счёт могу оплатить я.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3007,7 +3074,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Знакомство с друзьями.",
       "your_role": "learner",
@@ -3077,7 +3145,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Границы — медленнее.",
       "your_role": "learner",
@@ -3147,7 +3216,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Онлайн‑чат — предложить звонок.",
       "your_role": "learner",
@@ -3217,7 +3287,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Комплимент без давления.",
       "your_role": "learner",
@@ -3232,14 +3303,14 @@
         },
         {
           "en": "Thanks, I just got it.",
-          "ru": "Спасибо, только купил(а).",
+          "ru": "Спасибо, только что приобрёл(а).",
           "role": "them",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Where from?",
-          "ru": "Где?",
+          "ru": "Откуда?",
           "role": "you",
           "tip_ru": null,
           "practice": true
@@ -3260,7 +3331,7 @@
         },
         {
           "en": "Appreciate it.",
-          "ru": "Приятно.",
+          "ru": "Спасибо.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3287,7 +3358,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "После встречи — follow‑up.",
       "your_role": "learner",
@@ -3315,8 +3387,8 @@
           "practice": true
         },
         {
-          "en": "Yes. Midweek?",
-          "ru": "Да. Середина недели?",
+          "en": "Yes. In the middle of the week?",
+          "ru": "Да. В середине недели?",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3357,7 +3429,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Отказ вежливо.",
       "your_role": "learner",
@@ -3386,7 +3459,7 @@
         },
         {
           "en": "None. Take care.",
-          "ru": "Конечно. Береги себя.",
+          "ru": "Нет. Береги себя.",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3427,7 +3500,8 @@
       "tags": [
         "regular",
         "dating",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Безопасность первой встречи.",
       "your_role": "learner",
@@ -3435,14 +3509,14 @@
       "lines": [
         {
           "en": "Let's meet in a public cafe first.",
-          "ru": "Давай сначала в публичном кафе.",
+          "ru": "Давай сначала встретимся в кафе, в людном месте.",
           "role": "you",
           "tip_ru": null,
           "practice": true
         },
         {
-          "en": "Agreed. Daytime?",
-          "ru": "Согласен. Днём?",
+          "en": "Agreed. Shall we meet in the daytime?",
+          "ru": "Согласен. Встретимся днём?",
           "role": "them",
           "tip_ru": null,
           "practice": false
@@ -3497,7 +3571,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Стол на двоих.",
       "your_role": "learner",
@@ -3567,7 +3642,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аллергия.",
       "your_role": "learner",
@@ -3637,7 +3713,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Рекомендация блюда.",
       "your_role": "learner",
@@ -3666,21 +3743,21 @@
         },
         {
           "en": "Mild. We can add chilli.",
-          "ru": "Мягкая. Можно добавить чили.",
+          "ru": "Неострая. Можно добавить чили.",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Mild is fine. I'll take it.",
-          "ru": "Мягкая ок. Возьму.",
+          "ru": "Неострая, нормально. Возьму.",
           "role": "guest",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Side salad or chips?",
-          "ru": "Салат или картошка?",
+          "ru": "Салат или картофель фри?",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
@@ -3693,7 +3770,7 @@
         },
         {
           "en": "Mild is fine.",
-          "ru": "Мягкая ок."
+          "ru": "Неострая, нормально."
         }
       ],
       "created_by": "pack_section",
@@ -3707,7 +3784,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изменить заказ.",
       "your_role": "learner",
@@ -3715,7 +3793,7 @@
       "lines": [
         {
           "en": "Can I change the fries to salad?",
-          "ru": "Можно вместо картошки салат?",
+          "ru": "Можно вместо картофеля фри салат?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3743,7 +3821,7 @@
         },
         {
           "en": "How long for the mains?",
-          "ru": "Сколько ждать основное?",
+          "ru": "Сколько ждать основные блюда?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3759,7 +3837,7 @@
       "say_today": [
         {
           "en": "Fries to salad?",
-          "ru": "Вместо картошки салат?"
+          "ru": "Вместо картофеля фри салат?"
         },
         {
           "en": "No onions, please.",
@@ -3777,7 +3855,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Счёт и чаевые.",
       "your_role": "learner",
@@ -3813,7 +3892,7 @@
         },
         {
           "en": "Is service included?",
-          "ru": "Сервис включён?",
+          "ru": "Обслуживание включено?",
           "role": "guest",
           "tip_ru": null,
           "practice": true
@@ -3833,7 +3912,7 @@
         },
         {
           "en": "Is service included?",
-          "ru": "Сервис включён?"
+          "ru": "Обслуживание включено?"
         }
       ],
       "created_by": "pack_section",
@@ -3847,7 +3926,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Бронь не нашли.",
       "your_role": "learner",
@@ -3917,7 +3997,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Брать с собой.",
       "your_role": "learner",
@@ -3987,7 +4068,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Кофейня — заказ.",
       "your_role": "learner",
@@ -4057,7 +4139,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Блюдо не то.",
       "your_role": "learner",
@@ -4127,7 +4210,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Веган‑опции.",
       "your_role": "learner",
@@ -4197,7 +4281,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Слишком долго ждать.",
       "your_role": "learner",
@@ -4226,7 +4311,7 @@
         },
         {
           "en": "Five minutes, or I can comp a drink.",
-          "ru": "Минут пять, или комплимент‑напиток.",
+          "ru": "Минут пять, или я могу угостить напитком.",
           "role": "waiter",
           "tip_ru": null,
           "practice": false
@@ -4267,7 +4352,8 @@
       "tags": [
         "regular",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Десерт / кофе после.",
       "your_role": "learner",
@@ -4302,7 +4388,7 @@
           "practice": false
         },
         {
-          "en": "Two americano.",
+          "en": "Two Americanos.",
           "ru": "Два американо.",
           "role": "guest",
           "tip_ru": null,
@@ -4337,7 +4423,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Статус задачи.",
       "your_role": "learner",
@@ -4407,7 +4494,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Просить дедлайн.",
       "your_role": "learner",
@@ -4477,7 +4565,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Созвон / календарь.",
       "your_role": "learner",
@@ -4492,7 +4581,7 @@
         },
         {
           "en": "I have a conflict at three.",
-          "ru": "В три конфликт.",
+          "ru": "В три у меня другая встреча.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4547,7 +4636,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Больничный.",
       "your_role": "learner",
@@ -4569,14 +4659,14 @@
         },
         {
           "en": "Can someone cover the standup?",
-          "ru": "Кто‑то может закрыть стендап?",
+          "ru": "Кто-нибудь может провести стендап?",
           "role": "employee",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "I'll cover it.",
-          "ru": "Я закрою.",
+          "ru": "Я проведу.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4603,7 +4693,7 @@
         },
         {
           "en": "Someone cover standup?",
-          "ru": "Кто закроет стендап?"
+          "ru": "Кто проведёт стендап?"
         }
       ],
       "created_by": "pack_section",
@@ -4617,7 +4707,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обратная связь.",
       "your_role": "learner",
@@ -4660,7 +4751,7 @@
         },
         {
           "en": "Ping me when it's up.",
-          "ru": "Напиши, когда будет.",
+          "ru": "Напиши мне, когда выложишь.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4687,7 +4778,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Новый коллега.",
       "your_role": "learner",
@@ -4757,7 +4849,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Принтер / офисная техника.",
       "your_role": "learner",
@@ -4786,7 +4879,7 @@
         },
         {
           "en": "Call facilities on extension 200.",
-          "ru": "Позвони facilities на 200.",
+          "ru": "Позвони в хозяйственную службу на добавочный 200.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4813,7 +4906,7 @@
         },
         {
           "en": "Call facilities.",
-          "ru": "Позвони facilities."
+          "ru": "Позвони в хозяйственную службу."
         }
       ],
       "created_by": "pack_section",
@@ -4827,7 +4920,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Удалёнка.",
       "your_role": "learner",
@@ -4897,7 +4991,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конфликт приоритетов.",
       "your_role": "learner",
@@ -4940,7 +5035,7 @@
         },
         {
           "en": "Copy me on that message.",
-          "ru": "Скопируй меня в том сообщении.",
+          "ru": "Поставь меня в копию этого сообщения.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -4967,7 +5062,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Подготовка к презентации.",
       "your_role": "learner",
@@ -4996,7 +5092,7 @@
         },
         {
           "en": "I'll lock slides by five.",
-          "ru": "Закрою слайды к пяти.",
+          "ru": "Зафиксирую слайды к пяти.",
           "role": "employee",
           "tip_ru": null,
           "practice": true
@@ -5023,7 +5119,7 @@
         },
         {
           "en": "Lock slides by five.",
-          "ru": "Закрою слайды к пяти."
+          "ru": "Зафиксирую слайды к пяти."
         }
       ],
       "created_by": "pack_section",
@@ -5037,7 +5133,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Зарплата / payroll вопрос.",
       "your_role": "learner",
@@ -5045,14 +5142,14 @@
       "lines": [
         {
           "en": "My payslip looks short this month.",
-          "ru": "Зарплатный лист в этом месяце меньше.",
+          "ru": "В этом месяце зарплатный лист меньше, чем должен быть.",
           "role": "employee",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Overtime missing?",
-          "ru": "Овертайм не учли?",
+          "ru": "Сверхурочные не учли?",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5066,7 +5163,7 @@
         },
         {
           "en": "Send timesheet to payroll today.",
-          "ru": "Отправь табель в payroll сегодня.",
+          "ru": "Отправь табель в расчётный отдел сегодня.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5089,7 +5186,7 @@
       "say_today": [
         {
           "en": "Payslip looks short.",
-          "ru": "Зарплата меньше."
+          "ru": "Зарплатный лист меньше, чем должен быть."
         },
         {
           "en": "Overtime missing.",
@@ -5107,7 +5204,8 @@
       "tags": [
         "regular",
         "work_office",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец дня — хэндовер.",
       "your_role": "learner",
@@ -5122,7 +5220,7 @@
         },
         {
           "en": "Follow up with the vendor tomorrow.",
-          "ru": "Завтра дожми вендора.",
+          "ru": "Завтра свяжись с поставщиком.",
           "role": "manager",
           "tip_ru": null,
           "practice": false
@@ -5163,12 +5261,1894 @@
         },
         {
           "en": "Follow up with the vendor.",
-          "ru": "Дожми вендора."
+          "ru": "Свяжись с поставщиком."
         }
       ],
       "created_by": "pack_section",
       "topic_raw": "work_office",
       "order": 12
+    },
+    {
+      "id": "regular-shopping-b1-01",
+      "title_ru": "Магазин · B1 · товар не тот",
+      "title_en": "Shopping · B1 · wrong item",
+      "tags": [
+        "regular",
+        "shopping",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Дома оказался не тот товар. Нужно объяснить и попросить замену.",
+      "your_role": "learner",
+      "partner_role": "shop_assistant",
+      "lines": [
+        {
+          "en": "I bought this jacket yesterday, but the size inside is different from the label.",
+          "ru": "Я купил эту куртку вчера, но размер внутри отличается от размера на ярлыке.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do you have the receipt?",
+          "ru": "У вас есть чек?",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. I would like to exchange it for the size on the label, if you have it.",
+          "ru": "Да. Я хотел бы обменять её на размер с ярлыка, если он у вас есть.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll check the stockroom. Please wait here.",
+          "ru": "Я проверю склад. Пожалуйста, подождите здесь.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. If you do not have that size, I would like a refund.",
+          "ru": "Спасибо. Если такого размера нет, я хотел бы вернуть деньги.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "We have the size. I can exchange it now.",
+          "ru": "Такой размер есть. Я могу обменять её сейчас.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I bought this jacket yesterday, but the size inside is different from the label.",
+          "ru": "Я купил эту куртку вчера, но размер внутри отличается от размера на ярлыке."
+        },
+        {
+          "en": "Yes. I would like to exchange it for the size on the label, if you have it.",
+          "ru": "Да. Я хотел бы обменять её на размер с ярлыка, если он у вас есть."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "shopping",
+      "order": 40
+    },
+    {
+      "id": "regular-shopping-b2-01",
+      "title_ru": "Магазин · B2 · цена на кассе",
+      "title_en": "Shopping · B2 · price at the till",
+      "tags": [
+        "regular",
+        "shopping",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "На кассе цена выше, чем на полке. Нужно спокойно это объяснить.",
+      "your_role": "learner",
+      "partner_role": "shop_assistant",
+      "lines": [
+        {
+          "en": "The shelf label says twelve euro, but the till has charged fifteen. Could you check which price is correct?",
+          "ru": "На ценнике на полке указано двенадцать евро, а касса взяла пятнадцать. Не могли бы вы проверить, какая цена правильная?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The offer ended yesterday. The till price is the current one.",
+          "ru": "Акция закончилась вчера. Цена на кассе — текущая.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The old shelf label is still there, so I chose the item because of that price. Can you honour the shelf price?",
+          "ru": "Старый ценник всё ещё на месте, поэтому я выбрал товар из-за этой цены. Можете соблюсти цену с полки?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll ask the supervisor. Please wait a moment.",
+          "ru": "Я спрошу руководителя. Пожалуйста, подождите минуту.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. I am happy to wait if the shelf label is checked.",
+          "ru": "Спасибо. Я готов подождать, если ценник на полке проверят.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The supervisor agreed. We will charge the shelf price.",
+          "ru": "Руководитель согласился. Мы возьмём цену с полки.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The shelf label says twelve euro, but the till has charged fifteen. Could you check which price is correct?",
+          "ru": "На ценнике на полке указано двенадцать евро, а касса взяла пятнадцать. Не могли бы вы проверить, какая цена правильная?"
+        },
+        {
+          "en": "The old shelf label is still there, so I chose the item because of that price. Can you honour the shelf price?",
+          "ru": "Старый ценник всё ещё на месте, поэтому я выбрал товар из-за этой цены. Можете соблюсти цену с полки?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "shopping",
+      "order": 40
+    },
+    {
+      "id": "regular-shopping-c1-01",
+      "title_ru": "Магазин · C1 · гарантийный отказ",
+      "title_en": "Shopping · C1 · warranty refusal",
+      "tags": [
+        "regular",
+        "shopping",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Магазин отказывает в гарантии. Нужно уточнить основание отказа.",
+      "your_role": "learner",
+      "partner_role": "shop_assistant",
+      "lines": [
+        {
+          "en": "You have refused the repair, but the fault appeared within the warranty period and I have not damaged the item.",
+          "ru": "Вы отказали в ремонте, но неисправность появилась в течение гарантийного срока, и я не повреждал товар.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The technician says the damage looks like wear.",
+          "ru": "Техник говорит, что повреждение похоже на износ.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Could you show me that conclusion in writing, including what was tested?",
+          "ru": "Не могли бы вы показать мне это заключение письменно, включая то, что проверяли?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I can ask for the technician's note.",
+          "ru": "Я могу запросить запись техника.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Please do. If the note does not show misuse, I would like the warranty repair to go ahead.",
+          "ru": "Пожалуйста. Если в записи нет неправильного использования, я хотел бы, чтобы гарантийный ремонт был выполнен.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll request the note and call you when I have it.",
+          "ru": "Я запрошу запись и позвоню вам, когда она будет у меня.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "You have refused the repair, but the fault appeared within the warranty period and I have not damaged the item.",
+          "ru": "Вы отказали в ремонте, но неисправность появилась в течение гарантийного срока, и я не повреждал товар."
+        },
+        {
+          "en": "Could you show me that conclusion in writing, including what was tested?",
+          "ru": "Не могли бы вы показать мне это заключение письменно, включая то, что проверяли?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "shopping",
+      "order": 40
+    },
+    {
+      "id": "regular-shopping-c2-01",
+      "title_ru": "Магазин · C2 · спор о возврате",
+      "title_en": "Shopping · C2 · dispute over a refund",
+      "tags": [
+        "regular",
+        "shopping",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно спокойно оспорить отказ в возврате и попросить письменный ответ.",
+      "your_role": "learner",
+      "partner_role": "shop_assistant",
+      "lines": [
+        {
+          "en": "I am not asking for a favour. I am asking you to apply the returns policy that was displayed when I bought the item.",
+          "ru": "Я не прошу об услуге. Я прошу применить правила возврата, которые были указаны, когда я покупал товар.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The policy excludes opened software. The seal is broken.",
+          "ru": "Правила исключают вскрытое программное обеспечение. Пломба нарушена.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The seal was broken because the till assistant opened it to test the disc, which I can show on the receipt note.",
+          "ru": "Пломба была нарушена, потому что кассир вскрыл упаковку, чтобы проверить диск, и я могу показать это в пометке на чеке.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I would need the manager to accept that explanation.",
+          "ru": "Мне нужно, чтобы менеджер принял это объяснение.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then please ask the manager, and if the refund is still refused, I would like the reason in writing.",
+          "ru": "Тогда, пожалуйста, спросите менеджера, и если в возврате всё равно откажут, я хотел бы получить причину письменно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll call the manager now.",
+          "ru": "Я сейчас позову менеджера.",
+          "role": "shop_assistant",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I am not asking for a favour. I am asking you to apply the returns policy that was displayed when I bought the item.",
+          "ru": "Я не прошу об услуге. Я прошу применить правила возврата, которые были указаны, когда я покупал товар."
+        },
+        {
+          "en": "The seal was broken because the till assistant opened it to test the disc, which I can show on the receipt note.",
+          "ru": "Пломба была нарушена, потому что кассир вскрыл упаковку, чтобы проверить диск, и я могу показать это в пометке на чеке."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "shopping",
+      "order": 40
+    },
+    {
+      "id": "regular-travel-b1-01",
+      "title_ru": "Поездки · B1 · пропущенная пересадка",
+      "title_en": "Travel · B1 · missed connection",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Пересадка пропущена из-за задержки. Нужно узнать следующий вариант.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "lines": [
+        {
+          "en": "My first train was late, so I missed the connection to Cork.",
+          "ru": "Мой первый поезд опоздал, поэтому я не успел на пересадку в Корк.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do you have both tickets?",
+          "ru": "У вас есть оба билета?",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. Because the delay was on your train, can you put me on the next service?",
+          "ru": "Да. Поскольку задержка была на вашем поезде, можете посадить меня на следующий рейс?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The next train leaves in forty minutes from platform three.",
+          "ru": "Следующий поезд отправляется через сорок минут с третьей платформы.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Will this ticket be valid, or do I need a new one?",
+          "ru": "Этот билет будет действителен, или мне нужен новый?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Your ticket is valid. Keep the delay notice with it.",
+          "ru": "Ваш билет действителен. Сохраните вместе с ним уведомление о задержке.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "My first train was late, so I missed the connection to Cork.",
+          "ru": "Мой первый поезд опоздал, поэтому я не успел на пересадку в Корк."
+        },
+        {
+          "en": "Yes. Because the delay was on your train, can you put me on the next service?",
+          "ru": "Да. Поскольку задержка была на вашем поезде, можете посадить меня на следующий рейс?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 40
+    },
+    {
+      "id": "regular-travel-b2-01",
+      "title_ru": "Поездки · B2 · номер не готов",
+      "title_en": "Travel · B2 · room not ready",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Номер не готов, хотя ранний заезд был согласован.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "lines": [
+        {
+          "en": "I was told the room would be ready after one, but it is now three and the room is still being cleaned.",
+          "ru": "Мне сказали, что номер будет готов после часа, а сейчас уже три, и номер всё ещё убирают.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "We are short of staff today. I can keep your bags until the room is ready.",
+          "ru": "Сегодня не хватает персонала. Я могу хранить ваши сумки, пока номер не будет готов.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "That helps, but I need a time I can rely on, because I have a meeting at five.",
+          "ru": "Это помогает, но мне нужно время, на которое можно положиться, потому что в пять у меня встреча.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The room should be ready by four.",
+          "ru": "Номер должен быть готов к четырём.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "If it is not ready by four, could you offer another room or a late checkout tomorrow?",
+          "ru": "Если к четырём он не будет готов, можете предложить другой номер или поздний выезд завтра?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Yes. If it is not ready by four, I will move you to another room.",
+          "ru": "Да. Если к четырём он не будет готов, я переселю вас в другой номер.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I was told the room would be ready after one, but it is now three and the room is still being cleaned.",
+          "ru": "Мне сказали, что номер будет готов после часа, а сейчас уже три, и номер всё ещё убирают."
+        },
+        {
+          "en": "That helps, but I need a time I can rely on, because I have a meeting at five.",
+          "ru": "Это помогает, но мне нужно время, на которое можно положиться, потому что в пять у меня встреча."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 40
+    },
+    {
+      "id": "regular-travel-c1-01",
+      "title_ru": "Поездки · C1 · спор о царапине",
+      "title_en": "Travel · C1 · scratch dispute",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "При возврате машины списывают плату за царапину, которая уже была записана при выдаче.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "lines": [
+        {
+          "en": "You are charging me for a scratch, but the handover sheet already records that scratch on the left door.",
+          "ru": "Вы берёте с меня плату за царапину, но в акте выдачи эта царапина на левой двери уже записана.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The return inspection says the scratch is new.",
+          "ru": "Проверка при возврате говорит, что царапина новая.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then please compare the handover photos with the return photos before any charge is taken from the card.",
+          "ru": "Тогда, пожалуйста, сравните фото выдачи с фото возврата, прежде чем списывать какую-либо сумму с карты.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I can ask the manager to review both sets.",
+          "ru": "Я могу попросить менеджера проверить оба комплекта.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Please do. If the scratch is the same one, the charge should be withdrawn and I should receive that in writing.",
+          "ru": "Пожалуйста. Если это та же царапина, списание нужно отменить, и я должен получить это письменно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll hold the charge until the manager has compared the photos.",
+          "ru": "Я задержу списание, пока менеджер не сравнит фотографии.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "You are charging me for a scratch, but the handover sheet already records that scratch on the left door.",
+          "ru": "Вы берёте с меня плату за царапину, но в акте выдачи эта царапина на левой двери уже записана."
+        },
+        {
+          "en": "Then please compare the handover photos with the return photos before any charge is taken from the card.",
+          "ru": "Тогда, пожалуйста, сравните фото выдачи с фото возврата, прежде чем списывать какую-либо сумму с карты."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 40
+    },
+    {
+      "id": "regular-travel-c2-01",
+      "title_ru": "Поездки · C2 · отказ в посадке",
+      "title_en": "Travel · C2 · denied boarding",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "В посадке отказали. Нужно выяснить основание и что положено пассажиру.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "lines": [
+        {
+          "en": "I was denied boarding even though I checked in on time and my documents were accepted at the desk.",
+          "ru": "Мне отказали в посадке, хотя я зарегистрировался вовремя и мои документы приняли на стойке.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The flight was overbooked. We can offer the next departure.",
+          "ru": "Рейс был переполнен. Мы можем предложить следующий вылет.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Before I accept that, I need to know what assistance and compensation apply, and I need the reason for the refusal in writing.",
+          "ru": "Прежде чем согласиться, мне нужно знать, какая помощь и какая компенсация положены, и мне нужна причина отказа письменно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I can print the notice and book you on the later flight.",
+          "ru": "Я могу распечатать уведомление и посадить вас на более поздний рейс.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Please do both. I also need the airline to confirm whether my connection will be protected.",
+          "ru": "Пожалуйста, сделайте и то и другое. Мне также нужно, чтобы авиакомпания подтвердила, сохранится ли моя пересадка.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll confirm the connection and bring you the written notice.",
+          "ru": "Я уточню пересадку и принесу вам письменное уведомление.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I was denied boarding even though I checked in on time and my documents were accepted at the desk.",
+          "ru": "Мне отказали в посадке, хотя я зарегистрировался вовремя и мои документы приняли на стойке."
+        },
+        {
+          "en": "Before I accept that, I need to know what assistance and compensation apply, and I need the reason for the refusal in writing.",
+          "ru": "Прежде чем согласиться, мне нужно знать, какая помощь и какая компенсация положены, и мне нужна причина отказа письменно."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 40
+    },
+    {
+      "id": "regular-home-b1-01",
+      "title_ru": "Дом · B1 · отопление не греет",
+      "title_en": "Home · B1 · heating not warm",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Отопление включается, но батареи холодные. Нужно описать проблему.",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "lines": [
+        {
+          "en": "The heating turns on, but the radiators stay cold, and the boiler shows code E3.",
+          "ru": "Отопление включается, но батареи остаются холодными, а котёл показывает код E3.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Did you reset the boiler?",
+          "ru": "Ты перезапускал котёл?",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes, once. The code came back after a few minutes, so I did not reset it again.",
+          "ru": "Да, один раз. Код вернулся через несколько минут, поэтому я не стал перезапускать снова.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll call the engineer. Can you stay home this afternoon?",
+          "ru": "Я вызову мастера. Ты можешь быть дома сегодня после обеда?",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. I can stay from two until five, and I will send a photo of the code now.",
+          "ru": "Да. Я могу быть дома с двух до пяти и сейчас пришлю фото кода.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. Don't keep resetting it while we wait.",
+          "ru": "Хорошо. Не перезапускай его снова, пока мы ждём.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The heating turns on, but the radiators stay cold, and the boiler shows code E3.",
+          "ru": "Отопление включается, но батареи остаются холодными, а котёл показывает код E3."
+        },
+        {
+          "en": "Yes, once. The code came back after a few minutes, so I did not reset it again.",
+          "ru": "Да, один раз. Код вернулся через несколько минут, поэтому я не стал перезапускать снова."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 40
+    },
+    {
+      "id": "regular-home-b2-01",
+      "title_ru": "Дом · B2 · спор о депозите",
+      "title_en": "Home · B2 · deposit dispute",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "При выезде удерживают депозит. Нужно опереться на опись.",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "lines": [
+        {
+          "en": "The landlord wants to keep part of the deposit for a scratch on the fridge, but the check-in inventory already shows that scratch.",
+          "ru": "Арендодатель хочет удержать часть депозита за царапину на холодильнике, но в описи при заселении эта царапина уже указана.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Did you take photos when you moved in?",
+          "ru": "Ты делал фото, когда заселялся?",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. The photos and the inventory both show the same scratch, so I do not agree with the deduction.",
+          "ru": "Да. И фото, и опись показывают ту же царапину, поэтому я не согласен с удержанием.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Send both to the landlord and ask for the full deposit.",
+          "ru": "Отправь и то и другое арендодателю и попроси вернуть весь депозит.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will. If he still refuses, I will ask for the deduction to be explained in writing.",
+          "ru": "Отправлю. Если он всё равно откажется, я попрошу письменно объяснить удержание.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Keep copies of everything you send.",
+          "ru": "Сохрани копии всего, что отправишь.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The landlord wants to keep part of the deposit for a scratch on the fridge, but the check-in inventory already shows that scratch.",
+          "ru": "Арендодатель хочет удержать часть депозита за царапину на холодильнике, но в описи при заселении эта царапина уже указана."
+        },
+        {
+          "en": "Yes. The photos and the inventory both show the same scratch, so I do not agree with the deduction.",
+          "ru": "Да. И фото, и опись показывают ту же царапину, поэтому я не согласен с удержанием."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 40
+    },
+    {
+      "id": "regular-home-c1-01",
+      "title_ru": "Дом · C1 · ремонт затягивается",
+      "title_en": "Home · C1 · repair keeps slipping",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Ремонт переносят уже третий раз. Нужно зафиксировать сроки.",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "lines": [
+        {
+          "en": "This is the third time the repair has been postponed, and the leak is now damaging the cupboard under the sink.",
+          "ru": "Ремонт переносят уже в третий раз, и протечка теперь портит шкаф под раковиной.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The contractor says the part has not arrived.",
+          "ru": "Подрядчик говорит, что деталь ещё не пришла.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I understand the delay, but I need a confirmed date and a temporary measure so the cupboard does not get worse.",
+          "ru": "Я понимаю задержку, но мне нужна подтверждённая дата и временная мера, чтобы шкаф не испортился сильнее.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What temporary measure would be enough?",
+          "ru": "Какой временной меры будет достаточно?",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The valve should stay shut, the leak should be contained, and the new date should be confirmed in writing today.",
+          "ru": "Вентиль должен оставаться закрытым, протечку нужно остановить, а новую дату нужно письменно подтвердить сегодня.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll ask the contractor for that written date now.",
+          "ru": "Я сейчас попрошу у подрядчика эту письменную дату.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "This is the third time the repair has been postponed, and the leak is now damaging the cupboard under the sink.",
+          "ru": "Ремонт переносят уже в третий раз, и протечка теперь портит шкаф под раковиной."
+        },
+        {
+          "en": "I understand the delay, but I need a confirmed date and a temporary measure so the cupboard does not get worse.",
+          "ru": "Я понимаю задержку, но мне нужна подтверждённая дата и временная мера, чтобы шкаф не испортился сильнее."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 40
+    },
+    {
+      "id": "regular-home-c2-01",
+      "title_ru": "Дом · C2 · условия продления аренды",
+      "title_en": "Home · C2 · renewal terms",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно обсудить повышение аренды и какие условия должны быть записаны.",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "lines": [
+        {
+          "en": "I am willing to renew, but I will not agree to the increase unless the repair obligations and the notice period are written into the new agreement.",
+          "ru": "Я готов продлить аренду, но не соглашусь на повышение, если обязанности по ремонту и срок уведомления не будут записаны в новый договор.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The landlord says those points are already understood.",
+          "ru": "Арендодатель говорит, что эти пункты и так понятны.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Understood is not the same as agreed. If they are not in the agreement, I cannot rely on them later.",
+          "ru": "Понятно — это не то же самое, что согласовано. Если их нет в договоре, я не смогу на них потом опереться.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What wording do you want?",
+          "ru": "Какую формулировку ты хочешь?",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I want the rent figure, the repair response time, and the notice period stated plainly, with the start date of the new term.",
+          "ru": "Я хочу, чтобы сумма аренды, срок реакции на ремонт и срок уведомления были указаны прямо, вместе с датой начала нового срока.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll send that list before we sign anything.",
+          "ru": "Я отправлю этот список, прежде чем мы что-либо подпишем.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I am willing to renew, but I will not agree to the increase unless the repair obligations and the notice period are written into the new agreement.",
+          "ru": "Я готов продлить аренду, но не соглашусь на повышение, если обязанности по ремонту и срок уведомления не будут записаны в новый договор."
+        },
+        {
+          "en": "Understood is not the same as agreed. If they are not in the agreement, I cannot rely on them later.",
+          "ru": "Понятно — это не то же самое, что согласовано. Если их нет в договоре, я не смогу на них потом опереться."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 40
+    },
+    {
+      "id": "regular-dating-b1-01",
+      "title_ru": "Знакомства · B1 · перенести встречу",
+      "title_en": "Dating · B1 · moving the plan",
+      "tags": [
+        "regular",
+        "dating",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Нужно перенести встречу и предложить другое время.",
+      "your_role": "learner",
+      "partner_role": "date",
+      "lines": [
+        {
+          "en": "I can't meet on Friday because I have to work late. Could we meet on Saturday instead?",
+          "ru": "Я не могу встретиться в пятницу, потому что мне нужно работать допоздна. Можем встретиться в субботу?",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Saturday afternoon is fine. Where would you like to go?",
+          "ru": "Суббота после обеда подходит. Куда ты хочешь пойти?",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The cafe near the river would be good, if that suits you.",
+          "ru": "Кафе у реки подойдёт, если тебе удобно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That suits me. What time?",
+          "ru": "Мне удобно. Во сколько?",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Three o'clock, if that is not too late for you.",
+          "ru": "В три часа, если для тебя это не слишком поздно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Three is fine. See you there.",
+          "ru": "Три подходит. Увидимся там.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I can't meet on Friday because I have to work late. Could we meet on Saturday instead?",
+          "ru": "Я не могу встретиться в пятницу, потому что мне нужно работать допоздна. Можем встретиться в субботу?"
+        },
+        {
+          "en": "The cafe near the river would be good, if that suits you.",
+          "ru": "Кафе у реки подойдёт, если тебе удобно."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "dating",
+      "order": 40
+    },
+    {
+      "id": "regular-dating-b2-01",
+      "title_ru": "Знакомства · B2 · сказать о границе",
+      "title_en": "Dating · B2 · stating a boundary",
+      "tags": [
+        "regular",
+        "dating",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно спокойно сказать, какой темп встреч удобен.",
+      "your_role": "learner",
+      "partner_role": "date",
+      "lines": [
+        {
+          "en": "I enjoy seeing you, but I would like to keep things slow for now rather than meet every evening.",
+          "ru": "Мне нравится с тобой встречаться, но сейчас я хотел бы не торопиться и не встречаться каждый вечер.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That's fine. I don't want you to feel pressured.",
+          "ru": "Хорошо. Я не хочу, чтобы ты чувствовал давление.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. Meeting once or twice a week would feel right to me.",
+          "ru": "Спасибо. Встречаться раз или два в неделю для меня было бы правильно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That works. We can still message during the week.",
+          "ru": "Так подходит. Мы всё равно можем переписываться в течение недели.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. Messaging is fine, and I will say if I need a quieter evening.",
+          "ru": "Да. Переписка нормальна, и я скажу, если мне нужен более спокойный вечер.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. I'm glad you said it clearly.",
+          "ru": "Хорошо. Я рад, что ты сказал это ясно.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I enjoy seeing you, but I would like to keep things slow for now rather than meet every evening.",
+          "ru": "Мне нравится с тобой встречаться, но сейчас я хотел бы не торопиться и не встречаться каждый вечер."
+        },
+        {
+          "en": "Thank you. Meeting once or twice a week would feel right to me.",
+          "ru": "Спасибо. Встречаться раз или два в неделю для меня было бы правильно."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "dating",
+      "order": 40
+    },
+    {
+      "id": "regular-dating-c1-01",
+      "title_ru": "Знакомства · C1 · недопонимание",
+      "title_en": "Dating · C1 · a misunderstanding",
+      "tags": [
+        "regular",
+        "dating",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно спокойно разобрать недопонимание, не обвиняя.",
+      "your_role": "learner",
+      "partner_role": "date",
+      "lines": [
+        {
+          "en": "I think we understood yesterday's message differently. I meant I was tired, not that I wanted to cancel the friendship.",
+          "ru": "Мне кажется, мы по-разному поняли вчерашнее сообщение. Я имел в виду, что устал, а не что хочу прекратить дружбу.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I read it as if you were pulling away. I'm glad that was not the meaning.",
+          "ru": "Я прочитал это так, будто ты отдаляешься. Я рад, что смысл был не такой.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "It wasn't. I should have said that more clearly, and I'm sorry the message sounded colder than I intended.",
+          "ru": "Нет. Мне следовало сказать это яснее, и мне жаль, что сообщение прозвучало холоднее, чем я хотел.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Thank you. What would you like to do now?",
+          "ru": "Спасибо. Что ты хочешь сделать теперь?",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I'd like to meet for coffee and talk without rushing, if you still want to.",
+          "ru": "Я хотел бы встретиться за кофе и поговорить без спешки, если ты всё ещё хочешь.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I do. Sunday afternoon would suit me.",
+          "ru": "Хочу. Воскресенье после обеда мне подойдёт.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I think we understood yesterday's message differently. I meant I was tired, not that I wanted to cancel the friendship.",
+          "ru": "Мне кажется, мы по-разному поняли вчерашнее сообщение. Я имел в виду, что устал, а не что хочу прекратить дружбу."
+        },
+        {
+          "en": "It wasn't. I should have said that more clearly, and I'm sorry the message sounded colder than I intended.",
+          "ru": "Нет. Мне следовало сказать это яснее, и мне жаль, что сообщение прозвучало холоднее, чем я хотел."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "dating",
+      "order": 40
+    },
+    {
+      "id": "regular-dating-c2-01",
+      "title_ru": "Знакомства · C2 · разные ожидания",
+      "title_en": "Dating · C2 · different expectations",
+      "tags": [
+        "regular",
+        "dating",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно честно сказать, что ожидания не совпадают, и оставить разговор уважительным.",
+      "your_role": "learner",
+      "partner_role": "date",
+      "lines": [
+        {
+          "en": "I need to be clear that I am not looking for the same kind of relationship you described, and I would rather say that now than leave it vague.",
+          "ru": "Мне нужно ясно сказать, что я не ищу таких отношений, какие ты описал, и я лучше скажу это сейчас, чем оставлю это неопределённым.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I appreciate the honesty. Does that mean you want to stop seeing each other?",
+          "ru": "Я ценю честность. Это значит, что ты хочешь перестать встречаться?",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Not necessarily. I am happy to keep seeing you as a friend, but I don't want either of us to assume more than that.",
+          "ru": "Не обязательно. Я рад продолжать видеться с тобой как с другом, но я не хочу, чтобы кто-то из нас предполагал большее.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That is fair. I'd rather know where I stand.",
+          "ru": "Это справедливо. Мне лучше понимать, в каком я положении.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "So do I. If friendship feels wrong for you, I will understand, and there is no pressure to decide tonight.",
+          "ru": "Я тоже. Если дружба тебе не подходит, я пойму, и нет необходимости решать сегодня вечером.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Thank you. I'll think about it and tell you plainly.",
+          "ru": "Спасибо. Я подумаю и скажу тебе прямо.",
+          "role": "date",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I need to be clear that I am not looking for the same kind of relationship you described, and I would rather say that now than leave it vague.",
+          "ru": "Мне нужно ясно сказать, что я не ищу таких отношений, какие ты описал, и я лучше скажу это сейчас, чем оставлю это неопределённым."
+        },
+        {
+          "en": "Not necessarily. I am happy to keep seeing you as a friend, but I don't want either of us to assume more than that.",
+          "ru": "Не обязательно. Я рад продолжать видеться с тобой как с другом, но я не хочу, чтобы кто-то из нас предполагал большее."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "dating",
+      "order": 40
+    },
+    {
+      "id": "regular-food-b1-01",
+      "title_ru": "Еда · B1 · блюдо не то",
+      "title_en": "Food · B1 · wrong dish",
+      "tags": [
+        "regular",
+        "food",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Принесли не то блюдо. Нужно объяснить и попросить замену.",
+      "your_role": "learner",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "Sorry, this is not what I ordered. I asked for the pasta without chicken.",
+          "ru": "Извините, это не то, что я заказывал. Я просил пасту без курицы.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'm sorry. I'll take it back and bring the right dish.",
+          "ru": "Извините. Я заберу это и принесу правильное блюдо.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. Could you also check that the sauce has no nuts? I have an allergy.",
+          "ru": "Спасибо. Не могли бы вы также проверить, что в соусе нет орехов? У меня аллергия.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll check with the kitchen before I bring it.",
+          "ru": "Я уточню на кухне, прежде чем принести.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. I'll wait.",
+          "ru": "Спасибо. Я подожду.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The kitchen confirms the new dish has no nuts.",
+          "ru": "Кухня подтверждает, что в новом блюде нет орехов.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Sorry, this is not what I ordered. I asked for the pasta without chicken.",
+          "ru": "Извините, это не то, что я заказывал. Я просил пасту без курицы."
+        },
+        {
+          "en": "Thank you. Could you also check that the sauce has no nuts? I have an allergy.",
+          "ru": "Спасибо. Не могли бы вы также проверить, что в соусе нет орехов? У меня аллергия."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "food",
+      "order": 40
+    },
+    {
+      "id": "regular-food-b2-01",
+      "title_ru": "Еда · B2 · ошибка в счёте",
+      "title_en": "Food · B2 · bill error",
+      "tags": [
+        "regular",
+        "food",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "В счёте лишняя позиция. Нужно попросить исправить.",
+      "your_role": "learner",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "Could you check the bill? It includes a dessert we did not order.",
+          "ru": "Не могли бы вы проверить счёт? В нём есть десерт, который мы не заказывали.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Let me look. Yes, that dessert belongs to another table.",
+          "ru": "Дайте посмотреть. Да, этот десерт относится к другому столу.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. Could you bring a corrected bill before we pay?",
+          "ru": "Спасибо. Не могли бы вы принести исправленный счёт, прежде чем мы заплатим?",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Of course. I'll remove it now.",
+          "ru": "Конечно. Я сейчас его уберу.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thanks. Is the service charge included in the new total?",
+          "ru": "Спасибо. Сервисный сбор включён в новую сумму?",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No. The service charge is optional, and the new total is on this bill.",
+          "ru": "Нет. Сервисный сбор по желанию, а новая сумма указана в этом счёте.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Could you check the bill? It includes a dessert we did not order.",
+          "ru": "Не могли бы вы проверить счёт? В нём есть десерт, который мы не заказывали."
+        },
+        {
+          "en": "Thank you. Could you bring a corrected bill before we pay?",
+          "ru": "Спасибо. Не могли бы вы принести исправленный счёт, прежде чем мы заплатим?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "food",
+      "order": 40
+    },
+    {
+      "id": "regular-food-c1-01",
+      "title_ru": "Еда · C1 · аллергия и замена",
+      "title_en": "Food · C1 · allergy and substitution",
+      "tags": [
+        "regular",
+        "food",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно точно объяснить аллергию и проверить замену.",
+      "your_role": "learner",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "I have a nut allergy, so I need to know whether the sauce is made in the same area as the nut dishes.",
+          "ru": "У меня аллергия на орехи, поэтому мне нужно знать, готовят ли соус в той же зоне, что и блюда с орехами.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The kitchen can make the sauce separately if you tell us in advance.",
+          "ru": "Кухня может приготовить соус отдельно, если вы скажете заранее.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then please ask them to do that, and to confirm that the pan and utensils are clean before they start.",
+          "ru": "Тогда, пожалуйста, попросите их сделать так и подтвердить, что сковорода и приборы чистые, прежде чем они начнут.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll ask and come back to you before the order goes in.",
+          "ru": "Я спрошу и вернусь к вам, прежде чем заказ уйдёт на кухню.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. I would rather wait than take a dish that has not been checked.",
+          "ru": "Спасибо. Я лучше подожду, чем возьму блюдо, которое не проверили.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The kitchen confirms a separate pan and clean utensils.",
+          "ru": "Кухня подтверждает отдельную сковороду и чистые приборы.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I have a nut allergy, so I need to know whether the sauce is made in the same area as the nut dishes.",
+          "ru": "У меня аллергия на орехи, поэтому мне нужно знать, готовят ли соус в той же зоне, что и блюда с орехами."
+        },
+        {
+          "en": "Then please ask them to do that, and to confirm that the pan and utensils are clean before they start.",
+          "ru": "Тогда, пожалуйста, попросите их сделать так и подтвердить, что сковорода и приборы чистые, прежде чем они начнут."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "food",
+      "order": 40
+    },
+    {
+      "id": "regular-food-c2-01",
+      "title_ru": "Еда · C2 · отказ признать ошибку",
+      "title_en": "Food · C2 · refusal to accept a mistake",
+      "tags": [
+        "regular",
+        "food",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Ресторан не признаёт ошибку в заказе. Нужно спокойно настоять на проверке.",
+      "your_role": "learner",
+      "partner_role": "waiter",
+      "lines": [
+        {
+          "en": "I'm not asking you to take my word for it. I'm asking you to compare this dish with the order that was written down.",
+          "ru": "Я не прошу поверить мне на слово. Я прошу сравнить это блюдо с заказом, который был записан.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The waiter says the order was taken correctly.",
+          "ru": "Официант говорит, что заказ был принят правильно.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then the written order should settle it. If the written order matches what I asked for, the dish is wrong regardless of what anyone remembers.",
+          "ru": "Тогда решить это должен записанный заказ. Если записанный заказ совпадает с тем, что я просил, блюдо неправильное, что бы кто ни помнил.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll check the order slip.",
+          "ru": "Я проверю листок заказа.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you. If the slip confirms my order, I would like the correct dish, not a partial apology and the wrong plate.",
+          "ru": "Спасибо. Если листок подтверждает мой заказ, я хотел бы правильное блюдо, а не частичное извинение и неправильную тарелку.",
+          "role": "guest",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The slip matches your order. We'll replace the dish.",
+          "ru": "Листок совпадает с вашим заказом. Мы заменим блюдо.",
+          "role": "waiter",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I'm not asking you to take my word for it. I'm asking you to compare this dish with the order that was written down.",
+          "ru": "Я не прошу поверить мне на слово. Я прошу сравнить это блюдо с заказом, который был записан."
+        },
+        {
+          "en": "Then the written order should settle it. If the written order matches what I asked for, the dish is wrong regardless of what anyone remembers.",
+          "ru": "Тогда решить это должен записанный заказ. Если записанный заказ совпадает с тем, что я просил, блюдо неправильное, что бы кто ни помнил."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "food",
+      "order": 40
+    },
+    {
+      "id": "regular-work_office-b1-01",
+      "title_ru": "Офис · B1 · срок не успеваю",
+      "title_en": "Office · B1 · deadline at risk",
+      "tags": [
+        "regular",
+        "work_office",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Нужно заранее сказать, что срок под угрозой, и предложить решение.",
+      "your_role": "learner",
+      "partner_role": "colleague",
+      "lines": [
+        {
+          "en": "I may miss Friday's deadline because the legal review has not come back yet.",
+          "ru": "Я могу не успеть к пятничному сроку, потому что проверка юристов ещё не вернулась.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What can you finish without that review?",
+          "ru": "Что ты можешь закончить без этой проверки?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I can finish the draft and the figures. I cannot send the final version until legal replies.",
+          "ru": "Я могу закончить черновик и цифры. Финальную версию я не могу отправить, пока юристы не ответят.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tell the client the draft is ready and the final version depends on legal.",
+          "ru": "Скажи клиенту, что черновик готов, а финальная версия зависит от юристов.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will. I'll also ask legal for a reply by Thursday morning.",
+          "ru": "Скажу. Я также попрошу юристов ответить к утру четверга.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. Update me when they reply.",
+          "ru": "Хорошо. Сообщи мне, когда они ответят.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I may miss Friday's deadline because the legal review has not come back yet.",
+          "ru": "Я могу не успеть к пятничному сроку, потому что проверка юристов ещё не вернулась."
+        },
+        {
+          "en": "I can finish the draft and the figures. I cannot send the final version until legal replies.",
+          "ru": "Я могу закончить черновик и цифры. Финальную версию я не могу отправить, пока юристы не ответят."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "work_office",
+      "order": 40
+    },
+    {
+      "id": "regular-work_office-b2-01",
+      "title_ru": "Офис · B2 · два срочных дела",
+      "title_en": "Office · B2 · two urgent tasks",
+      "tags": [
+        "regular",
+        "work_office",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно выбрать порядок двух срочных задач и объяснить выбор.",
+      "your_role": "learner",
+      "partner_role": "colleague",
+      "lines": [
+        {
+          "en": "Both deadlines are tomorrow, but only the proposal goes to the client, so I would finish that first.",
+          "ru": "Оба срока завтра, но клиенту уходит только предложение, поэтому я бы сначала закончил его.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The internal report is also due. Can it wait until the afternoon?",
+          "ru": "Внутренний отчёт тоже нужно сдать. Он может подождать до обеда?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes, if I tell the other owner this morning that the report will be later in the day.",
+          "ru": "Да, если я сегодня утром скажу другому ответственному, что отчёт будет позже в течение дня.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do that, and copy me on the message.",
+          "ru": "Сделай так и поставь меня в копию сообщения.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will. I'll send the proposal before lunch and the report before five.",
+          "ru": "Сделаю. Я отправлю предложение до обеда, а отчёт до пяти.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That order works. Let me know if legal delays the proposal.",
+          "ru": "Такой порядок подходит. Сообщи мне, если юристы задержат предложение.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Both deadlines are tomorrow, but only the proposal goes to the client, so I would finish that first.",
+          "ru": "Оба срока завтра, но клиенту уходит только предложение, поэтому я бы сначала закончил его."
+        },
+        {
+          "en": "Yes, if I tell the other owner this morning that the report will be later in the day.",
+          "ru": "Да, если я сегодня утром скажу другому ответственному, что отчёт будет позже в течение дня."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "work_office",
+      "order": 40
+    },
+    {
+      "id": "regular-work_office-c1-01",
+      "title_ru": "Офис · C1 · несогласие с оценкой",
+      "title_en": "Office · C1 · disagreement with an assessment",
+      "tags": [
+        "regular",
+        "work_office",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно не согласиться с оценкой работы и предложить проверку.",
+      "your_role": "learner",
+      "partner_role": "colleague",
+      "lines": [
+        {
+          "en": "I don't accept that the figures are wrong. The difference comes from the later source file, not from a calculation error.",
+          "ru": "Я не согласен, что цифры неверны. Разница связана с более поздним исходным файлом, а не с ошибкой в расчёте.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The earlier file was the one we approved. Why did you use the later one?",
+          "ru": "Мы утверждали более ранний файл. Почему ты использовал более поздний?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Because the later file includes the corrected hours. I should have flagged the change before I used it, and I did not.",
+          "ru": "Потому что в более позднем файле исправленные часы. Мне следовало отметить это изменение до использования, и я этого не сделал.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What do you suggest now?",
+          "ru": "Что ты предлагаешь сейчас?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "We should compare both files, record which one is authoritative, and only then revise the report.",
+          "ru": "Нам следует сравнить оба файла, записать, какой из них основной, и только потом исправлять отчёт.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Agreed. Don't send a revised report until that comparison is done.",
+          "ru": "Согласен. Не отправляй исправленный отчёт, пока это сравнение не сделано.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I don't accept that the figures are wrong. The difference comes from the later source file, not from a calculation error.",
+          "ru": "Я не согласен, что цифры неверны. Разница связана с более поздним исходным файлом, а не с ошибкой в расчёте."
+        },
+        {
+          "en": "Because the later file includes the corrected hours. I should have flagged the change before I used it, and I did not.",
+          "ru": "Потому что в более позднем файле исправленные часы. Мне следовало отметить это изменение до использования, и я этого не сделал."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "work_office",
+      "order": 40
+    },
+    {
+      "id": "regular-work_office-c2-01",
+      "title_ru": "Офис · C2 · граница обещания клиенту",
+      "title_en": "Office · C2 · limit of a client promise",
+      "tags": [
+        "regular",
+        "work_office",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно отказаться обещать клиенту срок, который команда не может подтвердить.",
+      "your_role": "learner",
+      "partner_role": "colleague",
+      "lines": [
+        {
+          "en": "I won't promise the client a Friday finish, because the remaining check depends on a supplier who has not confirmed the date.",
+          "ru": "Я не буду обещать клиенту окончание в пятницу, потому что оставшаяся проверка зависит от поставщика, который дату не подтвердил.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client wants certainty. Can we say Friday and correct it later if needed?",
+          "ru": "Клиент хочет определённости. Можем сказать пятницу и потом поправить, если понадобится?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No. A date we cannot support would be worse than a later date we can keep. I can promise an update on Thursday, not completion on Friday.",
+          "ru": "Нет. Дата, которую мы не можем подтвердить, хуже более поздней даты, которую мы можем соблюсти. Я могу обещать обновление в четверг, а не завершение в пятницу.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What should the client be told today?",
+          "ru": "Что нужно сказать клиенту сегодня?",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "That the draft is on track, that completion depends on the supplier's confirmation, and that we will give a firm date as soon as that confirmation arrives.",
+          "ru": "Что черновик идёт по плану, что завершение зависит от подтверждения поставщика и что мы дадим твёрдую дату, как только это подтверждение придёт.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Send that wording, and don't add a finish date.",
+          "ru": "Отправь эту формулировку и не добавляй дату окончания.",
+          "role": "colleague",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I won't promise the client a Friday finish, because the remaining check depends on a supplier who has not confirmed the date.",
+          "ru": "Я не буду обещать клиенту окончание в пятницу, потому что оставшаяся проверка зависит от поставщика, который дату не подтвердил."
+        },
+        {
+          "en": "No. A date we cannot support would be worse than a later date we can keep. I can promise an update on Thursday, not completion on Friday.",
+          "ru": "Нет. Дата, которую мы не можем подтвердить, хуже более поздней даты, которую мы можем соблюсти. Я могу обещать обновление в четверг, а не завершение в пятницу."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "work_office",
+      "order": 40
+    },
+    {
+      "id": "regular-travel-a2-mind-01",
+      "title_ru": "Поездки · A2 · Do you mind?",
+      "title_en": "Travel · A2 · Do you mind?",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "A2"
+      ],
+      "scene_ru": "В поезде нужно спросить, не против ли сосед. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "cards": [
+        {
+          "en": "Do you mind?",
+          "ru": "Ты не против?"
+        },
+        {
+          "en": "No.",
+          "ru": "Нет, не против."
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Ты не против, если я сяду здесь?"
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Excuse me. Do you mind?",
+          "ru": "Извините. Вы не против?",
+          "role": "learner",
+          "tip_ru": "Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. К незнакомому человеку здесь: «Вы не против?»",
+          "practice": true
+        },
+        {
+          "en": "No.",
+          "ru": "Нет.",
+          "role": "stranger",
+          "tip_ru": "Если человек не против, он отвечает No. Здесь No значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Вы не против, если я сяду здесь?",
+          "role": "learner",
+          "tip_ru": "Форма просьбы: Do you mind if I sit here? значит «Не против, если я сяду здесь?». После if I нужно действие. К незнакомому человеку: «Вы не против, если я сяду здесь?»",
+          "practice": true
+        },
+        {
+          "en": "No. This seat is free.",
+          "ru": "Нет. Это место свободно.",
+          "role": "stranger",
+          "tip_ru": "No здесь снова значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Thank you.",
+          "ru": "Спасибо.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "You're welcome.",
+          "ru": "Пожалуйста.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Excuse me. Do you mind?",
+          "ru": "Извините. Вы не против?"
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Вы не против, если я сяду здесь?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 20
+    },
+    {
+      "id": "regular-home-b1-mind-01",
+      "title_ru": "Дом · B1 · I'd rather you didn't",
+      "title_en": "Home · B1 · I'd rather you didn't",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Дома спрашивают разрешения и вежливо отказывают. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. Вежливый отказ: I'd rather you didn't — «Я бы предпочёл, чтобы ты этого не делал».",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "cards": [
+        {
+          "en": "Do you mind if I open the window?",
+          "ru": "Ты не против, если я открою окно?"
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Do you mind if I open the window?",
+          "ru": "Ты не против, если я открою окно?",
+          "role": "partner",
+          "tip_ru": "Do you mind if I…? — форма просьбы. После if I нужно действие: open the window.",
+          "practice": false
+        },
+        {
+          "en": "Yes, I do. I'd rather you didn't.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал.",
+          "role": "learner",
+          "tip_ru": "Yes, I do здесь значит «да, я против», а не «мне можно». I'd rather you didn't — вежливый отказ: «Я бы предпочёл, чтобы ты этого не делал».",
+          "practice": true
+        },
+        {
+          "en": "OK. I won't open it.",
+          "ru": "Хорошо. Я его не открою.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "It's cold in here.",
+          "ru": "Здесь холодно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I understand.",
+          "ru": "Я понимаю.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you.",
+          "ru": "Спасибо.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Yes, I do. I'd rather you didn't.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал."
+        },
+        {
+          "en": "It's cold in here.",
+          "ru": "Здесь холодно."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 20
     }
   ]
 }

@@ -9,7 +9,8 @@
       "title_ru": "Ворота и Safe Pass",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · первый день. Ворота / КПП на объекте в Ireland.",
       "your_role": "electrician",
@@ -81,7 +82,8 @@
       "title_ru": "Инструктаж и аварийный сбор",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · правила объекта и аварийный сбор (Ireland).",
       "your_role": "electrician",
@@ -97,7 +99,7 @@
         },
         {
           "en": "first aider",
-          "ru": "человек с первой помощью"
+          "ru": "дежурный по первой помощи"
         },
         {
           "en": "report a hazard",
@@ -125,7 +127,7 @@
         },
         {
           "en": "Who is the first aider?",
-          "ru": "Кто отвечает за первую помощь?",
+          "ru": "Кто дежурный по первой помощи?",
           "role": "electrician",
           "practice": true
         },
@@ -153,7 +155,8 @@
       "title_ru": "СИЗ — можно на объект",
       "tags": [
         "safety",
-        "induction"
+        "induction",
+        "A1"
       ],
       "scene_ru": "Site induction · полный СИЗ и допуск на сайт (Ireland).",
       "your_role": "electrician",
@@ -169,7 +172,7 @@
         },
         {
           "en": "high-visibility vest (hi-vis)",
-          "ru": "светоотражающий жилет"
+          "ru": "сигнальный жилет"
         },
         {
           "en": "safety boots",
@@ -185,7 +188,7 @@
         },
         {
           "en": "Hard hat, hi-vis, and safety boots?",
-          "ru": "Каска, жилет и защитные ботинки?",
+          "ru": "Каска, сигнальный жилет и защитные ботинки?",
           "role": "electrician",
           "practice": true,
           "tip_ru": "hi-vis = high-visibility vest"
@@ -227,7 +230,8 @@
       "title_ru": "Tray и basket",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · кабель на объекте Ireland. Tray и basket.",
       "your_role": "electrician",
@@ -235,11 +239,11 @@
       "cards": [
         {
           "en": "cable tray",
-          "ru": "лоток для кабеля (tray)"
+          "ru": "кабельный лоток"
         },
         {
           "en": "cable basket",
-          "ru": "корзина / сетчатый лоток (basket)"
+          "ru": "сетчатый кабельный лоток"
         },
         {
           "en": "containment",
@@ -253,24 +257,24 @@
       "lines": [
         {
           "en": "We need cable tray to the plant room.",
-          "ru": "Нужен tray до щитовой.",
+          "ru": "Нужен кабельный лоток до технического помещения.",
           "role": "foreman",
-          "tip_ru": "plant room = щитовая / техпомещение"
+          "tip_ru": "plant room = техническое помещение"
         },
         {
           "en": "Basket or tray?",
-          "ru": "Basket или tray?",
+          "ru": "Сетчатый лоток или кабельный лоток?",
           "role": "electrician",
           "practice": true
         },
         {
           "en": "Tray on the main run. Basket for the short drop.",
-          "ru": "Tray на основной трассе. Basket на короткий спуск.",
+          "ru": "Кабельный лоток на основной трассе. Сетчатый лоток на короткий спуск.",
           "role": "foreman"
         },
         {
           "en": "How many metres of tray?",
-          "ru": "Сколько метров tray?",
+          "ru": "Сколько метров кабельного лотка?",
           "role": "electrician",
           "practice": true
         },
@@ -283,11 +287,11 @@
       "say_today": [
         {
           "en": "Do we need basket or tray here?",
-          "ru": "Нам нужен basket или tray здесь?"
+          "ru": "Нам здесь нужен сетчатый лоток или кабельный лоток?"
         },
         {
           "en": "How many metres of tray?",
-          "ru": "Сколько метров tray?"
+          "ru": "Сколько метров кабельного лотка?"
         }
       ]
     },
@@ -298,7 +302,8 @@
       "title_ru": "Trunking",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · trunking по стене / потолку.",
       "your_role": "electrician",
@@ -306,11 +311,11 @@
       "cards": [
         {
           "en": "trunking",
-          "ru": "кабель-канал / короб (trunking)"
+          "ru": "кабельный короб"
         },
         {
           "en": "lid",
-          "ru": "крышка trunking"
+          "ru": "крышка"
         },
         {
           "en": "bend",
@@ -318,13 +323,13 @@
         },
         {
           "en": "fix",
-          "ru": "наполнение (сколько кабеля внутри)"
+          "ru": "закрепить"
         }
       ],
       "lines": [
         {
           "en": "Run trunking along this wall.",
-          "ru": "Веди trunking вдоль этой стены.",
+          "ru": "Проложи кабельный короб вдоль этой стены.",
           "role": "foreman"
         },
         {
@@ -335,7 +340,7 @@
         },
         {
           "en": "Fit the lids after the cables are in.",
-          "ru": "Крышки — после прокладки кабелей.",
+          "ru": "Поставь крышки после прокладки кабелей.",
           "role": "foreman"
         },
         {
@@ -369,7 +374,8 @@
       "title_ru": "Unistrut и шпилька",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · Unistrut и threaded rod под потолком.",
       "your_role": "electrician",
@@ -395,7 +401,7 @@
       "lines": [
         {
           "en": "Hang the tray on Unistrut.",
-          "ru": "Подвесь tray на Unistrut.",
+          "ru": "Подвесь кабельный лоток на Unistrut.",
           "role": "foreman"
         },
         {
@@ -406,18 +412,18 @@
         },
         {
           "en": "Use one-metre drops and cut them square.",
-          "ru": "Бери метровые подвесы и режь их ровно.",
+          "ru": "Бери метровые подвесы и отрежь их под прямым углом.",
           "role": "foreman"
         },
         {
           "en": "Channel nuts are in the bag.",
-          "ru": "Channel nuts в сумке.",
+          "ru": "Канальные гайки в сумке.",
           "role": "electrician",
           "practice": true
         },
         {
           "en": "Tighten them before you load the tray.",
-          "ru": "Затяни до того, как грузить tray.",
+          "ru": "Затяни их, прежде чем нагружать кабельный лоток.",
           "role": "foreman"
         }
       ],
@@ -428,7 +434,7 @@
         },
         {
           "en": "Channel nuts are in the bag.",
-          "ru": "Channel nuts в сумке."
+          "ru": "Канальные гайки в сумке."
         }
       ]
     },
@@ -439,7 +445,8 @@
       "title_ru": "Замер и резка",
       "tags": [
         "tools",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · замер и резка tray / Unistrut.",
       "your_role": "electrician",
@@ -510,7 +517,8 @@
       "title_ru": "Подвесить tray",
       "tags": [
         "electrical",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · подвеска tray на объекте.",
       "your_role": "electrician",
@@ -547,7 +555,7 @@
         },
         {
           "en": "Every metre and a half on this tray.",
-          "ru": "Каждые полтора метра на этом tray.",
+          "ru": "Каждые полтора метра на этом кабельном лотке.",
           "role": "foreman"
         },
         {
@@ -580,7 +588,8 @@
       "title_ru": "Земля и порядок",
       "tags": [
         "safety",
-        "containment"
+        "containment",
+        "A2"
       ],
       "scene_ru": "Containment · заземление лотка и уборка трассы.",
       "your_role": "electrician",
@@ -592,7 +601,7 @@
         },
         {
           "en": "continuity",
-          "ru": "непрерывность (земли)"
+          "ru": "целостность цепи заземления"
         },
         {
           "en": "tidy up",
@@ -606,24 +615,24 @@
       "lines": [
         {
           "en": "Bond the tray to earth.",
-          "ru": "Свяжи tray с землёй.",
+          "ru": "Соедини кабельный лоток с заземлением.",
           "role": "foreman",
           "tip_ru": "earth bond = перемычка на заземление"
         },
         {
           "en": "Where do I land the bond?",
-          "ru": "Куда сажать перемычку?",
+          "ru": "Куда подключить перемычку заземления?",
           "role": "electrician",
           "practice": true
         },
         {
           "en": "On the steel and on the tray joint.",
-          "ru": "На сталь и на стык tray.",
+          "ru": "На сталь и на стык кабельного лотка.",
           "role": "foreman"
         },
         {
           "en": "Continuity looks good.",
-          "ru": "Непрерывность в порядке.",
+          "ru": "Целостность цепи заземления в порядке.",
           "role": "electrician",
           "practice": true
         },
@@ -636,11 +645,11 @@
       "say_today": [
         {
           "en": "Where do I land the bond?",
-          "ru": "Куда сажать перемычку?"
+          "ru": "Куда подключить перемычку заземления?"
         },
         {
           "en": "Continuity looks good.",
-          "ru": "Непрерывность в порядке."
+          "ru": "Целостность цепи заземления в порядке."
         }
       ]
     }

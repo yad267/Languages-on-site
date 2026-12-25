@@ -24,12 +24,12 @@ enum CEFRLevel: String, CaseIterable, Identifiable, Hashable, Codable {
 
     var blurbRU: String {
         switch self {
-        case .a1: return "Только A1 — без уровней выше"
-        case .a2: return "Только A2 — без B/C"
-        case .b1: return "Только B1 — без B2/C"
-        case .b2: return "Только B2 — без C"
-        case .c1: return "Только C1 — без C2"
-        case .c2: return "Только C2"
+        case .a1: return "Уроки уровня A1"
+        case .a2: return "Уроки уровня A2"
+        case .b1: return "Уроки уровня B1"
+        case .b2: return "Уроки уровня B2"
+        case .c1: return "Уроки уровня C1"
+        case .c2: return "Уроки уровня C2"
         }
     }
 }

@@ -20,9 +20,13 @@
         "onsite-construction-09",
         "onsite-construction-10",
         "onsite-construction-11",
-        "onsite-construction-12"
+        "onsite-construction-12",
+        "onsite-construction-b1-01",
+        "onsite-construction-b2-01",
+        "onsite-construction-c1-01",
+        "onsite-construction-c2-01"
       ],
-      "lesson_count": 13
+      "lesson_count": 17
     },
     {
       "id": "websites_cctv",
@@ -30,6 +34,7 @@
       "title_en": "Websites & CCTV",
       "track": "onsite",
       "lesson_ids": [
+        "onsite-websites_cctv-a1-01",
         "onsite-websites_cctv-01",
         "onsite-websites_cctv-02",
         "onsite-websites_cctv-03",
@@ -41,9 +46,13 @@
         "onsite-websites_cctv-09",
         "onsite-websites_cctv-10",
         "onsite-websites_cctv-11",
-        "onsite-websites_cctv-12"
+        "onsite-websites_cctv-12",
+        "onsite-websites_cctv-b1-01",
+        "onsite-websites_cctv-b2-01",
+        "onsite-websites_cctv-c1-01",
+        "onsite-websites_cctv-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 17
     },
     {
       "id": "induction",
@@ -62,9 +71,13 @@
         "onsite-induction-09",
         "onsite-induction-10",
         "onsite-induction-11",
-        "onsite-induction-12"
+        "onsite-induction-12",
+        "onsite-induction-b1-01",
+        "onsite-induction-b2-01",
+        "onsite-induction-c1-01",
+        "onsite-induction-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 16
     },
     {
       "id": "electrical",
@@ -72,6 +85,7 @@
       "title_en": "Electrical",
       "track": "onsite",
       "lesson_ids": [
+        "onsite-electrical-a1-01",
         "onsite-electrical-01",
         "onsite-electrical-02",
         "onsite-electrical-03",
@@ -83,9 +97,13 @@
         "onsite-electrical-09",
         "onsite-electrical-10",
         "onsite-electrical-11",
-        "onsite-electrical-12"
+        "onsite-electrical-12",
+        "onsite-electrical-b1-01",
+        "onsite-electrical-b2-01",
+        "onsite-electrical-c1-01",
+        "onsite-electrical-c2-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 17
     },
     {
       "id": "tools",
@@ -104,9 +122,14 @@
         "onsite-tools-09",
         "onsite-tools-10",
         "onsite-tools-11",
-        "onsite-tools-12"
+        "onsite-tools-12",
+        "onsite-tools-b1-01",
+        "onsite-tools-b2-01",
+        "onsite-tools-c1-01",
+        "onsite-tools-c2-01",
+        "onsite-tools-b1-mind-01"
       ],
-      "lesson_count": 12
+      "lesson_count": 17
     }
   ],
   "lessons": [
@@ -117,7 +140,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Утренний брифинг: план на день.",
       "your_role": "electrician",
@@ -132,7 +156,7 @@
         },
         {
           "en": "We start on the ground floor slab.",
-          "ru": "Начинаем с плиты на первом этаже.",
+          "ru": "Начинаем с плиты первого этажа.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -187,7 +211,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Подъём материалов — куда нести.",
       "your_role": "electrician",
@@ -216,7 +241,7 @@
         },
         {
           "en": "Use the hoist. Don't carry them up the stairs.",
-          "ru": "Используй подъёмник. Не тащи по лестнице.",
+          "ru": "Используй подъёмник. Не неси их вверх по лестнице.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -257,7 +282,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Опасная зона — нельзя заходить.",
       "your_role": "electrician",
@@ -271,10 +297,10 @@
           "practice": true
         },
         {
-          "en": "Yes. Live works behind that tape.",
-          "ru": "Да. За лентой — работы под напряжением.",
+          "en": "Yes. There is live electrical work behind that tape.",
+          "ru": "Да. За той лентой идут электромонтажные работы под напряжением.",
           "role": "foreman",
-          "tip_ru": null,
+          "tip_ru": "Live works — работы под напряжением.",
           "practice": false
         },
         {
@@ -286,7 +312,7 @@
         },
         {
           "en": "Only the authorised crew with permits.",
-          "ru": "Только допущенная бригада с нарядами.",
+          "ru": "Только допущенная бригада с нарядами-допусками.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -300,7 +326,7 @@
         },
         {
           "en": "Good. Keep clear until I call you.",
-          "ru": "Хорошо. Не заходи, пока не позову.",
+          "ru": "Хорошо. Держись в стороне, пока я тебя не позову.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -327,50 +353,51 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
-      "scene_ru": "Доступ к лотку — подмости.",
+      "scene_ru": "Доступ к кабельному лотку — лестница-платформа.",
       "your_role": "electrician",
       "partner_role": "foreman",
       "lines": [
         {
           "en": "I need access to that cable tray.",
-          "ru": "Мне нужен доступ к тому лотку.",
+          "ru": "Мне нужен доступ к тому кабельному лотку.",
           "role": "electrician",
-          "tip_ru": null,
+          "tip_ru": "Cable tray — кабельный лоток.",
           "practice": true
         },
         {
           "en": "Use the podium steps, not the wooden ladder.",
-          "ru": "Бери подмости, не деревянную лестницу.",
+          "ru": "Пользуйся лестницей-платформой, а не деревянной лестницей.",
           "role": "foreman",
-          "tip_ru": null,
+          "tip_ru": "Podium steps — передвижная лестница-платформа с ограждением.",
           "practice": false
         },
         {
           "en": "Are the wheels locked?",
-          "ru": "Колёса зафиксированы?",
+          "ru": "Колёса заблокированы?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Check the brakes before you climb.",
-          "ru": "Проверь тормоза перед подъёмом.",
+          "ru": "Проверь тормоза, прежде чем подниматься.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Brakes are on. Climbing now.",
-          "ru": "Тормоза включены. Поднимаюсь.",
+          "ru": "Тормоза поставлены. Поднимаюсь.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
-          "en": "Someone foot the base if it wobbles.",
-          "ru": "Если шатается — пусть кто-то придержит основание.",
+          "en": "If it wobbles, someone should hold the base.",
+          "ru": "Если шатается, пусть кто-нибудь держит основание.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -379,11 +406,11 @@
       "say_today": [
         {
           "en": "I need access to that cable tray.",
-          "ru": "Мне нужен доступ к тому лотку."
+          "ru": "Мне нужен доступ к тому кабельному лотку."
         },
         {
           "en": "Are the wheels locked?",
-          "ru": "Колёса зафиксированы?"
+          "ru": "Колёса заблокированы?"
         }
       ],
       "created_by": "pack_section",
@@ -397,22 +424,23 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
-      "scene_ru": "Поставка короба опаздывает.",
+      "scene_ru": "Поставка кабельного короба опаздывает.",
       "your_role": "electrician",
       "partner_role": "foreman",
       "lines": [
         {
           "en": "The trunking delivery is late.",
-          "ru": "Поставка короба опаздывает.",
+          "ru": "Поставка кабельного короба опаздывает.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "How late?",
-          "ru": "Насколько?",
+          "ru": "Насколько опаздывает?",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -426,7 +454,7 @@
         },
         {
           "en": "Call the supplier and get a firm time.",
-          "ru": "Позвони поставщику и возьми точное время.",
+          "ru": "Позвони поставщику и уточни точное время.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -440,7 +468,7 @@
         },
         {
           "en": "Yes — pull cable on level two meanwhile.",
-          "ru": "Да — пока тяни кабель на втором уровне.",
+          "ru": "Да — пока протягивай кабель на втором уровне.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -449,7 +477,7 @@
       "say_today": [
         {
           "en": "The trunking delivery is late.",
-          "ru": "Поставка короба опаздывает."
+          "ru": "Поставка кабельного короба опаздывает."
         },
         {
           "en": "Should I switch to another task?",
@@ -467,7 +495,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ветер на крыше — стоп работы.",
       "your_role": "electrician",
@@ -496,21 +525,21 @@
         },
         {
           "en": "Stop roof work. Tie down loose sheets.",
-          "ru": "Стоп работы на крыше. Закрепите свободные листы.",
+          "ru": "Останови работы на крыше. Закрепите незакреплённые листы.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "We'll move inside to the plant room.",
-          "ru": "Перейдём внутрь в венткамеру.",
+          "ru": "Перейдём внутрь, в техническое помещение.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Good call. Report when you're clear.",
-          "ru": "Правильно. Сообщи, когда освободитесь.",
+          "ru": "Правильно. Сообщи, когда закончите и уйдёте из зоны.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -537,7 +566,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Разметка перед сверлением.",
       "your_role": "electrician",
@@ -545,7 +575,7 @@
       "lines": [
         {
           "en": "Can you check my marks before I drill?",
-          "ru": "Проверишь разметку перед сверлением?",
+          "ru": "Можешь проверить мою разметку, прежде чем я начну сверлить?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -566,21 +596,21 @@
         },
         {
           "en": "Looks right. Scan for cables first.",
-          "ru": "Похоже верно. Сначала просканируй на кабели.",
+          "ru": "Похоже верно. Сначала просканируй на скрытые кабели.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Scanner is clear. Drilling now.",
-          "ru": "Сканер чистый. Сверлю.",
+          "ru": "Сканер ничего не обнаружил. Сверлю.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Use dust extraction.",
-          "ru": "Включи пылеудаление.",
+          "ru": "Используй пылеудаление.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -593,7 +623,7 @@
         },
         {
           "en": "Scanner is clear.",
-          "ru": "Сканер чистый."
+          "ru": "Сканер ничего не обнаружил."
         }
       ],
       "created_by": "pack_section",
@@ -607,7 +637,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сантехники в том же стояке.",
       "your_role": "electrician",
@@ -622,7 +653,7 @@
         },
         {
           "en": "Talk to their lead before you pull.",
-          "ru": "Поговори с их бригадиром до протяжки.",
+          "ru": "Поговори с их старшим, прежде чем протягивать кабель.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -636,7 +667,7 @@
         },
         {
           "en": "Then wait. Don't fight for space.",
-          "ru": "Тогда подожди. Не спорьте за место.",
+          "ru": "Тогда подожди. Не боритесь за место.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -650,7 +681,7 @@
         },
         {
           "en": "Perfect. Keep the doorway clear.",
-          "ru": "Отлично. Не загромождай проход.",
+          "ru": "Отлично. Держи дверной проём свободным.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -677,7 +708,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец смены — уборка и передача.",
       "your_role": "electrician",
@@ -692,28 +724,28 @@
         },
         {
           "en": "Sweep the area and lock the container.",
-          "ru": "Подмети зону и закрой контейнер.",
+          "ru": "Подмети зону и закрой контейнер на замок.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Tools are back on the board.",
-          "ru": "Инструмент на месте на стенде.",
+          "ru": "Инструмент снова на стенде.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Sign the handover sheet for night shift.",
-          "ru": "Подпиши передачу ночной смене.",
+          "ru": "Подпиши лист передачи ночной смене.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Done. Anything left open?",
-          "ru": "Готово. Что-то осталось открытым?",
+          "ru": "Готово. Что-нибудь осталось незакрытым?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -729,11 +761,11 @@
       "say_today": [
         {
           "en": "Tools are back on the board.",
-          "ru": "Инструмент на месте."
+          "ru": "Инструмент снова на стенде."
         },
         {
           "en": "Anything left open?",
-          "ru": "Что-то осталось открытым?"
+          "ru": "Что-нибудь осталось незакрытым?"
         }
       ],
       "created_by": "pack_section",
@@ -747,7 +779,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Порез — аптечка и акт.",
       "your_role": "electrician",
@@ -783,7 +816,7 @@
         },
         {
           "en": "Should I fill an incident form?",
-          "ru": "Заполнять акт об инциденте?",
+          "ru": "Мне заполнить форму об инциденте?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -803,7 +836,7 @@
         },
         {
           "en": "Should I fill an incident form?",
-          "ru": "Заполнять акт?"
+          "ru": "Мне заполнить форму об инциденте?"
         }
       ],
       "created_by": "pack_section",
@@ -817,7 +850,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Клиент на площадке — коротко.",
       "your_role": "electrician",
@@ -853,7 +887,7 @@
         },
         {
           "en": "Understood. I'll walk them to the safe path.",
-          "ru": "Понял. Проведу их безопасным путём.",
+          "ru": "Понял. Проведу их по безопасному маршруту.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -873,7 +907,7 @@
         },
         {
           "en": "I'll walk them to the safe path.",
-          "ru": "Проведу безопасным путём."
+          "ru": "Проведу их по безопасному маршруту."
         }
       ],
       "created_by": "pack_section",
@@ -887,7 +921,8 @@
       "tags": [
         "onsite",
         "construction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ночной тихий режим у жилья.",
       "your_role": "electrician",
@@ -902,7 +937,7 @@
         },
         {
           "en": "No angle grinders after ten then.",
-          "ru": "После десяти без болгарок.",
+          "ru": "Тогда после десяти без угловых шлифмашин.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -916,7 +951,7 @@
         },
         {
           "en": "Only low noise tasks indoors.",
-          "ru": "Только тихие задачи внутри.",
+          "ru": "Внутри только малошумные работы.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -930,7 +965,7 @@
         },
         {
           "en": "Yes. Keep voices down near the street.",
-          "ru": "Да. Говорите тише у улицы.",
+          "ru": "Да. У улицы говорите тише.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -939,7 +974,7 @@
       "say_today": [
         {
           "en": "No angle grinders after ten.",
-          "ru": "После десяти без болгарок."
+          "ru": "После десяти без угловых шлифмашин."
         },
         {
           "en": "We'll switch to labeling.",
@@ -957,7 +992,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Обход с заказчиком — точки камер.",
       "your_role": "electrician",
@@ -972,14 +1008,14 @@
         },
         {
           "en": "Above the door, covering the path in.",
-          "ru": "Над дверью, чтобы видеть входной путь.",
+          "ru": "Над дверью, чтобы видеть вход.",
           "role": "client",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Do you need face detail or just movement?",
-          "ru": "Нужны лица или только движение?",
+          "ru": "Нужна детализация лиц или только движение?",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1027,7 +1063,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Питание камеры — PoE.",
       "your_role": "electrician",
@@ -1042,7 +1079,7 @@
         },
         {
           "en": "Yes, from the switch in the office.",
-          "ru": "Да, от свитча в офисе.",
+          "ru": "Да, от коммутатора в офисе.",
           "role": "client",
           "tip_ru": null,
           "practice": false
@@ -1097,7 +1134,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Витая пара без заломов.",
       "your_role": "electrician",
@@ -1105,7 +1143,7 @@
       "lines": [
         {
           "en": "Can I share the same tray as power?",
-          "ru": "Можно в один лоток с силой?",
+          "ru": "Можно в один кабельный лоток с силовыми кабелями?",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1119,21 +1157,21 @@
         },
         {
           "en": "There's a spare data tray above.",
-          "ru": "Сверху есть свободный лоток для данных.",
+          "ru": "Сверху есть свободный кабельный лоток для данных.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Use that. Leave a service loop.",
-          "ru": "Используй его. Оставь технологический запас.",
+          "ru": "Используй его. Оставь сервисную петлю.",
           "role": "client",
           "tip_ru": null,
           "practice": false
         },
         {
-          "en": "Loop at both ends, labelled.",
-          "ru": "Петля с обоих концов, с маркировкой.",
+          "en": "Leave a loop at both ends, and label it.",
+          "ru": "Оставь петлю с обоих концов и промаркируй её.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1149,11 +1187,11 @@
       "say_today": [
         {
           "en": "Can I share the same tray as power?",
-          "ru": "Можно в один лоток с силой?"
+          "ru": "Можно в один кабельный лоток с силовыми кабелями?"
         },
         {
           "en": "Leave a service loop.",
-          "ru": "Оставь технологический запас."
+          "ru": "Оставь сервисную петлю."
         }
       ],
       "created_by": "pack_section",
@@ -1167,7 +1205,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "NVR — пароль и удалёнка.",
       "your_role": "electrician",
@@ -1218,8 +1257,8 @@
       ],
       "say_today": [
         {
-          "en": "Need the admin password.",
-          "ru": "Нужен пароль админа."
+          "en": "I need the admin password.",
+          "ru": "Мне нужен пароль администратора."
         },
         {
           "en": "I'll create two user accounts.",
@@ -1237,7 +1276,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Камера смотрит в стену.",
       "your_role": "electrician",
@@ -1259,14 +1299,14 @@
         },
         {
           "en": "Yes. Watch the live view and guide me.",
-          "ru": "Да. Смотри лайв и направляй.",
+          "ru": "Да. Смотри живое изображение и направляй меня.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Left a bit… stop. Tilt down.",
-          "ru": "Чуть влево… стоп. Ниже.",
+          "ru": "Чуть влево… стоп. Наклони вниз.",
           "role": "client",
           "tip_ru": null,
           "practice": false
@@ -1307,7 +1347,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ночная засветка.",
       "your_role": "electrician",
@@ -1315,7 +1356,7 @@
       "lines": [
         {
           "en": "At night the image is washed out.",
-          "ru": "Ночью картинка засвечена.",
+          "ru": "Ночью изображение выбелено.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1359,7 +1400,7 @@
       "say_today": [
         {
           "en": "The image is washed out.",
-          "ru": "Картинка засвечена."
+          "ru": "Изображение выбелено."
         },
         {
           "en": "Faces are readable now.",
@@ -1377,7 +1418,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Запись остановилась.",
       "your_role": "electrician",
@@ -1447,7 +1489,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Приложение не находит NVR.",
       "your_role": "electrician",
@@ -1483,7 +1526,7 @@
         },
         {
           "en": "It connected. Live view works.",
-          "ru": "Подключилось. Лайв работает.",
+          "ru": "Подключилось. Живое изображение работает.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1503,7 +1546,7 @@
         },
         {
           "en": "Live view works.",
-          "ru": "Лайв работает."
+          "ru": "Живое изображение работает."
         }
       ],
       "created_by": "pack_section",
@@ -1517,7 +1560,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Кабель перерезали.",
       "your_role": "electrician",
@@ -1532,7 +1576,7 @@
         },
         {
           "en": "Can you splice it or pull a new run?",
-          "ru": "Сваришь или новую линию потянешь?",
+          "ru": "Срастишь кабель или протянешь новую линию?",
           "role": "client",
           "tip_ru": null,
           "practice": false
@@ -1553,7 +1597,7 @@
         },
         {
           "en": "I'll use the spare conduit path.",
-          "ru": "Пойду запасным путём в трубе.",
+          "ru": "Использую запасной путь в кабельной трубе.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1573,7 +1617,7 @@
         },
         {
           "en": "I'll use the spare conduit path.",
-          "ru": "Пойду запасным путём."
+          "ru": "Использую запасной путь в кабельной трубе."
         }
       ],
       "created_by": "pack_section",
@@ -1587,7 +1631,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Передача объекта.",
       "your_role": "electrician",
@@ -1609,7 +1654,7 @@
         },
         {
           "en": "IP list, passwords, cable plan, and app guide.",
-          "ru": "IP, пароли, план кабелей и гайд по приложению.",
+          "ru": "Список IP-адресов, пароли, план кабелей и инструкция к приложению.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1623,7 +1668,7 @@
         },
         {
           "en": "Done. Old defaults are disabled.",
-          "ru": "Готово. Старые пароли отключены.",
+          "ru": "Готово. Старые заводские пароли отключены.",
           "role": "technician",
           "tip_ru": null,
           "practice": true
@@ -1643,7 +1688,7 @@
         },
         {
           "en": "Old defaults are disabled.",
-          "ru": "Старые пароли отключены."
+          "ru": "Старые заводские пароли отключены."
         }
       ],
       "created_by": "pack_section",
@@ -1657,7 +1702,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ложные тревоги по движению.",
       "your_role": "electrician",
@@ -1727,7 +1773,8 @@
       "tags": [
         "onsite",
         "websites_cctv",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Ещё одна камера на склад.",
       "your_role": "electrician",
@@ -1762,7 +1809,7 @@
           "practice": false
         },
         {
-          "en": "Licensed and recording.",
+          "en": "It is licensed and recording.",
           "ru": "Лицензия есть, запись идёт.",
           "role": "technician",
           "tip_ru": null,
@@ -1797,7 +1844,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Регистрация на induction.",
       "your_role": "electrician",
@@ -1805,14 +1853,14 @@
       "lines": [
         {
           "en": "Hi, I'm here for the site induction.",
-          "ru": "Здравствуйте, я на induction.",
+          "ru": "Здравствуйте, я пришёл на вводный инструктаж на объекте.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Have you got your Safe Pass with you?",
-          "ru": "Safe Pass с собой?",
+          "ru": "У тебя Safe Pass с собой?",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -1849,7 +1897,7 @@
       "say_today": [
         {
           "en": "I'm here for the site induction.",
-          "ru": "Я на induction."
+          "ru": "Я пришёл на вводный инструктаж на объекте."
         },
         {
           "en": "Sign in and take a seat.",
@@ -1867,7 +1915,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "PPE — что надеть.",
       "your_role": "electrician",
@@ -1875,14 +1924,14 @@
       "lines": [
         {
           "en": "What PPE do I need on this site?",
-          "ru": "Какие СИЗ нужны на этом объекте?",
+          "ru": "Какие средства индивидуальной защиты нужны на этом объекте?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Hard hat, hi‑vis, safety boots, and glasses.",
-          "ru": "Каска, жилет, ботинки и очки.",
+          "ru": "Каска, сигнальный жилет, защитные ботинки и защитные очки.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -1896,14 +1945,14 @@
         },
         {
           "en": "For cutting and handling materials, yes.",
-          "ru": "При резке и переноске — да.",
+          "ru": "При резке и работе с материалами — да.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "I need a larger hi‑vis.",
-          "ru": "Мне нужен жилет побольше.",
+          "ru": "Мне нужен сигнальный жилет побольше.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -1919,11 +1968,11 @@
       "say_today": [
         {
           "en": "What PPE do I need?",
-          "ru": "Какие СИЗ нужны?"
+          "ru": "Какие средства индивидуальной защиты нужны?"
         },
         {
           "en": "I need a larger hi‑vis.",
-          "ru": "Нужен жилет побольше."
+          "ru": "Нужен сигнальный жилет побольше."
         }
       ],
       "created_by": "pack_section",
@@ -1937,7 +1986,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Аварийные выходы.",
       "your_role": "electrician",
@@ -1952,7 +2002,7 @@
         },
         {
           "en": "Follow the green signs to the yard.",
-          "ru": "По зелёным указателям во двор.",
+          "ru": "Идите по зелёным указателям во двор.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -1966,7 +2016,7 @@
         },
         {
           "en": "Assembly point B by the gate.",
-          "ru": "Точка B у ворот.",
+          "ru": "Точка сбора B у ворот.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -1979,8 +2029,8 @@
           "practice": true
         },
         {
-          "en": "Your supervisor with your name checked off.",
-          "ru": "Своему супервайзеру — вас отметили в списке.",
+          "en": "Report to your supervisor after your name is checked off.",
+          "ru": "Своему руководителю — после того как вас отметили в списке.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2007,7 +2057,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Разрешения на работы.",
       "your_role": "electrician",
@@ -2022,7 +2073,7 @@
         },
         {
           "en": "Yes. No grinding without a permit.",
-          "ru": "Да. Без наряда не резать.",
+          "ru": "Да. Без наряда не шлифовать.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2036,7 +2087,7 @@
         },
         {
           "en": "The area owner and the fire watcher.",
-          "ru": "Хозяин зоны и наблюдающий за огнём.",
+          "ru": "Ответственный за зону и пожарный наблюдатель.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2049,8 +2100,8 @@
           "practice": true
         },
         {
-          "en": "Keep a extinguisher within reach.",
-          "ru": "Держи огнетушитель рядом.",
+          "en": "Keep an extinguisher within reach.",
+          "ru": "Держи огнетушитель в пределах досягаемости.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2077,7 +2128,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изоляция / LOTO.",
       "your_role": "electrician",
@@ -2106,14 +2158,14 @@
         },
         {
           "en": "Prove dead before you touch anything.",
-          "ru": "Проверь отсутствие напряжения до касания.",
+          "ru": "Проверь отсутствие напряжения, прежде чем что-либо трогать.",
           "role": "supervisor",
           "tip_ru": "prove dead",
           "practice": false
         },
         {
           "en": "Tester shows zero. Safe to proceed?",
-          "ru": "Тестер ноль. Можно продолжать?",
+          "ru": "Тестер показывает ноль. Можно продолжать?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2133,7 +2185,7 @@
         },
         {
           "en": "Prove dead before you touch anything.",
-          "ru": "Проверь отсутствие напряжения."
+          "ru": "Проверь отсутствие напряжения, прежде чем что-либо трогать."
         }
       ],
       "created_by": "pack_section",
@@ -2147,7 +2199,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сообщить об опасности.",
       "your_role": "electrician",
@@ -2155,14 +2208,14 @@
       "lines": [
         {
           "en": "I saw an uncovered hole near the stairs.",
-          "ru": "Увидел открытый проём у лестницы.",
+          "ru": "Я увидел незакрытое отверстие у лестницы.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Did you barricade it?",
-          "ru": "Огородил?",
+          "ru": "Ты его оградил?",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2176,7 +2229,7 @@
         },
         {
           "en": "Good. We'll get a proper cover on it.",
-          "ru": "Хорошо. Поставим нормальное перекрытие.",
+          "ru": "Хорошо. Поставим на него нормальную крышку.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2199,7 +2252,7 @@
       "say_today": [
         {
           "en": "I saw an uncovered hole.",
-          "ru": "Увидел открытый проём."
+          "ru": "Я увидел незакрытое отверстие."
         },
         {
           "en": "Should I write it in the hazard book?",
@@ -2217,7 +2270,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Работа на высоте.",
       "your_role": "electrician",
@@ -2225,42 +2279,42 @@
       "lines": [
         {
           "en": "Can I use a ladder for that light?",
-          "ru": "Можно лестницу для того светильника?",
+          "ru": "Можно воспользоваться лестницей для того светильника?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Only if it's tied and footed.",
-          "ru": "Только если закреплена и придержана.",
+          "ru": "Только если лестница привязана и основание придержано.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "The podium is free — better?",
-          "ru": "Подмости свободны — лучше?",
+          "ru": "Лестница-платформа свободна — так лучше?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Yes. Use the podium.",
-          "ru": "Да. Бери подмости.",
+          "ru": "Да. Пользуйся лестницей-платформой.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Harness needed above two metres?",
-          "ru": "Страховка нужна выше двух метров?",
+          "ru": "Страховочная привязь нужна выше двух метров?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Follow the site method statement.",
-          "ru": "Смотри метод-стейтмент объекта.",
+          "ru": "Соблюдай описание метода работ объекта.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2273,7 +2327,7 @@
         },
         {
           "en": "Use the podium.",
-          "ru": "Бери подмости."
+          "ru": "Пользуйся лестницей-платформой."
         }
       ],
       "created_by": "pack_section",
@@ -2287,7 +2341,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Химия / SDS.",
       "your_role": "electrician",
@@ -2301,7 +2356,7 @@
           "practice": true
         },
         {
-          "en": "Folder on the wall in the store.",
+          "en": "The folder is on the wall in the store.",
           "ru": "Папка на стене на складе.",
           "role": "supervisor",
           "tip_ru": null,
@@ -2309,7 +2364,7 @@
         },
         {
           "en": "This solvent needs gloves and goggles.",
-          "ru": "Для этого растворителя нужны перчатки и очки.",
+          "ru": "Для этого растворителя нужны перчатки и защитные очки.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2323,7 +2378,7 @@
         },
         {
           "en": "Where do I dispose of the rags?",
-          "ru": "Куда девать ветошь?",
+          "ru": "Куда утилизировать ветошь?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2343,7 +2398,7 @@
         },
         {
           "en": "Where do I dispose of the rags?",
-          "ru": "Куда девать ветошь?"
+          "ru": "Куда утилизировать ветошь?"
         }
       ],
       "created_by": "pack_section",
@@ -2357,7 +2412,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Первая помощь.",
       "your_role": "electrician",
@@ -2365,7 +2421,7 @@
       "lines": [
         {
           "en": "Who is the first aider today?",
-          "ru": "Кто сегодня оказывающий первую помощь?",
+          "ru": "Кто сегодня дежурный по первой помощи?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2393,14 +2449,14 @@
         },
         {
           "en": "If someone collapses, what do I do first?",
-          "ru": "Если кто-то упал — что первым делом?",
+          "ru": "Если кто-то потеряет сознание, что делать первым?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Make safe, call first aid, then site manager.",
-          "ru": "Обезопась, вызови первую помощь, потом менеджера.",
+          "ru": "Обеспечь безопасность места, вызови первую помощь, потом менеджера объекта.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2409,7 +2465,7 @@
       "say_today": [
         {
           "en": "Who is the first aider today?",
-          "ru": "Кто сегодня first aider?"
+          "ru": "Кто сегодня дежурный по первой помощи?"
         },
         {
           "en": "Where is the first aid kit?",
@@ -2427,7 +2483,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Транспорт на площадке.",
       "your_role": "electrician",
@@ -2435,28 +2492,28 @@
       "lines": [
         {
           "en": "Where can delivery vans park?",
-          "ru": "Где могут парковаться доставки?",
+          "ru": "Где парковать фургоны доставки?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Only in the marked bay by the compound.",
-          "ru": "Только в размеченной зоне у компаунда.",
+          "ru": "Только на размеченном месте у ограждённой зоны объекта.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Is reversing without a banksman allowed?",
-          "ru": "Сдача назад без сигнальщика можно?",
+          "ru": "Можно сдавать назад без сигнальщика?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "No. Always use a banksman.",
-          "ru": "Нет. Всегда со сигнальщиком.",
+          "ru": "Нет. Всегда работай с сигнальщиком.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2470,7 +2527,7 @@
         },
         {
           "en": "Good. Keep pedestrians clear.",
-          "ru": "Хорошо. Пешеходов не подпускай.",
+          "ru": "Хорошо. Не подпускай пешеходов.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2479,11 +2536,11 @@
       "say_today": [
         {
           "en": "Where can delivery vans park?",
-          "ru": "Где парковать доставки?"
+          "ru": "Где парковать фургоны доставки?"
         },
         {
           "en": "Always use a banksman.",
-          "ru": "Всегда со сигнальщиком."
+          "ru": "Всегда работай с сигнальщиком."
         }
       ],
       "created_by": "pack_section",
@@ -2497,7 +2554,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Электричество — чужие щиты.",
       "your_role": "electrician",
@@ -2505,14 +2563,14 @@
       "lines": [
         {
           "en": "Can I open this distribution board?",
-          "ru": "Можно открыть этот щит?",
+          "ru": "Можно открыть этот распределительный щит?",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Only if you're competent and authorised.",
-          "ru": "Только если компетентен и допущен.",
+          "ru": "Только если ты компетентен и допущен.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2526,14 +2584,14 @@
         },
         {
           "en": "Don't touch live parts meanwhile.",
-          "ru": "Пока не трогай токоведущие части.",
+          "ru": "Пока не трогай части под напряжением.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "I'll stay clear and watch the area.",
-          "ru": "Отойду и прослежу зону.",
+          "ru": "Буду держаться в стороне и следить за зоной.",
           "role": "new_starter",
           "tip_ru": null,
           "practice": true
@@ -2549,11 +2607,11 @@
       "say_today": [
         {
           "en": "Can I open this distribution board?",
-          "ru": "Можно открыть этот щит?"
+          "ru": "Можно открыть этот распределительный щит?"
         },
         {
           "en": "Don't touch live parts.",
-          "ru": "Не трогай токоведущие части."
+          "ru": "Не трогай части под напряжением."
         }
       ],
       "created_by": "pack_section",
@@ -2567,7 +2625,8 @@
       "tags": [
         "onsite",
         "induction",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец induction — вопросы.",
       "your_role": "electrician",
@@ -2589,7 +2648,7 @@
         },
         {
           "en": "Stop work and call me on channel one.",
-          "ru": "Стоп работа и звони мне на канал один.",
+          "ru": "Останови работу и позвони мне на канал один.",
           "role": "supervisor",
           "tip_ru": null,
           "practice": false
@@ -2637,7 +2696,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Изоляция фидера перед работой.",
       "your_role": "electrician",
@@ -2659,14 +2719,14 @@
         },
         {
           "en": "I'll lock it off and prove dead.",
-          "ru": "Отключу, повешу замок и проверю отсутствие.",
+          "ru": "Заблокирую его замком и проверю отсутствие напряжения.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Tag it with your name and time.",
-          "ru": "Бирка с именем и временем.",
+          "ru": "Повесь бирку с именем и временем.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2680,7 +2740,7 @@
         },
         {
           "en": "Keep one person as a standby.",
-          "ru": "Оставь одного наблюдающим.",
+          "ru": "Оставь одного человека наблюдающим.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2693,7 +2753,7 @@
         },
         {
           "en": "I'll lock it off and prove dead.",
-          "ru": "Отключу и проверю отсутствие."
+          "ru": "Заблокирую его замком и проверю отсутствие напряжения."
         }
       ],
       "created_by": "pack_section",
@@ -2707,7 +2767,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Кабель не тот сечением.",
       "your_role": "electrician",
@@ -2715,7 +2776,7 @@
       "lines": [
         {
           "en": "This run is 2.5 but the schedule says 4.",
-          "ru": "Тут 2.5, а по спецификации 4.",
+          "ru": "Здесь сечение 2.5, а в кабельной спецификации указано 4.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -2750,7 +2811,7 @@
         },
         {
           "en": "Good. Update the as‑built after.",
-          "ru": "Хорошо. Потом обнови as‑built.",
+          "ru": "Хорошо. Потом обнови исполнительный чертёж.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2759,7 +2820,7 @@
       "say_today": [
         {
           "en": "Schedule says 4.",
-          "ru": "По спецификации 4."
+          "ru": "В кабельной спецификации указано 4."
         },
         {
           "en": "I'll label both ends.",
@@ -2777,7 +2838,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Розетка не работает — диагностика.",
       "your_role": "electrician",
@@ -2806,14 +2868,14 @@
         },
         {
           "en": "Find the fault before you reset.",
-          "ru": "Найди неисправность до включения.",
+          "ru": "Найди неисправность, прежде чем снова включать.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "There's a nicked cable in the skirting.",
-          "ru": "В плинтусе повреждённый кабель.",
+          "ru": "В плинтусе кабель с надрезом.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -2847,15 +2909,16 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Подключение светильников.",
       "your_role": "electrician",
       "partner_role": "foreman",
       "lines": [
         {
-          "en": "Are these fittings LED drivers included?",
-          "ru": "В этих светильниках драйверы в комплекте?",
+          "en": "Are LED drivers included with these fittings?",
+          "ru": "В комплекте с этими светильниками есть светодиодные драйверы?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -2876,21 +2939,21 @@
         },
         {
           "en": "Yes. Earth to the metal body.",
-          "ru": "Да. Землю на металлический корпус.",
+          "ru": "Да. Заземление — на металлический корпус.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "First six are up. Testing next.",
-          "ru": "Первые шесть висят. Дальше тест.",
+          "ru": "Первые шесть установлены. Дальше проверка.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Megger the circuit before energising.",
-          "ru": "Прозвони мегером до подачи.",
+          "ru": "Проверь цепь мегаомметром, прежде чем подавать напряжение.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2903,7 +2966,7 @@
         },
         {
           "en": "Megger before energising.",
-          "ru": "Мегер до подачи."
+          "ru": "Мегаомметр — до подачи напряжения."
         }
       ],
       "created_by": "pack_section",
@@ -2917,7 +2980,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Щит — маркировка.",
       "your_role": "electrician",
@@ -2932,7 +2996,7 @@
         },
         {
           "en": "Trace and label before energising the floor.",
-          "ru": "Проследи и подпиши до включения этажа.",
+          "ru": "Проследи цепи и подпиши их, прежде чем подавать напряжение на этаж.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -2945,15 +3009,15 @@
           "practice": true
         },
         {
-          "en": "Temporary OK, permanent tomorrow.",
-          "ru": "Временные ок, постоянные завтра.",
+          "en": "Temporary tags are fine. Permanent labels tomorrow.",
+          "ru": "Временные бирки можно. Постоянные подписи — завтра.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "I'll photo the schedule for the pack.",
-          "ru": "Сфоткаю схему для пакета.",
+          "ru": "Сфотографирую схему щита для пакета.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -2987,7 +3051,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Генератор на время отключения.",
       "your_role": "electrician",
@@ -3023,7 +3088,7 @@
         },
         {
           "en": "Keep essential circuits only.",
-          "ru": "Только важные цепи.",
+          "ru": "Оставь только ответственные цепи.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3057,7 +3122,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Трасса в штробе — глубина.",
       "your_role": "electrician",
@@ -3072,7 +3138,7 @@
         },
         {
           "en": "Deep enough for the conduit plus cover.",
-          "ru": "Чтобы труба и слой закрытия влезли.",
+          "ru": "Достаточно глубоко, чтобы поместились кабельная труба и защитный слой.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3086,7 +3152,7 @@
         },
         {
           "en": "Plastic in walls, metal where exposed.",
-          "ru": "Пластик в стенах, металл где открыто.",
+          "ru": "Пластик в стенах, металл там, где трасса открыта.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3127,7 +3193,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Тест УЗО.",
       "your_role": "electrician",
@@ -3142,7 +3209,7 @@
         },
         {
           "en": "I'll use the tester and log the times.",
-          "ru": "Тестером замерю и запишу времена.",
+          "ru": "Замерю тестером и запишу время срабатывания.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3169,8 +3236,8 @@
           "practice": false
         },
         {
-          "en": "Retest passed. Logged.",
-          "ru": "Повторный тест ок. Записал.",
+          "en": "The retest passed. I logged it.",
+          "ru": "Повторная проверка пройдена. Я это записал.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3197,7 +3264,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Клиент просит доп. розетки.",
       "your_role": "electrician",
@@ -3219,21 +3287,21 @@
         },
         {
           "en": "Yes, load is low. I can spur carefully.",
-          "ru": "Да, нагрузка низкая. Аккуратно сделаю отвод.",
+          "ru": "Да, нагрузка низкая. Аккуратно сделаю ответвление.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Get a variation number first.",
-          "ru": "Сначала возьми номер вариации.",
+          "ru": "Сначала получи номер изменения работ.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Variation approved. Starting after lunch.",
-          "ru": "Вариация одобрена. Начну после обеда.",
+          "ru": "Изменение работ одобрено. Начну после обеда.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3253,7 +3321,7 @@
         },
         {
           "en": "Get a variation number first.",
-          "ru": "Сначала номер вариации."
+          "ru": "Сначала получи номер изменения работ."
         }
       ],
       "created_by": "pack_section",
@@ -3267,7 +3335,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Короткое замыкание при включении.",
       "your_role": "electrician",
@@ -3289,14 +3358,14 @@
         },
         {
           "en": "Found a screw through the cable.",
-          "ru": "Нашёл саморез сквозь кабель.",
+          "ru": "Нашёл саморез, прошедший сквозь кабель.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Repair the cable and inspect neighbours.",
-          "ru": "Почини кабель и проверь соседние.",
+          "ru": "Почини кабель и осмотри соседние.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3310,7 +3379,7 @@
         },
         {
           "en": "Energise with me watching.",
-          "ru": "Включай, я смотрю.",
+          "ru": "Подавай напряжение, я смотрю.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3337,7 +3406,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Уличное освещение.",
       "your_role": "electrician",
@@ -3352,7 +3422,7 @@
         },
         {
           "en": "Bypass it temporarily for tonight?",
-          "ru": "На сегодня временно обойти?",
+          "ru": "Временно обойти его на сегодня?",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3407,7 +3477,8 @@
       "tags": [
         "onsite",
         "electrical",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сдача электрики — документы.",
       "your_role": "electrician",
@@ -3422,14 +3493,14 @@
         },
         {
           "en": "IR tests and RCD times are in the folder.",
-          "ru": "IR и времена УЗО в папке.",
+          "ru": "Замеры сопротивления изоляции и время срабатывания УЗО лежат в папке.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Any open snags?",
-          "ru": "Открытые замечания?",
+          "ru": "Есть открытые недоделки?",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3450,7 +3521,7 @@
         },
         {
           "en": "Done. Ready to sign off.",
-          "ru": "Готово. Можно подписывать.",
+          "ru": "Готово. Можно принимать работу.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3463,7 +3534,7 @@
         },
         {
           "en": "Ready to sign off.",
-          "ru": "Можно подписывать."
+          "ru": "Можно принимать работу."
         }
       ],
       "created_by": "pack_section",
@@ -3477,7 +3548,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Нет нужного бита.",
       "your_role": "electrician",
@@ -3520,7 +3592,7 @@
         },
         {
           "en": "Don't strip the heads.",
-          "ru": "Не сорви шлицы.",
+          "ru": "Не сорви головки винтов.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3547,7 +3619,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Лазерный уровень сел.",
       "your_role": "electrician",
@@ -3569,7 +3642,7 @@
         },
         {
           "en": "Can I use a spirit level meanwhile?",
-          "ru": "Пока обычный уровень можно?",
+          "ru": "Пока можно пользоваться пузырьковым уровнем?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3617,7 +3690,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Дрель греется.",
       "your_role": "electrician",
@@ -3660,7 +3734,7 @@
         },
         {
           "en": "Use extraction next time.",
-          "ru": "В следующий раз с отсосом.",
+          "ru": "В следующий раз используй пылеудаление.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3687,7 +3761,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Мультиметр чужой — не брать.",
       "your_role": "electrician",
@@ -3723,7 +3798,7 @@
         },
         {
           "en": "Got the spare. Tagged against my name.",
-          "ru": "Взял запасной. Записал на себя.",
+          "ru": "Взял запасной. Он записан на моё имя.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3757,7 +3832,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Стремянка повреждена.",
       "your_role": "electrician",
@@ -3772,14 +3848,14 @@
         },
         {
           "en": "Red tag it. Do not use.",
-          "ru": "Красную бирку. Не использовать.",
+          "ru": "Повесь красную бирку. Не использовать.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Where do condemned tools go?",
-          "ru": "Куда бракованный инструмент?",
+          "ru": "Куда отправляют инструмент, запрещённый к использованию?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3827,7 +3903,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Нужен кабельный нож / стриппер.",
       "your_role": "electrician",
@@ -3835,7 +3912,7 @@
       "lines": [
         {
           "en": "My cable stripper is missing.",
-          "ru": "Пропал мой стриппер.",
+          "ru": "Пропал мой стриппер для кабеля.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3849,14 +3926,14 @@
         },
         {
           "en": "Found it without a handle grip.",
-          "ru": "Нашёл без накладки на ручке.",
+          "ru": "Нашёл его без накладки на рукоятке.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
-          "en": "Still usable? Or replace?",
-          "ru": "Ещё можно? Или менять?",
+          "en": "Is it still usable, or should I replace it?",
+          "ru": "Им ещё можно пользоваться или заменить?",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3870,7 +3947,7 @@
         },
         {
           "en": "Put the order on the board.",
-          "ru": "Заявку на доску.",
+          "ru": "Повесь заявку на доску.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
@@ -3879,7 +3956,7 @@
       "say_today": [
         {
           "en": "Cable stripper is missing.",
-          "ru": "Пропал стриппер."
+          "ru": "Пропал стриппер для кабеля."
         },
         {
           "en": "I'll replace it.",
@@ -3897,7 +3974,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Генераторный удлинитель.",
       "your_role": "electrician",
@@ -3905,35 +3983,35 @@
       "lines": [
         {
           "en": "We need a longer lead to the saw.",
-          "ru": "Нужен длиннее удлинитель к пиле.",
+          "ru": "Нужен более длинный удлинитель к пиле.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Use a 110 volt lead only.",
-          "ru": "Только 110‑вольтовый.",
+          "ru": "Используй только удлинитель на 110 вольт.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "Is daisy‑chaining allowed?",
-          "ru": "Можно соединять несколько?",
+          "ru": "Можно соединять удлинители цепочкой?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "No. One lead, correct length.",
-          "ru": "Нет. Один, нужной длины.",
+          "ru": "Нет. Один удлинитель нужной длины.",
           "role": "foreman",
           "tip_ru": null,
           "practice": false
         },
         {
           "en": "I'll get the 20 metre yellow lead.",
-          "ru": "Возьму жёлтый на 20 метров.",
+          "ru": "Возьму жёлтый удлинитель на 20 метров.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -3949,11 +4027,11 @@
       "say_today": [
         {
           "en": "Longer lead to the saw.",
-          "ru": "Длиннее удлинитель к пиле."
+          "ru": "Более длинный удлинитель к пиле."
         },
         {
           "en": "110 volt lead only.",
-          "ru": "Только 110 вольт."
+          "ru": "Только удлинитель на 110 вольт."
         }
       ],
       "created_by": "pack_section",
@@ -3967,7 +4045,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аккумуляторы разряжены.",
       "your_role": "electrician",
@@ -4037,7 +4116,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Аренда перфоратора.",
       "your_role": "electrician",
@@ -4107,7 +4187,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Калибровка динамометрического ключа.",
       "your_role": "electrician",
@@ -4115,7 +4196,7 @@
       "lines": [
         {
           "en": "Torque wrench sticker is out of date.",
-          "ru": "Наклейка калибровки на ключе просрочена.",
+          "ru": "Наклейка калибровки динамометрического ключа просрочена.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -4129,7 +4210,7 @@
         },
         {
           "en": "Is there a calibrated spare?",
-          "ru": "Есть откадиброванный запасной?",
+          "ru": "Есть откалиброванный запасной?",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -4159,7 +4240,7 @@
       "say_today": [
         {
           "en": "Torque wrench out of date.",
-          "ru": "Ключ просрочен по калибровке."
+          "ru": "Динамометрический ключ просрочен по калибровке."
         },
         {
           "en": "Blue case in the test kit.",
@@ -4177,7 +4258,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Порядок на тележке.",
       "your_role": "electrician",
@@ -4199,7 +4281,7 @@
         },
         {
           "en": "Shadow board stickers are peeling.",
-          "ru": "Наклейки теней отклеиваются.",
+          "ru": "Наклейки на доске теней отклеиваются.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -4213,7 +4295,7 @@
         },
         {
           "en": "Sorted. Missing one pliers set.",
-          "ru": "Разложил. Не хватает одних плоскогубцев.",
+          "ru": "Разложил. Не хватает одного комплекта плоскогубцев.",
           "role": "electrician",
           "tip_ru": null,
           "practice": true
@@ -4247,7 +4329,8 @@
       "tags": [
         "onsite",
         "tools",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Сдача инструмента в конце дня.",
       "your_role": "electrician",
@@ -4318,7 +4401,8 @@
         "onsite",
         "construction",
         "dialogue",
-        "site_commands"
+        "site_commands",
+        "A1"
       ],
       "scene_ru": "Бригадир даёт короткие команды на объекте.",
       "your_role": "electrician",
@@ -4354,7 +4438,7 @@
         },
         {
           "en": "Go cut that trunking.",
-          "ru": "Пойди отрежь тот короб.",
+          "ru": "Пойди отрежь тот кабельный короб.",
           "role": "foreman",
           "tip_ru": "пойди отрежь",
           "practice": false
@@ -4402,6 +4486,1653 @@
       "created_by": "pack_section",
       "topic_raw": "construction",
       "order": 0
+    },
+    {
+      "id": "onsite-construction-b1-01",
+      "title_ru": "Стройка · B1 · задержка поставки",
+      "title_en": "Construction · B1 · delayed delivery",
+      "tags": [
+        "onsite",
+        "construction",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Поставка кабеля задерживается. Нужно объяснить причину и новый план.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The cable delivery is delayed because the supplier missed the morning slot.",
+          "ru": "Поставка кабеля задерживается, потому что поставщик пропустил утреннее окно.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "When will it arrive, and can we do another task until then?",
+          "ru": "Когда она приедет, и можем ли мы до этого сделать другую задачу?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "They promised it before three. Until then we can mark the routes on level two.",
+          "ru": "Они обещали привезти до трёх. До этого мы можем разметить трассы на втором уровне.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. Tell me if the time changes.",
+          "ru": "Хорошо. Скажи мне, если время изменится.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will call the supplier again at one and confirm the arrival time.",
+          "ru": "Я снова позвоню поставщику в час и уточню время прибытия.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do that, and do not start the pull until the drums are on site.",
+          "ru": "Сделай так и не начинай протяжку, пока барабаны не будут на объекте.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The cable delivery is delayed because the supplier missed the morning slot.",
+          "ru": "Поставка кабеля задерживается, потому что поставщик пропустил утреннее окно."
+        },
+        {
+          "en": "They promised it before three. Until then we can mark the routes on level two.",
+          "ru": "Они обещали привезти до трёх. До этого мы можем разметить трассы на втором уровне."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "construction",
+      "order": 40
+    },
+    {
+      "id": "onsite-construction-b2-01",
+      "title_ru": "Стройка · B2 · изменение трассы",
+      "title_en": "Construction · B2 · route change",
+      "tags": [
+        "onsite",
+        "construction",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Трассу нужно изменить из-за чужих работ. Нужно согласовать новый путь.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The planned route is blocked because the plumbers are still working in that riser.",
+          "ru": "Запланированная трасса перекрыта, потому что сантехники ещё работают в этом стояке.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "If we move the route, will it still match the drawing?",
+          "ru": "Если мы перенесём трассу, она всё ещё будет совпадать с чертежом?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Not exactly. I suggest a short diversion, and then we update the drawing today.",
+          "ru": "Не совсем. Я предлагаю короткий обход, а потом сегодня обновим чертёж.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Agreed, but only if the diversion does not cross the fire stopping.",
+          "ru": "Согласен, но только если обход не пересекает противопожарную заделку.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "It does not. I checked the wall, and the fire stopping stays clear.",
+          "ru": "Не пересекает. Я проверил стену, противопожарная заделка остаётся свободной.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Then proceed, and photograph the change before you close the ceiling.",
+          "ru": "Тогда продолжай и сфотографируй изменение, прежде чем закрывать потолок.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The planned route is blocked because the plumbers are still working in that riser.",
+          "ru": "Запланированная трасса перекрыта, потому что сантехники ещё работают в этом стояке."
+        },
+        {
+          "en": "Not exactly. I suggest a short diversion, and then we update the drawing today.",
+          "ru": "Не совсем. Я предлагаю короткий обход, а потом сегодня обновим чертёж."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "construction",
+      "order": 40
+    },
+    {
+      "id": "onsite-construction-c1-01",
+      "title_ru": "Стройка · C1 · спор о порядке работ",
+      "title_en": "Construction · C1 · sequence dispute",
+      "tags": [
+        "onsite",
+        "construction",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно обосновать порядок работ и риск, если его нарушить.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I would rather finish the containment first, because opening the ceiling twice will delay the inspection.",
+          "ru": "Я бы сначала закончил кабельную прокладку, потому что повторное вскрытие потолка задержит проверку.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client wants the lights on by Friday. Does your sequence still protect that date?",
+          "ru": "Клиент хочет, чтобы свет был включён к пятнице. Твой порядок работ всё ещё сохраняет эту дату?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes, provided the inspection is booked for Thursday and no other trade blocks the riser.",
+          "ru": "Да, при условии что проверка назначена на четверг и другая бригада не перекроет стояк.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What is the consequence if the inspection slips to Monday?",
+          "ru": "Что будет, если проверка сдвинется на понедельник?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then we cannot energise on Friday, and the client should be told today rather than on the morning of the test.",
+          "ru": "Тогда мы не сможем подать напряжение в пятницу, и клиенту нужно сказать сегодня, а не утром в день проверки.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll raise that with the client. Keep the Thursday slot unless I tell you otherwise.",
+          "ru": "Я подниму этот вопрос с клиентом. Оставь четверговое окно, пока я не скажу иначе.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I would rather finish the containment first, because opening the ceiling twice will delay the inspection.",
+          "ru": "Я бы сначала закончил кабельную прокладку, потому что повторное вскрытие потолка задержит проверку."
+        },
+        {
+          "en": "Yes, provided the inspection is booked for Thursday and no other trade blocks the riser.",
+          "ru": "Да, при условии что проверка назначена на четверг и другая бригада не перекроет стояк."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "construction",
+      "order": 40
+    },
+    {
+      "id": "onsite-construction-c2-01",
+      "title_ru": "Стройка · C2 · ответственность за изменение",
+      "title_en": "Construction · C2 · responsibility for a change",
+      "tags": [
+        "onsite",
+        "construction",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно зафиксировать, кто утверждает изменение и какие документы остаются.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "Before we depart from the approved drawing, I want the change recorded against the variation, not treated as a site favour.",
+          "ru": "Прежде чем отходить от утверждённого чертежа, я хочу, чтобы изменение было оформлено как изменение объёма работ, а не считалось одолжением на объекте.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client asked for it verbally. Is a verbal request enough to proceed?",
+          "ru": "Клиент попросил об этом устно. Устной просьбы достаточно, чтобы продолжать?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Not for a change that affects the as-built record. We need written confirmation of the new route and of who accepts the cost.",
+          "ru": "Нет, если изменение влияет на исполнительную документацию. Нужно письменное подтверждение новой трассы и того, кто принимает стоимость.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "And if they refuse to confirm it in writing today?",
+          "ru": "А если они откажутся подтвердить это письменно сегодня?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then we keep the approved route. Proceeding without that record would leave the installation indefensible at handover.",
+          "ru": "Тогда мы оставляем утверждённую трассу. Если продолжить без этой записи, при сдаче монтаж будет невозможно обосновать.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Agreed. I'll ask for the written confirmation before anyone moves the containment.",
+          "ru": "Согласен. Я запрошу письменное подтверждение, прежде чем кто-либо будет переносить кабельную прокладку.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Before we depart from the approved drawing, I want the change recorded against the variation, not treated as a site favour.",
+          "ru": "Прежде чем отходить от утверждённого чертежа, я хочу, чтобы изменение было оформлено как изменение объёма работ, а не считалось одолжением на объекте."
+        },
+        {
+          "en": "Not for a change that affects the as-built record. We need written confirmation of the new route and of who accepts the cost.",
+          "ru": "Нет, если изменение влияет на исполнительную документацию. Нужно письменное подтверждение новой трассы и того, кто принимает стоимость."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "construction",
+      "order": 40
+    },
+    {
+      "id": "onsite-websites_cctv-b1-01",
+      "title_ru": "CCTV · B1 · камера offline",
+      "title_en": "CCTV · B1 · camera offline",
+      "tags": [
+        "onsite",
+        "websites_cctv",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Камера пропала из записи. Нужно объяснить, что уже проверено.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "Camera six went offline at 02:10, and the recording stopped at the same time.",
+          "ru": "Камера шесть пропала из сети в 02:10, и запись остановилась в то же время.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Did you check the switch port and the cable?",
+          "ru": "Ты проверил порт коммутатора и кабель?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. The port shows no link, so I think the cable or the camera power has failed.",
+          "ru": "Да. Порт не показывает соединение, поэтому я думаю, что отказал кабель или питание камеры.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Can you test the camera on a spare cable today?",
+          "ru": "Можешь сегодня проверить камеру запасным кабелем?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. If the camera works on the spare cable, I will replace the damaged run.",
+          "ru": "Да. Если камера заработает на запасном кабеле, я заменю повреждённую линию.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Send me the result before you close the job.",
+          "ru": "Пришли мне результат, прежде чем закрывать работу.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Camera six went offline at 02:10, and the recording stopped at the same time.",
+          "ru": "Камера шесть пропала из сети в 02:10, и запись остановилась в то же время."
+        },
+        {
+          "en": "Yes. The port shows no link, so I think the cable or the camera power has failed.",
+          "ru": "Да. Порт не показывает соединение, поэтому я думаю, что отказал кабель или питание камеры."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "websites_cctv",
+      "order": 40
+    },
+    {
+      "id": "onsite-websites_cctv-b2-01",
+      "title_ru": "CCTV · B2 · ложные срабатывания",
+      "title_en": "CCTV · B2 · false alarms",
+      "tags": [
+        "onsite",
+        "websites_cctv",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно объяснить, почему тревоги ложные и что изменить.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The night alerts are false because the infrared light is reflecting off the wet yard.",
+          "ru": "Ночные тревоги ложные, потому что инфракрасный свет отражается от мокрого двора.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "If we lower the sensitivity, will we still see a person at the gate?",
+          "ru": "Если мы снизим чувствительность, мы всё ещё увидим человека у ворот?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "We should, if we also mask the reflective area and keep the gate zone active.",
+          "ru": "Должны, если мы также закроем маской отражающую зону и оставим зону ворот активной.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do not mask the gate itself. The client needs that view.",
+          "ru": "Не закрывай маской сами ворота. Клиенту нужен этот вид.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I won't. I will mask only the wet corner and then test the gate after dark.",
+          "ru": "Не буду. Я закрою маской только мокрый угол и потом проверю ворота после наступления темноты.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Send me two clips: one before the change and one after.",
+          "ru": "Пришли мне два фрагмента: один до изменения и один после.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The night alerts are false because the infrared light is reflecting off the wet yard.",
+          "ru": "Ночные тревоги ложные, потому что инфракрасный свет отражается от мокрого двора."
+        },
+        {
+          "en": "We should, if we also mask the reflective area and keep the gate zone active.",
+          "ru": "Должны, если мы также закроем маской отражающую зону и оставим зону ворот активной."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "websites_cctv",
+      "order": 40
+    },
+    {
+      "id": "onsite-websites_cctv-c1-01",
+      "title_ru": "CCTV · C1 · хранение записей",
+      "title_en": "CCTV · C1 · recording retention",
+      "tags": [
+        "onsite",
+        "websites_cctv",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно согласовать срок хранения записей и доступ.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The recorder is set to keep footage for fourteen days, which is shorter than the client's written request.",
+          "ru": "Регистратор настроен хранить запись четырнадцать дней, а это меньше, чем письменный запрос клиента.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Can the current disk support thirty days without dropping the frame rate?",
+          "ru": "Может ли текущий диск держать тридцать дней без снижения частоты кадров?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Only if we reduce the unused cameras to a lower bitrate. Otherwise the oldest footage will be overwritten early.",
+          "ru": "Только если мы снизим битрейт неиспользуемых камер. Иначе самые старые записи будут перезаписаны раньше срока.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client also asked who can export a clip. What do you recommend?",
+          "ru": "Клиент также спросил, кто может выгрузить фрагмент. Что ты рекомендуешь?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Only named accounts should export clips, and each export should be logged with the time and the user.",
+          "ru": "Выгружать фрагменты должны только именные учётные записи, и каждая выгрузка должна записываться со временем и пользователем.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Set that up, and show me the retention figure on the recorder before you leave.",
+          "ru": "Настрой это и покажи мне срок хранения на регистраторе, прежде чем уходить.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The recorder is set to keep footage for fourteen days, which is shorter than the client's written request.",
+          "ru": "Регистратор настроен хранить запись четырнадцать дней, а это меньше, чем письменный запрос клиента."
+        },
+        {
+          "en": "Only if we reduce the unused cameras to a lower bitrate. Otherwise the oldest footage will be overwritten early.",
+          "ru": "Только если мы снизим битрейт неиспользуемых камер. Иначе самые старые записи будут перезаписаны раньше срока."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "websites_cctv",
+      "order": 40
+    },
+    {
+      "id": "onsite-websites_cctv-c2-01",
+      "title_ru": "CCTV · C2 · спор о зоне обзора",
+      "title_en": "CCTV · C2 · dispute over coverage",
+      "tags": [
+        "onsite",
+        "websites_cctv",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Клиент и объект по-разному понимают зону обзора. Нужно зафиксировать границу.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The camera covers the gate, but it does not cover the public footpath beyond the boundary, and I would not widen it without a written instruction.",
+          "ru": "Камера покрывает ворота, но не покрывает общественную дорожку за границей участка, и я не стал бы расширять обзор без письменного указания.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client says the original brief included that footpath. How do we settle the difference?",
+          "ru": "Клиент говорит, что исходное задание включало эту дорожку. Как нам разрешить это расхождение?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "We compare the signed brief with the installed view. If the brief is silent, the current coverage is what was delivered.",
+          "ru": "Мы сравним подписанное задание с установленным видом. Если в задании об этом ничего нет, сдано то покрытие, которое сейчас есть.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "And if the brief does mention the footpath?",
+          "ru": "А если в задании дорожка упомянута?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Then the gap is a defect, and we should correct it without treating the correction as extra work.",
+          "ru": "Тогда этот пробел — недоделка, и мы должны исправить её, не считая исправление дополнительной работой.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll pull the signed brief. Don't move the camera until we have compared both.",
+          "ru": "Я достану подписанное задание. Не двигай камеру, пока мы не сравним оба документа.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The camera covers the gate, but it does not cover the public footpath beyond the boundary, and I would not widen it without a written instruction.",
+          "ru": "Камера покрывает ворота, но не покрывает общественную дорожку за границей участка, и я не стал бы расширять обзор без письменного указания."
+        },
+        {
+          "en": "We compare the signed brief with the installed view. If the brief is silent, the current coverage is what was delivered.",
+          "ru": "Мы сравним подписанное задание с установленным видом. Если в задании об этом ничего нет, сдано то покрытие, которое сейчас есть."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "websites_cctv",
+      "order": 40
+    },
+    {
+      "id": "onsite-induction-b1-01",
+      "title_ru": "Induction · B1 · опасная зона",
+      "title_en": "Induction · B1 · exclusion zone",
+      "tags": [
+        "onsite",
+        "induction",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "На induction нужно объяснить, почему в зону нельзя входить.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I cannot enter that area because the barrier is closed and the permit is not signed.",
+          "ru": "Я не могу войти в эту зону, потому что ограждение закрыто и наряд не подписан.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Who can open it, and what should you do while you wait?",
+          "ru": "Кто может его открыть, и что тебе делать, пока ты ждёшь?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The area supervisor can open it. While I wait, I should stay outside the barrier and keep the walkway clear.",
+          "ru": "Его может открыть руководитель зоны. Пока я жду, я должен оставаться снаружи ограждения и не перекрывать проход.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What will you do if someone asks you to go in anyway?",
+          "ru": "Что ты сделаешь, если кто-то всё равно попросит тебя войти?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will refuse and call my supervisor. I will not enter without the signed permit.",
+          "ru": "Я откажусь и позвоню своему руководителю. Я не войду без подписанного наряда.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "That is the right answer. Wait here until the supervisor arrives.",
+          "ru": "Это правильный ответ. Жди здесь, пока не придёт руководитель.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I cannot enter that area because the barrier is closed and the permit is not signed.",
+          "ru": "Я не могу войти в эту зону, потому что ограждение закрыто и наряд не подписан."
+        },
+        {
+          "en": "The area supervisor can open it. While I wait, I should stay outside the barrier and keep the walkway clear.",
+          "ru": "Его может открыть руководитель зоны. Пока я жду, я должен оставаться снаружи ограждения и не перекрывать проход."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "induction",
+      "order": 40
+    },
+    {
+      "id": "onsite-induction-b2-01",
+      "title_ru": "Induction · B2 · работа рядом с другой бригадой",
+      "title_en": "Induction · B2 · work beside another crew",
+      "tags": [
+        "onsite",
+        "induction",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно согласовать безопасную работу рядом с другой бригадой.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "If the other crew is still lifting above us, we should stop and agree a safe sequence before either team continues.",
+          "ru": "Если другая бригада ещё поднимает груз над нами, нам следует остановиться и согласовать безопасный порядок, прежде чем любая команда продолжит.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Who makes that decision on this site?",
+          "ru": "Кто принимает это решение на этом объекте?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The lift supervisor controls the lift, and our supervisor confirms when our area is clear.",
+          "ru": "Подъёмом руководит ответственный за подъём, а наш руководитель подтверждает, когда наша зона свободна.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What must you not do while the load is overhead?",
+          "ru": "Чего ты не должен делать, пока груз находится над головой?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I must not stand under the load or start work that puts someone beneath it.",
+          "ru": "Я не должен стоять под грузом или начинать работу, которая ставит кого-то под него.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Correct. Stay clear until you are told the lift is finished.",
+          "ru": "Верно. Держись в стороне, пока тебе не скажут, что подъём закончен.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "If the other crew is still lifting above us, we should stop and agree a safe sequence before either team continues.",
+          "ru": "Если другая бригада ещё поднимает груз над нами, нам следует остановиться и согласовать безопасный порядок, прежде чем любая команда продолжит."
+        },
+        {
+          "en": "The lift supervisor controls the lift, and our supervisor confirms when our area is clear.",
+          "ru": "Подъёмом руководит ответственный за подъём, а наш руководитель подтверждает, когда наша зона свободна."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "induction",
+      "order": 40
+    },
+    {
+      "id": "onsite-induction-c1-01",
+      "title_ru": "Induction · C1 · отказ от небезопасной задачи",
+      "title_en": "Induction · C1 · refusing an unsafe task",
+      "tags": [
+        "onsite",
+        "induction",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно вежливо, но твёрдо отказаться от небезопасной задачи и объяснить причину.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I'm not refusing the task itself. I'm refusing to start it until the isolation is proven and the permit matches the board we are opening.",
+          "ru": "Я не отказываюсь от самой задачи. Я отказываюсь начинать её, пока изоляция не проверена и наряд не соответствует щиту, который мы открываем.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The programme is tight. Why is that check not something we can do afterwards?",
+          "ru": "График жёсткий. Почему эту проверку нельзя сделать потом?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Because the check is what makes the work safe. Doing it afterwards would mean we had already been exposed to the risk.",
+          "ru": "Потому что именно эта проверка делает работу безопасной. Сделать её потом означало бы, что мы уже подверглись риску.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What do you need from me before you will start?",
+          "ru": "Что тебе нужно от меня, прежде чем ты начнёшь?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I need the signed permit, the lock on the correct isolator, and a dead test recorded before the cover comes off.",
+          "ru": "Мне нужны подписанный наряд, замок на правильном разъединителе и записанная проверка отсутствия напряжения, прежде чем снимут крышку.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "You'll have those before you start. Don't open the board until then.",
+          "ru": "Они будут у тебя до начала. До этого щит не открывай.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I'm not refusing the task itself. I'm refusing to start it until the isolation is proven and the permit matches the board we are opening.",
+          "ru": "Я не отказываюсь от самой задачи. Я отказываюсь начинать её, пока изоляция не проверена и наряд не соответствует щиту, который мы открываем."
+        },
+        {
+          "en": "Because the check is what makes the work safe. Doing it afterwards would mean we had already been exposed to the risk.",
+          "ru": "Потому что именно эта проверка делает работу безопасной. Сделать её потом означало бы, что мы уже подверглись риску."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "induction",
+      "order": 40
+    },
+    {
+      "id": "onsite-induction-c2-01",
+      "title_ru": "Induction · C2 · граница ответственности",
+      "title_en": "Induction · C2 · limit of responsibility",
+      "tags": [
+        "onsite",
+        "induction",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно ясно обозначить, какую работу человек имеет право выполнять.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "My competence covers the installation work on this permit. It does not cover altering the protection settings, and I will not do that on a verbal instruction.",
+          "ru": "Моя квалификация покрывает монтажные работы по этому наряду. Она не покрывает изменение уставок защиты, и я не буду делать это по устному указанию.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The engineer is off site. Can you make a temporary change and record it later?",
+          "ru": "Инженер не на объекте. Можешь сделать временное изменение и записать его позже?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No. A temporary change still changes the protection, and an unrecorded change would leave the next person without a reliable record.",
+          "ru": "Нет. Временное изменение всё равно меняет защиту, а незаписанное изменение оставит следующего человека без достоверной записи.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What should happen instead?",
+          "ru": "Что должно произойти вместо этого?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The engineer should confirm the setting in writing, and the change should be made by someone authorised for that work.",
+          "ru": "Инженер должен письменно подтвердить уставку, а изменение должен выполнить человек, допущенный к этой работе.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I'll contact the engineer. Leave the settings as they are.",
+          "ru": "Я свяжусь с инженером. Уставки не трогай.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "My competence covers the installation work on this permit. It does not cover altering the protection settings, and I will not do that on a verbal instruction.",
+          "ru": "Моя квалификация покрывает монтажные работы по этому наряду. Она не покрывает изменение уставок защиты, и я не буду делать это по устному указанию."
+        },
+        {
+          "en": "No. A temporary change still changes the protection, and an unrecorded change would leave the next person without a reliable record.",
+          "ru": "Нет. Временное изменение всё равно меняет защиту, а незаписанное изменение оставит следующего человека без достоверной записи."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "induction",
+      "order": 40
+    },
+    {
+      "id": "onsite-electrical-b1-01",
+      "title_ru": "Электрика · B1 · автомат выбивает снова",
+      "title_en": "Electrical · B1 · breaker trips again",
+      "tags": [
+        "onsite",
+        "electrical",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Автомат снова выбил. Нужно сказать, что уже проверено и что будет дальше.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The breaker tripped again after I reset it, so I left it off.",
+          "ru": "Автомат снова выбил после того, как я его снова включил, поэтому я оставил его выключенным.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What did you find on the circuit?",
+          "ru": "Что ты нашёл в цепи?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I found damaged insulation near the socket in room 12. I have not replaced it yet.",
+          "ru": "Я нашёл повреждённую изоляцию у розетки в комнате 12. Я её ещё не заменил.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do not reset it again until that damage is repaired.",
+          "ru": "Не включай его снова, пока это повреждение не будет устранено.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I won't. I will repair the cable, test the insulation, and only then reset the breaker.",
+          "ru": "Не буду. Я отремонтирую кабель, проверю изоляцию и только потом включу автомат.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. Record the test result before you leave the room.",
+          "ru": "Хорошо. Запиши результат проверки, прежде чем уходить из комнаты.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The breaker tripped again after I reset it, so I left it off.",
+          "ru": "Автомат снова выбил после того, как я его снова включил, поэтому я оставил его выключенным."
+        },
+        {
+          "en": "I found damaged insulation near the socket in room 12. I have not replaced it yet.",
+          "ru": "Я нашёл повреждённую изоляцию у розетки в комнате 12. Я её ещё не заменил."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "electrical",
+      "order": 40
+    },
+    {
+      "id": "onsite-electrical-b2-01",
+      "title_ru": "Электрика · B2 · неверное сечение",
+      "title_en": "Electrical · B2 · wrong cable size",
+      "tags": [
+        "onsite",
+        "electrical",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Уложен кабель не того сечения. Нужно остановить оконцовку и объяснить риск.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "This cable is 2.5 square millimetres, but the schedule requires 4, so I have stopped before terminating it.",
+          "ru": "Этот кабель сечением 2,5 квадратных миллиметра, а в кабельной спецификации указано 4, поэтому я остановился до оконцовки.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Can we leave it if the load is low?",
+          "ru": "Можно оставить его, если нагрузка низкая?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No. The schedule is there to protect the cable. A low load today does not change the required size.",
+          "ru": "Нет. Спецификация нужна, чтобы защитить кабель. Низкая нагрузка сегодня не меняет требуемое сечение.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What do you need in order to replace it?",
+          "ru": "Что тебе нужно, чтобы его заменить?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I need the 4 square millimetre drum from bay two, and the old cable should be removed, not left in the conduit.",
+          "ru": "Мне нужен барабан 4 квадратных миллиметра из отсека два, а старый кабель нужно убрать, а не оставлять в трубе.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Replace it, label both ends, and update the as-built afterwards.",
+          "ru": "Замени его, промаркируй оба конца и потом обнови исполнительный чертёж.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "This cable is 2.5 square millimetres, but the schedule requires 4, so I have stopped before terminating it.",
+          "ru": "Этот кабель сечением 2,5 квадратных миллиметра, а в кабельной спецификации указано 4, поэтому я остановился до оконцовки."
+        },
+        {
+          "en": "No. The schedule is there to protect the cable. A low load today does not change the required size.",
+          "ru": "Нет. Спецификация нужна, чтобы защитить кабель. Низкая нагрузка сегодня не меняет требуемое сечение."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "electrical",
+      "order": 40
+    },
+    {
+      "id": "onsite-electrical-c1-01",
+      "title_ru": "Электрика · C1 · допуск к включению",
+      "title_en": "Electrical · C1 · permission to energise",
+      "tags": [
+        "onsite",
+        "electrical",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Перед подачей напряжения нужно подтвердить проверки и кто даёт разрешение.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I will not energise the floor until the insulation results are recorded and the labels match the board schedule.",
+          "ru": "Я не подам напряжение на этаж, пока результаты проверки изоляции не записаны и маркировки не совпадают со схемой щита.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The client is waiting. Which of those checks is still open?",
+          "ru": "Клиент ждёт. Какая из этих проверок ещё не закрыта?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Two circuits still have no permanent labels, and one RCD result is missing from the folder.",
+          "ru": "У двух цепей всё ещё нет постоянных маркировок, и в папке нет одного результата проверки УЗО.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "If we label them now, can the missing test be done this afternoon?",
+          "ru": "Если мы промаркируем их сейчас, можно ли сделать недостающую проверку сегодня после обеда?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. Once both are complete, I can ask for permission to energise. Until then the board stays off.",
+          "ru": "Да. Когда обе будут закончены, я могу запросить разрешение на подачу напряжения. До этого щит остаётся выключенным.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Finish the labels and the test, then call me before you close the breaker.",
+          "ru": "Закончи маркировку и проверку, потом позвони мне, прежде чем включать автомат.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I will not energise the floor until the insulation results are recorded and the labels match the board schedule.",
+          "ru": "Я не подам напряжение на этаж, пока результаты проверки изоляции не записаны и маркировки не совпадают со схемой щита."
+        },
+        {
+          "en": "Two circuits still have no permanent labels, and one RCD result is missing from the folder.",
+          "ru": "У двух цепей всё ещё нет постоянных маркировок, и в папке нет одного результата проверки УЗО."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "electrical",
+      "order": 40
+    },
+    {
+      "id": "onsite-electrical-c2-01",
+      "title_ru": "Электрика · C2 · расхождение с исполнительной схемой",
+      "title_en": "Electrical · C2 · as-built discrepancy",
+      "tags": [
+        "onsite",
+        "electrical",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Схема и фактический монтаж расходятся. Нужно решить, что исправлять и что записывать.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The installed circuit does not match the as-built drawing, so I am not willing to sign the floor off on the strength of the drawing alone.",
+          "ru": "Смонтированная цепь не совпадает с исполнительным чертежом, поэтому я не готов сдавать этаж, опираясь только на чертёж.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "The difference is minor. Why can it not be corrected in the paperwork after handover?",
+          "ru": "Разница небольшая. Почему её нельзя исправить в документах после сдачи?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Because the next person will rely on that record to isolate the circuit. If the record is wrong, the isolation may be wrong.",
+          "ru": "Потому что следующий человек будет опираться на эту запись, чтобы изолировать цепь. Если запись неверна, изоляция может оказаться неверной.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What would you accept as a proper correction?",
+          "ru": "Что ты примешь как правильное исправление?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Either the installation is changed to match the drawing, or the drawing is revised to match the installation and the revision is signed before handover.",
+          "ru": "Либо монтаж меняют так, чтобы он совпал с чертежом, либо чертёж исправляют так, чтобы он совпал с монтажом, и исправление подписывают до сдачи.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Revise the drawing to match what is installed, and bring it to me before anyone signs.",
+          "ru": "Исправь чертёж так, чтобы он совпал с тем, что смонтировано, и принеси его мне, прежде чем кто-либо подпишет.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The installed circuit does not match the as-built drawing, so I am not willing to sign the floor off on the strength of the drawing alone.",
+          "ru": "Смонтированная цепь не совпадает с исполнительным чертежом, поэтому я не готов сдавать этаж, опираясь только на чертёж."
+        },
+        {
+          "en": "Because the next person will rely on that record to isolate the circuit. If the record is wrong, the isolation may be wrong.",
+          "ru": "Потому что следующий человек будет опираться на эту запись, чтобы изолировать цепь. Если запись неверна, изоляция может оказаться неверной."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "electrical",
+      "order": 40
+    },
+    {
+      "id": "onsite-tools-b1-01",
+      "title_ru": "Инструменты · B1 · просроченная калибровка",
+      "title_en": "Tools · B1 · overdue calibration",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Ключ просрочен по калибровке. Нужно отказаться им пользоваться и взять запасной.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I cannot use this torque wrench because the calibration sticker is out of date.",
+          "ru": "Я не могу пользоваться этим динамометрическим ключом, потому что наклейка калибровки просрочена.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Is there a calibrated spare on site?",
+          "ru": "Есть ли на объекте откалиброванный запасной?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Yes. The spare is in the blue case in the test kit. I will use that one.",
+          "ru": "Да. Запасной лежит в синем кейсе в наборе для проверок. Я буду пользоваться им.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What will you do with the overdue wrench?",
+          "ru": "Что ты сделаешь с просроченным ключом?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I will take it out of use, record the serial number, and send it for calibration.",
+          "ru": "Я сниму его с использования, запишу серийный номер и отправлю на калибровку.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do that before you start the terminations.",
+          "ru": "Сделай это, прежде чем начинать оконцовку.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I cannot use this torque wrench because the calibration sticker is out of date.",
+          "ru": "Я не могу пользоваться этим динамометрическим ключом, потому что наклейка калибровки просрочена."
+        },
+        {
+          "en": "Yes. The spare is in the blue case in the test kit. I will use that one.",
+          "ru": "Да. Запасной лежит в синем кейсе в наборе для проверок. Я буду пользоваться им."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 40
+    },
+    {
+      "id": "onsite-tools-b2-01",
+      "title_ru": "Инструменты · B2 · повреждённый удлинитель",
+      "title_en": "Tools · B2 · damaged extension lead",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Удлинитель повреждён. Нужно объяснить, почему его нельзя оставить в работе.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "This 110 volt lead has a cut in the outer sheath, so it should be taken out of use even though it still powers the saw.",
+          "ru": "У этого удлинителя на 110 вольт порезана внешняя оболочка, поэтому его нужно снять с использования, хотя пила от него ещё работает.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Can we tape it and finish today?",
+          "ru": "Можно замотать его лентой и закончить сегодня?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "No. Tape does not restore the insulation. A damaged lead can become dangerous if the cut gets wet.",
+          "ru": "Нет. Лента не восстанавливает изоляцию. Повреждённый удлинитель может стать опасным, если порез намокнет.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Where should the lead go?",
+          "ru": "Куда должен отправиться этот удлинитель?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "It should get a red tag and go to the quarantine cage. I will take a sound lead from the store.",
+          "ru": "На него нужно повесить красную бирку и отправить его в карантинную клетку. Я возьму исправный удлинитель со склада.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do that, and do not leave the damaged lead by the saw.",
+          "ru": "Сделай так и не оставляй повреждённый удлинитель у пилы.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "This 110 volt lead has a cut in the outer sheath, so it should be taken out of use even though it still powers the saw.",
+          "ru": "У этого удлинителя на 110 вольт порезана внешняя оболочка, поэтому его нужно снять с использования, хотя пила от него ещё работает."
+        },
+        {
+          "en": "No. Tape does not restore the insulation. A damaged lead can become dangerous if the cut gets wet.",
+          "ru": "Нет. Лента не восстанавливает изоляцию. Повреждённый удлинитель может стать опасным, если порез намокнет."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 40
+    },
+    {
+      "id": "onsite-tools-c1-01",
+      "title_ru": "Инструменты · C1 · чужой прибор",
+      "title_en": "Tools · C1 · someone else's instrument",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно объяснить, почему нельзя брать чужой измерительный прибор и как взять запасной.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "I won't use the meter on the bench, because it is booked out to another electrician and its calibration record is not mine to rely on.",
+          "ru": "Я не буду пользоваться прибором на верстаке, потому что он выдан другому электрику и я не могу опираться на его запись о калибровке.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "He is not here. Surely the test still counts if the meter works?",
+          "ru": "Его здесь нет. Неужели проверка всё равно считается, если прибор работает?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "The reading might be right, but I could not show that the instrument was issued to me or that its calibration was current for my work.",
+          "ru": "Показание может быть верным, но я не смог бы показать, что прибор был выдан мне или что его калибровка была действительна для моей работы.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "What is the proper route?",
+          "ru": "Какой правильный порядок?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "I should book out the site spare, check its calibration date, and return it before I leave.",
+          "ru": "Я должен получить запасной прибор объекта, проверить дату его калибровки и вернуть его до ухода.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Do that. Leave the other meter where it is.",
+          "ru": "Сделай так. Другой прибор оставь на месте.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "I won't use the meter on the bench, because it is booked out to another electrician and its calibration record is not mine to rely on.",
+          "ru": "Я не буду пользоваться прибором на верстаке, потому что он выдан другому электрику и я не могу опираться на его запись о калибровке."
+        },
+        {
+          "en": "The reading might be right, but I could not show that the instrument was issued to me or that its calibration was current for my work.",
+          "ru": "Показание может быть верным, но я не смог бы показать, что прибор был выдан мне или что его калибровка была действительна для моей работы."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 40
+    },
+    {
+      "id": "onsite-tools-c2-01",
+      "title_ru": "Инструменты · C2 · спор о пригодности",
+      "title_en": "Tools · C2 · dispute over fitness for use",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно обосновать, почему инструмент нельзя вернуть в работу без проверки.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "The ladder was red-tagged yesterday. I would not return it to use merely because the bent foot looks straighter this morning.",
+          "ru": "Стремянку вчера пометили красной биркой. Я не стал бы возвращать её в работу только потому, что сегодня утром погнутая ножка выглядит ровнее.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "If it stands firmly, why is a further inspection necessary?",
+          "ru": "Если она стоит устойчиво, зачем нужна дополнительная проверка?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Because the defect was serious enough to condemn it. A visual impression this morning does not replace the inspection that removed it from use.",
+          "ru": "Потому что дефект был достаточно серьёзным, чтобы её изъять. Утреннее впечатление на глаз не заменяет проверку, из-за которой её сняли с использования.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Who can release it?",
+          "ru": "Кто может снова допустить её к работе?",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Only the person responsible for the inspection can release it, and that release should be recorded before anyone climbs it.",
+          "ru": "Снова допустить её может только человек, отвечающий за проверку, и это решение нужно записать, прежде чем кто-либо на неё поднимется.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Leave the red tag on. I'll arrange the inspection.",
+          "ru": "Оставь красную бирку. Я организую проверку.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "The ladder was red-tagged yesterday. I would not return it to use merely because the bent foot looks straighter this morning.",
+          "ru": "Стремянку вчера пометили красной биркой. Я не стал бы возвращать её в работу только потому, что сегодня утром погнутая ножка выглядит ровнее."
+        },
+        {
+          "en": "Because the defect was serious enough to condemn it. A visual impression this morning does not replace the inspection that removed it from use.",
+          "ru": "Потому что дефект был достаточно серьёзным, чтобы её изъять. Утреннее впечатление на глаз не заменяет проверку, из-за которой её сняли с использования."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 40
+    },
+    {
+      "id": "onsite-websites_cctv-a1-01",
+      "title_ru": "CCTV · A1 · где камера",
+      "title_en": "CCTV · A1 · where is the camera",
+      "tags": [
+        "onsite",
+        "websites_cctv",
+        "dialogue",
+        "A1"
+      ],
+      "scene_ru": "Нужно спросить, где ставить камеру.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "Where is the camera?",
+          "ru": "Где камера?",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "It is by the gate.",
+          "ru": "Она у ворот.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Is it on?",
+          "ru": "Она включена?",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Yes, it is on.",
+          "ru": "Да, она включена.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Can I see the screen?",
+          "ru": "Можно посмотреть экран?",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Yes. The screen is in the office.",
+          "ru": "Да. Экран в офисе.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Where is the camera?",
+          "ru": "Где камера?"
+        },
+        {
+          "en": "Is it on?",
+          "ru": "Она включена?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "websites_cctv",
+      "order": 1
+    },
+    {
+      "id": "onsite-electrical-a1-01",
+      "title_ru": "Электрика · A1 · щит выключен",
+      "title_en": "Electrical · A1 · board is off",
+      "tags": [
+        "onsite",
+        "electrical",
+        "dialogue",
+        "A1"
+      ],
+      "scene_ru": "Нужно спросить, выключен ли щит.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "lines": [
+        {
+          "en": "Is the board off?",
+          "ru": "Щит выключен?",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Yes. The board is off.",
+          "ru": "Да. Щит выключен.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Can I open it?",
+          "ru": "Можно его открыть?",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No. Wait for me.",
+          "ru": "Нет. Подожди меня.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "OK. I will wait.",
+          "ru": "Хорошо. Я подожду.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Good. Do not touch it.",
+          "ru": "Хорошо. Не трогай его.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Is the board off?",
+          "ru": "Щит выключен?"
+        },
+        {
+          "en": "Can I open it?",
+          "ru": "Можно его открыть?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "electrical",
+      "order": 1
+    },
+    {
+      "id": "onsite-tools-b1-mind-01",
+      "title_ru": "Инструменты · B1 · Do you mind?",
+      "title_en": "Tools · B1 · Do you mind?",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "На объекте нужно спросить, можно ли взять инструмент. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "cards": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?"
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?",
+          "role": "electrician",
+          "tip_ru": "Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. Форма просьбы: после if I нужно действие.",
+          "practice": true
+        },
+        {
+          "en": "No. The drill is free.",
+          "ru": "Нет. Дрель свободна.",
+          "role": "foreman",
+          "tip_ru": "No здесь значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Do you mind if I take the long lead?",
+          "ru": "Ты не против, если я возьму длинный удлинитель?",
+          "role": "electrician",
+          "tip_ru": "После if I стоит действие: take the long lead.",
+          "practice": true
+        },
+        {
+          "en": "Yes, I do. I'd rather you didn't. That lead is damaged.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал. Этот удлинитель повреждён.",
+          "role": "foreman",
+          "tip_ru": "Yes, I do значит «да, я против». I'd rather you didn't — вежливый отказ: «Я бы предпочёл, чтобы ты этого не делал».",
+          "practice": false
+        },
+        {
+          "en": "OK. I won't take it.",
+          "ru": "Хорошо. Я его не возьму.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Use the short lead.",
+          "ru": "Пользуйся коротким удлинителем.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?"
+        },
+        {
+          "en": "Do you mind if I take the long lead?",
+          "ru": "Ты не против, если я возьму длинный удлинитель?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 20
     }
   ]
 }

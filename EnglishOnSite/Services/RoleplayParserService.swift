@@ -74,21 +74,21 @@ enum RoleplayParserService {
         var pairs: [(String, String)] = []
         if lower.contains("tray") || lower.contains("basket") || lower.contains("lay") {
             pairs = [
-                ("Can you lay the tray basket down here?", "Можешь положить tray basket сюда?"),
+                ("Can you lay the tray basket down here?", "Можешь положить сетчатый кабельный лоток сюда?"),
                 ("Yes — where exactly?", "Да — куда именно?"),
                 ("Next to the Unistrut, on the clean spot.", "Рядом с Unistrut, на чистое место."),
                 ("OK, laying it down now.", "Ок, кладу сейчас."),
-                ("Mind the edges — don't bend the tray.", "Аккуратно с краями — не гни tray."),
-                ("Got it. Basket is down.", "Понял. Basket лежит."),
+                ("Mind the edges — don't bend the tray.", "Аккуратно с краями — не гни кабельный лоток."),
+                ("Got it. Basket is down.", "Понял. Сетчатый лоток лежит."),
             ]
         } else if lower.contains("clamp") || lower.contains("болт") || lower.contains("bolt") || lower.contains("подерж") {
             pairs = [
-                ("Hold the tray while I fit the clamp.", "Подержи tray, я ставлю clamp."),
+                ("Hold the tray while I fit the clamp.", "Подержи кабельный лоток, я ставлю зажим."),
                 ("Sure — I've got it.", "Конечно — держу."),
                 ("Pass me that bolt, please.", "Передай тот болт, пожалуйста."),
                 ("Here you go.", "Держи."),
                 ("Tighten it — not too hard.", "Затяни — но не сильно."),
-                ("Done. Clamp is on.", "Готово. Clamp стоит."),
+                ("Done. Clamp is on.", "Готово. Зажим стоит."),
             ]
         } else if lower.contains("unistrut") || lower.contains("give me a hand") || lower.contains("hand") {
             pairs = [
@@ -101,11 +101,11 @@ enum RoleplayParserService {
             ]
         } else if lower.contains("containment") || lower.contains("zeb") {
             pairs = [
-                ("We need containment on this run.", "Нужен containment на этом участке."),
-                ("Zebs and clamps ready?", "Zebs и clamps готовы?"),
+                ("We need containment on this run.", "На этом участке нужна система прокладки кабеля."),
+                ("Zebs and clamps ready?", "Крепления Zeb и зажимы готовы?"),
                 ("Yes — how many metres?", "Да — сколько метров?"),
-                ("About six. Start from the riser.", "Около шести. Начинай от riser."),
-                ("I'll fix the first clamp.", "Я закреплю первый clamp."),
+                ("About six. Start from the riser.", "Около шести. Начинай от стояка."),
+                ("I'll fix the first clamp.", "Я закреплю первый зажим."),
                 ("Good. Keep the line straight.", "Хорошо. Держи линию ровно."),
             ]
         } else {

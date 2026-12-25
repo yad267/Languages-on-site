@@ -5,8 +5,18 @@ struct LearningBankEntry: Identifiable, Hashable {
     let en: String
     let ru: String
     let example: String
+    let exampleRu: String
     let meta: String
     let type: LibraryItemType
+
+    init(en: String, ru: String, example: String, meta: String, type: LibraryItemType, exampleRu: String = "") {
+        self.en = en
+        self.ru = ru
+        self.example = example
+        self.exampleRu = exampleRu
+        self.meta = meta
+        self.type = type
+    }
 }
 
 /// Bundled words / site phrasals / sentences (from CSV → JSON). Progress lives in LibraryItem.
@@ -20,6 +30,7 @@ enum LearningBankStore {
         let en: String
         let ru: String?
         let example: String?
+        let example_ru: String?
         let part_of_speech: String?
         let category: String?
     }
@@ -38,7 +49,7 @@ enum LearningBankStore {
 
     static func sitePhrasals() -> [LearningBankEntry] {
         let saved = AskSaveStore.phrasals().map { p in
-            LearningBankEntry(en: p.en, ru: p.ru, example: p.exampleEn, meta: "спросил", type: .phrasal)
+            LearningBankEntry(en: p.en, ru: p.ru, example: p.exampleEn, meta: "спросил", type: .phrasal, exampleRu: p.exampleRu)
         }
         return saved + load(resource: "learning_phrasals_site_v1", type: .phrasal) { row in
             LearningBankEntry(
@@ -46,7 +57,8 @@ enum LearningBankStore {
                 ru: row.ru ?? "",
                 example: row.example ?? "",
                 meta: row.category ?? "site",
-                type: .phrasal
+                type: .phrasal,
+                exampleRu: row.example_ru ?? ""
             )
         }
     }

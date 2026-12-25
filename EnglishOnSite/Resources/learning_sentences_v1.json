@@ -108,12 +108,12 @@
     },
     {
       "en": "We need a longer tray.",
-      "ru": "Нужен более длинный лоток.",
+      "ru": "Нужен более длинный кабельный лоток.",
       "category": "site"
     },
     {
       "en": "Put the basket underneath.",
-      "ru": "Поставь корзину снизу.",
+      "ru": "Поставь сетчатый кабельный лоток снизу.",
       "category": "site"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "en": "Report it to the supervisor.",
-      "ru": "Сообщи бригадиру.",
+      "ru": "Сообщи об этом руководителю.",
       "category": "site"
     },
     {
@@ -223,7 +223,7 @@
     },
     {
       "en": "Hi-vis must be on.",
-      "ru": "Жилет должен быть надет.",
+      "ru": "Сигнальный жилет должен быть надет.",
       "category": "site"
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "en": "Grab the spirit level.",
-      "ru": "Возьми уровень.",
+      "ru": "Возьми пузырьковый уровень.",
       "category": "commands"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "en": "Earth that tray.",
-      "ru": "Заземли этот лоток.",
+      "ru": "Заземли этот кабельный лоток.",
       "category": "commands"
     },
     {
@@ -355,6 +355,31 @@
       "en": "Good work. / Nice one.",
       "ru": "Хорошая работа.",
       "category": "commands"
+    },
+    {
+      "en": "Do you mind?",
+      "ru": "Ты не против?",
+      "category": "general"
+    },
+    {
+      "en": "Do you mind if I sit here?",
+      "ru": "Ты не против, если я сяду здесь?",
+      "category": "general"
+    },
+    {
+      "en": "No, I don't mind.",
+      "ru": "Нет, я не против.",
+      "category": "general"
+    },
+    {
+      "en": "Yes, I do.",
+      "ru": "Да, я против.",
+      "category": "general"
+    },
+    {
+      "en": "I'd rather you didn't.",
+      "ru": "Я бы предпочёл, чтобы ты этого не делал.",
+      "category": "general"
     }
   ]
 }

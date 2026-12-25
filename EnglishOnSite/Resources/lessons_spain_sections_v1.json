@@ -10,9 +10,13 @@
       "lesson_ids": [
         "spain-airport-01",
         "spain-airport-02",
-        "spain-airport-03"
+        "spain-airport-03",
+        "spain-b1-airport-01",
+        "spain-b2-car-01",
+        "spain-c1-car-01",
+        "spain-airport-c2-gap"
       ],
-      "lesson_count": 3
+      "lesson_count": 7
     },
     {
       "id": "spain-hostel",
@@ -21,9 +25,13 @@
       "track": "spain",
       "lesson_ids": [
         "spain-hostel-01",
-        "spain-hostel-02"
+        "spain-hostel-02",
+        "spain-b1-hostel-01",
+        "spain-b2-hostel-01",
+        "spain-c2-hostel-01",
+        "spain-hostel-c1-gap"
       ],
-      "lesson_count": 2
+      "lesson_count": 6
     },
     {
       "id": "spain-docs",
@@ -32,9 +40,14 @@
       "track": "spain",
       "lesson_ids": [
         "spain-docs-01",
-        "spain-docs-02"
+        "spain-docs-02",
+        "spain-b1-docs-01",
+        "spain-b2-docs-01",
+        "spain-c1-docs-01",
+        "spain-c2-docs-01",
+        "spain-documents-a1-gap"
       ],
-      "lesson_count": 2
+      "lesson_count": 7
     },
     {
       "id": "spain-food",
@@ -43,9 +56,13 @@
       "track": "spain",
       "lesson_ids": [
         "spain-food-01",
-        "spain-food-02"
+        "spain-food-02",
+        "spain-b1-food-01",
+        "spain-food-b2-gap",
+        "spain-food-c1-gap",
+        "spain-food-c2-gap"
       ],
-      "lesson_count": 2
+      "lesson_count": 6
     },
     {
       "id": "spain-city",
@@ -54,9 +71,13 @@
       "track": "spain",
       "lesson_ids": [
         "spain-city-01",
-        "spain-city-02"
+        "spain-city-02",
+        "spain-b1-city-01",
+        "spain-b2-city-01",
+        "spain-city-c1-gap",
+        "spain-city-c2-gap"
       ],
-      "lesson_count": 2
+      "lesson_count": 6
     },
     {
       "id": "spain-help",
@@ -65,9 +86,14 @@
       "track": "spain",
       "lesson_ids": [
         "spain-help-01",
-        "spain-help-02"
+        "spain-help-02",
+        "spain-b1-help-01",
+        "spain-help-a2-gap",
+        "spain-help-b2-gap",
+        "spain-help-c1-gap",
+        "spain-help-c2-gap"
       ],
-      "lesson_count": 2
+      "lesson_count": 7
     }
   ],
   "lessons": [
@@ -78,7 +104,8 @@
       "tags": [
         "spain",
         "airport",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Валенсия, аэропорт. Нужно найти выход и багаж.",
       "your_role": "traveler",
@@ -93,7 +120,7 @@
         },
         {
           "en": "La cinta número tres, a la derecha.",
-          "ru": "Лента номер три, направо.",
+          "ru": "Лента номер три, справа.",
           "role": "staff",
           "tip_ru": null,
           "practice": false
@@ -167,7 +194,8 @@
         "spain",
         "airport",
         "car",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Стойка аренды в аэропорту VLC.",
       "your_role": "traveler",
@@ -196,21 +224,21 @@
         },
         {
           "en": "Perfecto. ¿Quiere cobertura completa?",
-          "ru": "Отлично. Нужна полная страховка?",
+          "ru": "Отлично. Нужно полное покрытие?",
           "role": "agent",
-          "tip_ru": "cobertura = страховка/покрытие",
+          "tip_ru": "cobertura = покрытие",
           "practice": false
         },
         {
           "en": "Sí, la cobertura completa, por favor.",
-          "ru": "Да, полную страховку, пожалуйста.",
+          "ru": "Да, полное покрытие, пожалуйста.",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "El coche está en la zona B. Le acompaño con las llaves.",
-          "ru": "Машина в зоне B. Пройдём с ключами.",
+          "ru": "Машина в зоне B. Я провожу вас с ключами.",
           "role": "agent",
           "tip_ru": null,
           "practice": false
@@ -256,7 +284,8 @@
         "spain",
         "airport",
         "taxi",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Очередь такси у аэропорта.",
       "your_role": "traveler",
@@ -285,7 +314,7 @@
         },
         {
           "en": "De acuerdo. ¿Va con maletas?",
-          "ru": "Хорошо. С чемоданами?",
+          "ru": "Хорошо. Вы с чемоданами?",
           "role": "driver",
           "tip_ru": null,
           "practice": false
@@ -299,9 +328,9 @@
         },
         {
           "en": "Suba. ¿Prefiere autopista?",
-          "ru": "Садитесь. По трассе?",
+          "ru": "Садитесь. Предпочитаете автомагистраль?",
           "role": "driver",
-          "tip_ru": "autopista = платная трасса",
+          "tip_ru": "autopista = автомагистраль",
           "practice": false
         },
         {
@@ -344,7 +373,8 @@
       "tags": [
         "spain",
         "hostel",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Ресепшен хостела вечером после прилёта.",
       "your_role": "traveler",
@@ -359,7 +389,7 @@
         },
         {
           "en": "¿Me deja el pasaporte un momento?",
-          "ru": "Оставите паспорт на минуту?",
+          "ru": "Дадите паспорт на минуту?",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -387,7 +417,7 @@
         },
         {
           "en": "De ocho a diez. La cocina está libre todo el día.",
-          "ru": "С восьми до десяти. Кухня весь день.",
+          "ru": "С восьми до десяти. Кухня свободна весь день.",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -432,7 +462,8 @@
       "tags": [
         "spain",
         "hostel",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Утро в хостеле: ключи, полотенца, хранение.",
       "your_role": "traveler",
@@ -474,8 +505,8 @@
           "practice": true
         },
         {
-          "en": "Antes de las once. Si quiere tarde, diga y vemos.",
-          "ru": "До одиннадцати. Если нужно позже — скажите, посмотрим.",
+          "en": "Antes de las once. Si quiere dejarla más tarde, dígalo y lo vemos.",
+          "ru": "До одиннадцати. Если хотите освободить номер позже, скажите, и мы посмотрим.",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -489,7 +520,7 @@
         },
         {
           "en": "Hay una papelería a dos calles. Abre a las nueve.",
-          "ru": "Канцтовары через две улицы. Открывается в девять.",
+          "ru": "Канцелярский магазин через две улицы. Открывается в девять.",
           "role": "receptionist",
           "tip_ru": null,
           "practice": false
@@ -520,7 +551,8 @@
       "tags": [
         "spain",
         "documents",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Офис «Документ» / выдача ID в Валенсии.",
       "your_role": "traveler",
@@ -608,7 +640,8 @@
       "tags": [
         "spain",
         "documents",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Нужна копия или уточнение на стойке.",
       "your_role": "traveler",
@@ -616,7 +649,7 @@
       "lines": [
         {
           "en": "Perdone, ¿me puede dar una copia sellada?",
-          "ru": "Извините, можете дать заверенную копию?",
+          "ru": "Извините, можете дать копию с печатью?",
           "role": "traveler",
           "tip_ru": "copia sellada = с печатью",
           "practice": true
@@ -696,7 +729,8 @@
       "tags": [
         "spain",
         "food",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Небольшое кафе в Валенсии.",
       "your_role": "traveler",
@@ -784,7 +818,8 @@
       "tags": [
         "spain",
         "food",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Конец обеда: счёт, картой, без глютена.",
       "your_role": "traveler",
@@ -872,22 +907,23 @@
       "tags": [
         "spain",
         "city",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "На улице рядом с Nuevo Centro.",
       "your_role": "traveler",
       "partner_role": "local",
       "lines": [
         {
-          "en": "Perdona, ¿cómo llego a Avenida de Pius XII?",
-          "ru": "Извините, как пройти на Avenida de Pius XII?",
+          "en": "Perdona, ¿cómo llego a la avenida de Pius XII?",
+          "ru": "Извините, как пройти на авениду Пия XII?",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
         },
         {
           "en": "Siga todo recto dos manzanas y gire a la izquierda.",
-          "ru": "Прямо две квартала и налево.",
+          "ru": "Идите прямо два квартала и поверните налево.",
           "role": "local",
           "tip_ru": "manzana = квартал",
           "practice": false
@@ -961,7 +997,8 @@
         "spain",
         "city",
         "car",
-        "dialogue"
+        "dialogue",
+        "A2"
       ],
       "scene_ru": "Парковка в городе, вопрос про оплату.",
       "your_role": "traveler",
@@ -1050,7 +1087,8 @@
         "spain",
         "help",
         "pharmacy",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Аптека: голова, желудок, безрецептурное.",
       "your_role": "traveler",
@@ -1071,8 +1109,8 @@
           "practice": false
         },
         {
-          "en": "Solo dolor. También un poco de estómago.",
-          "ru": "Только боль. И немного желудок.",
+          "en": "Solo dolor. También me duele un poco el estómago.",
+          "ru": "Только боль. И немного болит желудок.",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
@@ -1138,7 +1176,8 @@
       "tags": [
         "spain",
         "help",
-        "dialogue"
+        "dialogue",
+        "A1"
       ],
       "scene_ru": "Потерял телефон или карту — короткие фразы.",
       "your_role": "traveler",
@@ -1188,7 +1227,7 @@
         },
         {
           "en": "Wifi, por favor. ¿El número de emergencias?",
-          "ru": "Вайфай, пожалуйста. Номер экстренных?",
+          "ru": "Вайфай, пожалуйста. Номер экстренной службы?",
           "role": "traveler",
           "tip_ru": null,
           "practice": true
@@ -1212,12 +1251,1858 @@
         },
         {
           "en": "¿El número de emergencias?",
-          "ru": "Номер экстренных?"
+          "ru": "Номер экстренной службы?"
         }
       ],
       "created_by": "pack_spain",
       "topic_raw": "help",
       "order": 1
+    },
+    {
+      "id": "spain-b1-airport-01",
+      "title_ru": "B1 · задержка рейса",
+      "title_en": "B1 · retraso del vuelo",
+      "tags": [
+        "spain",
+        "airport",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Рейс задерживают. Нужно узнать причину и новый выход.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Perdone, mi vuelo a Dublín lleva una hora de retraso. ¿Sabe el motivo?",
+          "ru": "Извините, мой рейс в Дублин задерживается на час. Вы знаете причину?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Hay mal tiempo en Dublín. La nueva salida está prevista a las 18:40.",
+          "ru": "В Дублине плохая погода. Новый вылет назначен на 18:40.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Cambiará también la puerta de embarque?",
+          "ru": "Выход на посадку тоже изменится?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Todavía no. Mire las pantallas dentro de veinte minutos.",
+          "ru": "Пока нет. Посмотрите на табло через двадцать минут.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si pierdo el enlace, ¿la aerolínea me pone en otro vuelo?",
+          "ru": "Если я опоздаю на стыковку, авиакомпания посадит меня на другой рейс?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, vaya al mostrador de la aerolínea con su tarjeta de embarque.",
+          "ru": "Да, подойдите к стойке авиакомпании с посадочным талоном.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Sabe el motivo del retraso?",
+          "ru": "Вы знаете причину задержки?"
+        },
+        {
+          "en": "¿Cambiará la puerta de embarque?",
+          "ru": "Выход на посадку изменится?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 20
+    },
+    {
+      "id": "spain-b1-hostel-01",
+      "title_ru": "B1 · проблема в номере",
+      "title_en": "B1 · problema en la habitación",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "В номере не работает душ. Нужно попросить решение.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Buenas tardes. La ducha de mi habitación no funciona desde esta mañana.",
+          "ru": "Добрый день. Душ в моём номере не работает с сегодняшнего утра.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Lo siento. ¿Ha probado a abrir del todo el grifo de agua caliente?",
+          "ru": "Извините. Вы пробовали полностью открыть кран горячей воды?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, y sigue saliendo fría. ¿Pueden cambiarme de habitación?",
+          "ru": "Да, и вода всё равно идёт холодная. Можете переселить меня в другой номер?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Ahora mismo solo queda una habitación libre en la segunda planta.",
+          "ru": "Сейчас свободен только один номер на втором этаже.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "De acuerdo. ¿Puedo dejar las maletas allí antes de las ocho?",
+          "ru": "Хорошо. Можно оставить чемоданы там до восьми?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. Le doy la llave nueva y aviso al técnico.",
+          "ru": "Да. Я дам вам новый ключ и сообщу мастеру.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "La ducha no funciona.",
+          "ru": "Душ не работает."
+        },
+        {
+          "en": "¿Pueden cambiarme de habitación?",
+          "ru": "Можете переселить меня в другой номер?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 21
+    },
+    {
+      "id": "spain-b1-food-01",
+      "title_ru": "B1 · ошибка в счёте",
+      "title_en": "B1 · error en la cuenta",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "В счёте лишнее блюдо. Нужно спокойно это объяснить.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Perdone, en la cuenta aparece un plato que no hemos pedido.",
+          "ru": "Извините, в счёте есть блюдо, которое мы не заказывали.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Déjeme ver. Aquí pone ensalada y dos cafés.",
+          "ru": "Дайте посмотреть. Здесь указаны салат и два кофе.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "La ensalada no es nuestra. Nosotros pedimos la sopa y el pescado.",
+          "ru": "Салат не наш. Мы заказывали суп и рыбу.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tiene razón. Quito la ensalada y le traigo la cuenta corregida.",
+          "ru": "Вы правы. Я уберу салат и принесу исправленный счёт.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Gracias. ¿El servicio está incluido en el total?",
+          "ru": "Спасибо. Обслуживание включено в итог?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No. El servicio no está incluido; la propina es voluntaria.",
+          "ru": "Нет. Обслуживание не включено; чаевые по желанию.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Este plato no lo hemos pedido.",
+          "ru": "Это блюдо мы не заказывали."
+        },
+        {
+          "en": "¿El servicio está incluido?",
+          "ru": "Обслуживание включено?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 22
+    },
+    {
+      "id": "spain-b1-city-01",
+      "title_ru": "B1 · улица перекрыта",
+      "title_en": "B1 · calle cortada",
+      "tags": [
+        "spain",
+        "city",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Прямой путь закрыт. Нужно узнать обход.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Perdone, ¿puedo seguir recto hasta la estación?",
+          "ru": "Извините, можно идти прямо до вокзала?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Hoy no. La calle está cortada por obras hasta el viernes.",
+          "ru": "Сегодня нет. Улица перекрыта из-за работ до пятницы.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Qué camino me recomienda si voy a pie?",
+          "ru": "Какой путь вы посоветуете, если я иду пешком?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Gire a la derecha, cruce el puente y siga las señales de la estación.",
+          "ru": "Поверните направо, перейдите мост и идите по указателям на вокзал.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Tardaré más de quince minutos?",
+          "ru": "Это займёт больше пятнадцати минут?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Unos veinte, porque el desvío es un poco más largo.",
+          "ru": "Около двадцати, потому что обход немного длиннее.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "La calle está cortada.",
+          "ru": "Улица перекрыта."
+        },
+        {
+          "en": "¿Qué camino me recomienda?",
+          "ru": "Какой путь вы посоветуете?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 23
+    },
+    {
+      "id": "spain-b1-help-01",
+      "title_ru": "B1 · симптомы в аптеке",
+      "title_en": "B1 · síntomas en la farmacia",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Нужно точно описать симптомы и понять, как принимать лекарство.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Buenos días. Desde anoche tengo dolor de garganta y un poco de fiebre.",
+          "ru": "Доброе утро. Со вчерашнего вечера у меня болит горло и есть небольшая температура.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Le duele al tragar o también tiene tos?",
+          "ru": "Больно глотать или есть ещё кашель?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Me duele al tragar. No tengo tos y no soy alérgico a ningún medicamento.",
+          "ru": "Больно глотать. Кашля нет, и аллергии на лекарства у меня нет.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puede tomar este medicamento cada ocho horas, después de comer.",
+          "ru": "Это лекарство можно принимать каждые восемь часов, после еды.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Debo dejar de tomarlo si mañana me encuentro mejor?",
+          "ru": "Нужно ли прекратить приём, если завтра мне станет лучше?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Si la fiebre sigue más de dos días, vaya al médico.",
+          "ru": "Если температура держится больше двух дней, идите к врачу.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Me duele la garganta.",
+          "ru": "У меня болит горло."
+        },
+        {
+          "en": "¿Cada cuántas horas lo tomo?",
+          "ru": "Каждые сколько часов его принимать?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 24
+    },
+    {
+      "id": "spain-b1-docs-01",
+      "title_ru": "B1 · запись на другой день",
+      "title_en": "B1 · cambiar la cita",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Не получается прийти в назначенное время. Нужно перенести запись.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Buenos días. Tengo cita hoy a las diez, pero no podré llegar a tiempo.",
+          "ru": "Доброе утро. У меня запись сегодня на десять, но я не смогу прийти вовремя.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Quiere cambiarla para otro día de esta semana?",
+          "ru": "Хотите перенести её на другой день этой недели?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, si es posible, el jueves por la mañana.",
+          "ru": "Да, если можно, на четверг утром.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El jueves hay un hueco a las nueve y media.",
+          "ru": "В четверг есть свободное время в половине десятого.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Perfecto. ¿Tengo que traer los mismos documentos?",
+          "ru": "Отлично. Нужно принести те же документы?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí: pasaporte, resguardo y la confirmación de la cita.",
+          "ru": "Да: паспорт, талон и подтверждение записи.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "No podré llegar a tiempo.",
+          "ru": "Я не смогу прийти вовремя."
+        },
+        {
+          "en": "¿Tengo que traer los mismos documentos?",
+          "ru": "Нужно принести те же документы?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 25
+    },
+    {
+      "id": "spain-b2-car-01",
+      "title_ru": "B2 · франшиза и страховка",
+      "title_en": "B2 · franquicia y seguro",
+      "tags": [
+        "spain",
+        "airport",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "На стойке аренды объясняют франшизу и что входит в покрытие.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Antes de firmar, ¿puede explicarme qué cubre exactamente la franquicia?",
+          "ru": "Прежде чем подписать, можете объяснить, что именно покрывает франшиза?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "La franquicia es la cantidad máxima que usted paga si hay daños.",
+          "ru": "Франшиза — это максимальная сумма, которую вы платите, если есть повреждения.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si contrato la cobertura completa, ¿la franquicia queda a cero?",
+          "ru": "Если я оформлю полное покрытие, франшиза станет нулевой?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Queda a cero, salvo negligencia o conducción fuera de las condiciones del contrato.",
+          "ru": "Станет нулевой, кроме случаев небрежности или вождения с нарушением условий договора.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿El seguro incluye asistencia en carretera las veinticuatro horas?",
+          "ru": "Страховка включает помощь на дороге круглосуточно?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, el teléfono de asistencia está en la primera página del contrato.",
+          "ru": "Да, телефон помощи указан на первой странице договора.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Qué cubre la franquicia?",
+          "ru": "Что покрывает франшиза?"
+        },
+        {
+          "en": "¿El seguro incluye asistencia en carretera?",
+          "ru": "Страховка включает помощь на дороге?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 30
+    },
+    {
+      "id": "spain-b2-docs-01",
+      "title_ru": "B2 · официальная копия",
+      "title_en": "B2 · copia oficial",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужна заверенная копия и объяснение, зачем она нужна.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Necesito una copia compulsada del documento, porque el banco no acepta una fotocopia simple.",
+          "ru": "Мне нужна заверенная копия документа, потому что банк не принимает простую ксерокопию.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Para compulsarla tiene que presentar el original y el resguardo del pago.",
+          "ru": "Чтобы её заверить, нужно предъявить оригинал и квитанцию об оплате.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿La compulsa tiene validez solo en esta comunidad o en toda España?",
+          "ru": "Заверение действует только в этом автономном сообществе или по всей Испании?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tiene validez en toda España. El plazo habitual es de un día laborable.",
+          "ru": "Действует по всей Испании. Обычный срок — один рабочий день.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si el banco pide también una traducción, ¿la hacen ustedes?",
+          "ru": "Если банк попросит ещё перевод, вы его делаете?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No. La traducción jurada tiene que hacerla un traductor autorizado.",
+          "ru": "Нет. Присяжный перевод должен сделать уполномоченный переводчик.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Necesito una copia compulsada.",
+          "ru": "Мне нужна заверенная копия."
+        },
+        {
+          "en": "¿Qué plazo tiene?",
+          "ru": "Какой у этого срок?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 31
+    },
+    {
+      "id": "spain-b2-hostel-01",
+      "title_ru": "B2 · спор из-за оплаты",
+      "title_en": "B2 · reclamación del pago",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Списали лишнюю ночь. Нужно спокойно оспорить оплату.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "En el extracto aparece una noche más de las que reservé.",
+          "ru": "В выписке указана ещё одна ночь сверх тех, что я бронировал.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Voy a revisar la reserva. ¿Me dice el número y las fechas exactas?",
+          "ru": "Я проверю бронь. Назовите номер и точные даты?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Reservé del 11 al 14, es decir, tres noches, y me han cobrado cuatro.",
+          "ru": "Я бронировал с 11-го по 14-е, то есть три ночи, а с меня взяли за четыре.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tiene razón. El cargo extra se debe a un error de fecha en el sistema.",
+          "ru": "Вы правы. Лишнее списание связано с ошибкой даты в системе.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Cuánto tardará la devolución en llegar a la tarjeta?",
+          "ru": "Сколько времени займёт возврат на карту?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Entre tres y cinco días laborables. Le doy un justificante por escrito.",
+          "ru": "От трёх до пяти рабочих дней. Я дам вам письменное подтверждение.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Me han cobrado una noche de más.",
+          "ru": "С меня взяли оплату за лишнюю ночь."
+        },
+        {
+          "en": "¿Cuánto tardará la devolución?",
+          "ru": "Сколько займёт возврат?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 32
+    },
+    {
+      "id": "spain-b2-city-01",
+      "title_ru": "B2 · штраф за парковку",
+      "title_en": "B2 · multa de aparcamiento",
+      "tags": [
+        "spain",
+        "city",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Пришёл штраф. Нужно понять срок и как его оплатить или обжаловать.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "He recibido esta multa, pero el ticket estaba visible en el parabrisas.",
+          "ru": "Я получил этот штраф, но талон был виден на лобовом стекле.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Conserva el ticket y una foto del coche en ese momento?",
+          "ru": "У вас сохранился талон и фото машины в тот момент?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí. El ticket era válido hasta las ocho y la multa es de las siete y media.",
+          "ru": "Да. Талон действовал до восьми, а штраф выписан в половине восьмого.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Entonces puede presentar una reclamación en el plazo de veinte días.",
+          "ru": "Тогда вы можете подать жалобу в течение двадцати дней.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si la presento, ¿tengo que pagar la multa mientras la revisan?",
+          "ru": "Если я её подам, нужно ли платить штраф, пока её рассматривают?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No es obligatorio, pero si la reclamación se rechaza, el importe puede aumentar.",
+          "ru": "Это не обязательно, но если жалобу отклонят, сумма может вырасти.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "El ticket estaba visible.",
+          "ru": "Талон был виден."
+        },
+        {
+          "en": "¿Cuál es el plazo para reclamar?",
+          "ru": "Какой срок для жалобы?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 33
+    },
+    {
+      "id": "spain-c1-car-01",
+      "title_ru": "C1 · условия договора аренды",
+      "title_en": "C1 · condiciones del contrato",
+      "tags": [
+        "spain",
+        "airport",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно уточнить ограничения договора до подписи.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Antes de firmar, quisiera que me aclarara las restricciones de circulación que figuran en el contrato.",
+          "ru": "Прежде чем подписать, я хотел бы, чтобы вы разъяснили ограничения на поездки, указанные в договоре.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No puede sacar el vehículo de la península sin autorización previa por escrito.",
+          "ru": "Нельзя вывозить автомобиль за пределы полуострова без предварительного письменного разрешения.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si surge una avería fuera del horario de la oficina, ¿a quién debo dirigirme?",
+          "ru": "Если поломка случится вне часов работы офиса, к кому мне обращаться?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Debe llamar a asistencia en carretera. No autorice ninguna reparación sin su visto bueno.",
+          "ru": "Нужно позвонить в службу помощи на дороге. Не разрешайте никакой ремонт без их одобрения.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Queda constancia por escrito de los daños que ya tiene el coche?",
+          "ru": "Уже имеющиеся повреждения машины зафиксированы письменно?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. Revise el parte, firme solo si está de acuerdo y conserve una copia.",
+          "ru": "Да. Проверьте акт, подписывайте только если согласны и сохраните копию.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Quisiera que me aclarara las restricciones.",
+          "ru": "Я хотел бы, чтобы вы разъяснили ограничения."
+        },
+        {
+          "en": "¿Queda constancia de los daños?",
+          "ru": "Повреждения зафиксированы?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 40
+    },
+    {
+      "id": "spain-c1-docs-01",
+      "title_ru": "C1 · отказ и обжалование",
+      "title_en": "C1 · denegación y recurso",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "В выдаче документа отказали. Нужно понять причину и срок обжалования.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Me han denegado la solicitud y necesito conocer el motivo exacto por escrito.",
+          "ru": "Мне отказали в заявлении, и мне нужно узнать точную причину письменно.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El motivo figura en la resolución. Puede solicitar una copia en este mostrador.",
+          "ru": "Причина указана в решении. Копию можно запросить у этой стойки.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Cuál es el plazo para presentar un recurso y ante qué organismo se presenta?",
+          "ru": "Какой срок для подачи жалобы и в какой орган она подаётся?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Dispone de un mes desde la notificación. El recurso se presenta ante el mismo organismo.",
+          "ru": "У вас есть месяц с момента уведомления. Жалоба подаётся в тот же орган.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si el recurso se desestima, ¿puedo acudir después a la vía judicial?",
+          "ru": "Если жалобу отклонят, могу ли я потом обратиться в суд?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, pero conviene que un profesional revise el expediente antes de iniciar ese paso.",
+          "ru": "Да, но перед этим шагом стоит, чтобы специалист проверил дело.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Necesito conocer el motivo por escrito.",
+          "ru": "Мне нужно узнать причину письменно."
+        },
+        {
+          "en": "¿Cuál es el plazo para presentar un recurso?",
+          "ru": "Какой срок для подачи жалобы?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 41
+    },
+    {
+      "id": "spain-c2-hostel-01",
+      "title_ru": "C2 · письменная претензия",
+      "title_en": "C2 · reclamación formal",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно сформулировать официальную претензию и попросить ответ.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Solicito que conste por escrito que la habitación no reunía las condiciones acordadas en la reserva.",
+          "ru": "Прошу письменно зафиксировать, что номер не соответствовал условиям, согласованным при бронировании.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Podemos registrar la reclamación, pero necesito que detalle los hechos y las fechas.",
+          "ru": "Мы можем зарегистрировать претензию, но мне нужно, чтобы вы подробно изложили факты и даты.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "La calefacción no funcionó las tres noches, pese a que lo comuniqué el primer día.",
+          "ru": "Отопление не работало все три ночи, хотя я сообщил об этом в первый день.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Queda anotado. La dirección responderá en un plazo máximo de diez días hábiles.",
+          "ru": "Записано. Руководство ответит не позднее чем через десять рабочих дней.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Les agradecería que la respuesta indique si procede una compensación y en qué cuantía.",
+          "ru": "Я был бы признателен, если в ответе будет указано, полагается ли компенсация и в каком размере.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Así se lo trasladaremos. Conserve este justificante por si necesita aportarlo después.",
+          "ru": "Мы так и передадим. Сохраните это подтверждение на случай, если потом нужно будет его предъявить.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Solicito que conste por escrito.",
+          "ru": "Прошу зафиксировать это письменно."
+        },
+        {
+          "en": "¿En qué plazo responderán?",
+          "ru": "В какой срок вы ответите?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 42
+    },
+    {
+      "id": "spain-c2-docs-01",
+      "title_ru": "C2 · доступ к делу",
+      "title_en": "C2 · acceso al expediente",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно запросить доступ к делу и понять ограничения.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Solicito acceso al expediente, en la medida en que la normativa me lo permita como interesado.",
+          "ru": "Прошу предоставить доступ к делу в той мере, в какой правила позволяют это мне как заинтересованному лицу.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Debe presentar la solicitud por escrito e identificarse. El acceso puede ser parcial.",
+          "ru": "Нужно подать заявление письменно и удостоверить личность. Доступ может быть частичным.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si se me deniega alguna parte, ¿la resolución debe motivar esa limitación?",
+          "ru": "Если в какой-то части мне откажут, должно ли решение обосновать это ограничение?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. La denegación parcial tiene que indicar el fundamento y el plazo para recurrir.",
+          "ru": "Да. Частичный отказ должен указать основание и срок для обжалования.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Puedo obtener copia de los documentos a los que se me permita acceder?",
+          "ru": "Могу ли я получить копию документов, к которым мне разрешат доступ?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, previo pago de la tasa, salvo que una norma establezca la gratuidad.",
+          "ru": "Да, после оплаты сбора, если норма не устанавливает бесплатность.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Solicito acceso al expediente.",
+          "ru": "Прошу предоставить доступ к делу."
+        },
+        {
+          "en": "¿Puedo obtener copia?",
+          "ru": "Могу ли я получить копию?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 43
+    },
+    {
+      "id": "spain-airport-c2-gap",
+      "title_ru": "C2 · отказ пересмотреть списание за повреждение",
+      "title_en": "C2 · negativa a revisar el cargo por daños",
+      "tags": [
+        "spain",
+        "airport",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "При возврате машины списывают плату за повреждение, которое уже было указано при выдаче.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Solicito que revisen la negativa, porque el parte de entrega ya recogía el daño que ahora se me imputa.",
+          "ru": "Прошу пересмотреть отказ, потому что в акте выдачи уже было указано повреждение, которое мне теперь вменяют.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El parte de devolución lo describe como un daño nuevo.",
+          "ru": "Акт возврата описывает его как новое повреждение.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Entonces compare las fotografías de entrega y de devolución antes de mantener el cargo.",
+          "ru": "Тогда сравните фотографии выдачи и возврата, прежде чем оставлять списание.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puedo pedir esa comparación, pero no puedo anular el cargo yo solo.",
+          "ru": "Я могу запросить это сравнение, но сам не могу отменить списание.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Le agradecería que la solicitud quede registrada y que la respuesta indique el motivo por escrito.",
+          "ru": "Я был бы признателен, если бы запрос зарегистрировали и в ответе письменно указали причину.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Queda registrada. Le responderemos cuando se hayan comparado las fotografías.",
+          "ru": "Запрос зарегистрирован. Мы ответим вам, когда фотографии будут сравнены.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Solicito que revisen la negativa, porque el parte de entrega ya recogía el daño que ahora se me imputa.",
+          "ru": "Прошу пересмотреть отказ, потому что в акте выдачи уже было указано повреждение, которое мне теперь вменяют."
+        },
+        {
+          "en": "Entonces compare las fotografías de entrega y de devolución antes de mantener el cargo.",
+          "ru": "Тогда сравните фотографии выдачи и возврата, прежде чем оставлять списание."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "airport",
+      "order": 50
+    },
+    {
+      "id": "spain-hostel-c1-gap",
+      "title_ru": "C1 · спор о ночной оплате",
+      "title_en": "C1 · reclamación del recargo nocturno",
+      "tags": [
+        "spain",
+        "hostel",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно оспорить ночную доплату, которой не было в брони.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "En la reserva no figuraba ningún recargo nocturno, y aun así se ha cobrado.",
+          "ru": "В брони не была указана никакая ночная доплата, и тем не менее её списали.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El recargo se aplica si la llegada es después de medianoche.",
+          "ru": "Доплата применяется, если прибытие после полуночи.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Llegué a las once y media, y el registro de entrada lo confirma. El recargo no debería aplicarse.",
+          "ru": "Я прибыл в половине двенадцатого, и запись о заселении это подтверждает. Доплату не следует применять.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Voy a revisar el registro.",
+          "ru": "Я проверю запись.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si el registro confirma la hora, le pido que anule el recargo y me lo confirme por escrito.",
+          "ru": "Если запись подтверждает время, прошу отменить доплату и подтвердить это письменно.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El registro confirma las once y media. Anulo el recargo y le doy el justificante.",
+          "ru": "Запись подтверждает половину двенадцатого. Я отменяю доплату и даю вам подтверждение.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "En la reserva no figuraba ningún recargo nocturno, y aun así se ha cobrado.",
+          "ru": "В брони не была указана никакая ночная доплата, и тем не менее её списали."
+        },
+        {
+          "en": "Llegué a las once y media, y el registro de entrada lo confirma. El recargo no debería aplicarse.",
+          "ru": "Я прибыл в половине двенадцатого, и запись о заселении это подтверждает. Доплату не следует применять."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "hostel",
+      "order": 50
+    },
+    {
+      "id": "spain-documents-a1-gap",
+      "title_ru": "A1 · спросить, где стойка",
+      "title_en": "A1 · preguntar por el mostrador",
+      "tags": [
+        "spain",
+        "documents",
+        "dialogue",
+        "A1"
+      ],
+      "scene_ru": "Нужно спросить, где стойка и какой документ показать.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Buenos días. ¿Dónde está el mostrador de documentos?",
+          "ru": "Доброе утро. Где стойка документов?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Al fondo, a la derecha.",
+          "ru": "В глубине, справа.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Necesito cita?",
+          "ru": "Мне нужна предварительная запись?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí. ¿Tiene la confirmación?",
+          "ru": "Да. У вас есть подтверждение?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, aquí está.",
+          "ru": "Да, вот оно.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Gracias. Espere cuando llamen su número.",
+          "ru": "Спасибо. Подождите, когда назовут ваш номер.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Buenos días. ¿Dónde está el mostrador de documentos?",
+          "ru": "Доброе утро. Где стойка документов?"
+        },
+        {
+          "en": "¿Necesito cita?",
+          "ru": "Мне нужна предварительная запись?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "documents",
+      "order": 50
+    },
+    {
+      "id": "spain-food-b2-gap",
+      "title_ru": "B2 · счёт и аллергия",
+      "title_en": "B2 · cuenta y alergia",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно проверить счёт и подтвердить, что блюдо безопасно при аллергии.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Antes de pagar, ¿puede confirmar que este plato se preparó sin frutos secos?",
+          "ru": "Прежде чем платить, можете подтвердить, что это блюдо приготовили без орехов?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, la cocina lo preparó aparte.",
+          "ru": "Да, кухня приготовила его отдельно.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Gracias. En la cuenta también aparece un postre que no pedí.",
+          "ru": "Спасибо. В счёте также есть десерт, который я не заказывал.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Tiene razón. Lo quito ahora.",
+          "ru": "Вы правы. Я сейчас его уберу.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Puede traerme la cuenta corregida?",
+          "ru": "Можете принести исправленный счёт?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Aquí tiene. El total ya está corregido.",
+          "ru": "Вот. Итог уже исправлен.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Antes de pagar, ¿puede confirmar que este plato se preparó sin frutos secos?",
+          "ru": "Прежде чем платить, можете подтвердить, что это блюдо приготовили без орехов?"
+        },
+        {
+          "en": "Gracias. En la cuenta también aparece un postre que no pedí.",
+          "ru": "Спасибо. В счёте также есть десерт, который я не заказывал."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 50
+    },
+    {
+      "id": "spain-food-c1-gap",
+      "title_ru": "C1 · просьба зафиксировать ошибку",
+      "title_en": "C1 · dejar constancia del error",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно попросить зафиксировать ошибку кухни письменно.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Quiero que quede constancia de que el plato llegó con un ingrediente que yo había excluido por alergia.",
+          "ru": "Я хочу, чтобы было зафиксировано, что блюдо принесли с ингредиентом, который я исключил из-за аллергии.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "La cocina dice que fue un error de montaje.",
+          "ru": "Кухня говорит, что это была ошибка при сборке блюда.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Lo acepto como explicación, pero necesito que el encargado lo anote y que no se cobre el plato.",
+          "ru": "Я принимаю это как объяснение, но мне нужно, чтобы ответственный это записал и чтобы блюдо не включали в счёт.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puedo retirar el plato de la cuenta.",
+          "ru": "Я могу убрать блюдо из счёта.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Gracias. También le pido una nota breve con la hora y lo ocurrido.",
+          "ru": "Спасибо. Также прошу короткую запись со временем и тем, что произошло.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Se la preparo ahora.",
+          "ru": "Я подготовлю её сейчас.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Quiero que quede constancia de que el plato llegó con un ingrediente que yo había excluido por alergia.",
+          "ru": "Я хочу, чтобы было зафиксировано, что блюдо принесли с ингредиентом, который я исключил из-за аллергии."
+        },
+        {
+          "en": "Lo acepto como explicación, pero necesito que el encargado lo anote y que no se cobre el plato.",
+          "ru": "Я принимаю это как объяснение, но мне нужно, чтобы ответственный это записал и чтобы блюдо не включали в счёт."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 50
+    },
+    {
+      "id": "spain-food-c2-gap",
+      "title_ru": "C2 · отказ признать риск",
+      "title_en": "C2 · negativa a reconocer el riesgo",
+      "tags": [
+        "spain",
+        "food",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно настоять на проверке, если ресторан не признаёт риск аллергии.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "No le pido una garantía absoluta. Le pido que la cocina confirme, antes de servir, que el plato no ha estado en contacto con frutos secos.",
+          "ru": "Я не прошу абсолютной гарантии. Я прошу, чтобы кухня до подачи подтвердила, что блюдо не контактировало с орехами.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No podemos garantizarlo al cien por cien.",
+          "ru": "Мы не можем гарантировать это на сто процентов.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Entonces no puedo aceptar el plato. Prefiero una alternativa que la cocina sí pueda confirmar.",
+          "ru": "Тогда я не могу принять это блюдо. Я предпочитаю вариант, который кухня действительно может подтвердить.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puedo ofrecer una ensalada preparada aparte.",
+          "ru": "Я могу предложить салат, приготовленный отдельно.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, siempre que confirmen que los utensilios también se han cambiado.",
+          "ru": "Да, при условии что подтвердят, что приборы тоже заменили.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Lo confirmo con la cocina y se lo digo antes de prepararla.",
+          "ru": "Я уточню это на кухне и скажу вам, прежде чем его готовить.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "No le pido una garantía absoluta. Le pido que la cocina confirme, antes de servir, que el plato no ha estado en contacto con frutos secos.",
+          "ru": "Я не прошу абсолютной гарантии. Я прошу, чтобы кухня до подачи подтвердила, что блюдо не контактировало с орехами."
+        },
+        {
+          "en": "Entonces no puedo aceptar el plato. Prefiero una alternativa que la cocina sí pueda confirmar.",
+          "ru": "Тогда я не могу принять это блюдо. Я предпочитаю вариант, который кухня действительно может подтвердить."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "food",
+      "order": 50
+    },
+    {
+      "id": "spain-city-c1-gap",
+      "title_ru": "C1 · обжаловать штраф",
+      "title_en": "C1 · recurrir una multa",
+      "tags": [
+        "spain",
+        "city",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно объяснить основание жалобы на штраф.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Presento esta reclamación porque el ticket estaba en vigor cuando se impuso la multa.",
+          "ru": "Я подаю эту жалобу, потому что талон действовал в момент, когда был выписан штраф.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Tiene el ticket y la hora exacta?",
+          "ru": "У вас есть талон и точное время?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí. El ticket cubría hasta las ocho, y la multa indica las siete y media.",
+          "ru": "Да. Талон действовал до восьми, а в штрафе указано половина восьмого.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puede dejar la documentación aquí.",
+          "ru": "Вы можете оставить документы здесь.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿Cuál es el plazo para recibir una respuesta?",
+          "ru": "Какой срок для получения ответа?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "La respuesta suele llegar en un mes.",
+          "ru": "Ответ обычно приходит в течение месяца.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Presento esta reclamación porque el ticket estaba en vigor cuando se impuso la multa.",
+          "ru": "Я подаю эту жалобу, потому что талон действовал в момент, когда был выписан штраф."
+        },
+        {
+          "en": "Sí. El ticket cubría hasta las ocho, y la multa indica las siete y media.",
+          "ru": "Да. Талон действовал до восьми, а в штрафе указано половина восьмого."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 50
+    },
+    {
+      "id": "spain-city-c2-gap",
+      "title_ru": "C2 · доступ к материалам штрафа",
+      "title_en": "C2 · acceso al expediente de la multa",
+      "tags": [
+        "spain",
+        "city",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно запросить материалы, на которых основан штраф.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Solicito acceso a las fotografías y al registro horario en los que se basa la multa, porque la documentación que tengo apunta a otra hora.",
+          "ru": "Прошу предоставить доступ к фотографиям и к записи времени, на которых основан штраф, потому что имеющиеся у меня документы указывают на другое время.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "El acceso puede solicitarse por escrito.",
+          "ru": "Доступ можно запросить письменно.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Entonces dejo la solicitud ahora. Si se deniega alguna parte, necesito que la denegación indique el motivo.",
+          "ru": "Тогда я оставляю заявление сейчас. Если в какой-либо части откажут, мне нужно, чтобы в отказе была указана причина.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "La solicitud queda registrada.",
+          "ru": "Заявление зарегистрировано.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿En qué plazo debo recibir la respuesta?",
+          "ru": "В какой срок я должен получить ответ?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "En el plazo indicado en el resguardo que le voy a entregar.",
+          "ru": "В срок, указанный в подтверждении, которое я вам сейчас выдам.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Solicito acceso a las fotografías y al registro horario en los que se basa la multa, porque la documentación que tengo apunta a otra hora.",
+          "ru": "Прошу предоставить доступ к фотографиям и к записи времени, на которых основан штраф, потому что имеющиеся у меня документы указывают на другое время."
+        },
+        {
+          "en": "Entonces dejo la solicitud ahora. Si se deniega alguna parte, necesito que la denegación indique el motivo.",
+          "ru": "Тогда я оставляю заявление сейчас. Если в какой-либо части откажут, мне нужно, чтобы в отказе была указана причина."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "city",
+      "order": 50
+    },
+    {
+      "id": "spain-help-a2-gap",
+      "title_ru": "A2 · лекарство и время приёма",
+      "title_en": "A2 · medicina y horario",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue",
+        "A2"
+      ],
+      "scene_ru": "Нужно понять, как принимать лекарство.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "¿Cada cuántas horas tomo esta medicina?",
+          "ru": "Каждые сколько часов принимать это лекарство?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Cada ocho horas, con agua.",
+          "ru": "Каждые восемь часов, запивая водой.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "¿La tomo antes o después de comer?",
+          "ru": "Принимать до еды или после?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Después de comer.",
+          "ru": "После еды.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Si mañana sigo igual, ¿vuelvo aquí o voy al médico?",
+          "ru": "Если завтра мне будет так же, вернуться сюда или идти к врачу?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Si no mejora, vaya al médico.",
+          "ru": "Если не станет лучше, идите к врачу.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "¿Cada cuántas horas tomo esta medicina?",
+          "ru": "Каждые сколько часов принимать это лекарство?"
+        },
+        {
+          "en": "¿La tomo antes o después de comer?",
+          "ru": "Принимать до еды или после?"
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 50
+    },
+    {
+      "id": "spain-help-b2-gap",
+      "title_ru": "B2 · потерянный документ",
+      "title_en": "B2 · documento perdido",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue",
+        "B2"
+      ],
+      "scene_ru": "Нужно объяснить, какой документ потерян и что уже сделано.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "He perdido el pasaporte y ya he avisado al hostal y a la policía local.",
+          "ru": "Я потерял паспорт и уже сообщил в хостел и в местную полицию.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Tiene el número de la denuncia?",
+          "ru": "У вас есть номер заявления?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Todavía no. Me lo darán esta tarde. Mientras tanto, necesito saber qué documento puedo mostrar.",
+          "ru": "Пока нет. Мне дадут его сегодня вечером. А пока мне нужно знать, какой документ я могу показать.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puede mostrar una copia y la denuncia cuando la tenga.",
+          "ru": "Вы можете показать копию и заявление, когда оно у вас будет.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Gracias. ¿Debo bloquear también la tarjeta si estaba con el pasaporte?",
+          "ru": "Спасибо. Нужно ли также заблокировать карту, если она была вместе с паспортом?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Sí, bloquéela si no la encuentra.",
+          "ru": "Да, заблокируйте её, если не найдёте.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "He perdido el pasaporte y ya he avisado al hostal y a la policía local.",
+          "ru": "Я потерял паспорт и уже сообщил в хостел и в местную полицию."
+        },
+        {
+          "en": "Todavía no. Me lo darán esta tarde. Mientras tanto, necesito saber qué documento puedo mostrar.",
+          "ru": "Пока нет. Мне дадут его сегодня вечером. А пока мне нужно знать, какой документ я могу показать."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 50
+    },
+    {
+      "id": "spain-help-c1-gap",
+      "title_ru": "C1 · уточнить противопоказание",
+      "title_en": "C1 · aclarar una contraindicación",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue",
+        "C1"
+      ],
+      "scene_ru": "Нужно уточнить, можно ли принимать лекарство вместе с другим.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Tomo otro medicamento cada mañana. ¿Puedo tomar este también, o debo consultar antes al médico?",
+          "ru": "Я принимаю другое лекарство каждое утро. Могу ли я принимать и это, или сначала нужно проконсультироваться с врачом?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "¿Qué medicamento toma por la mañana?",
+          "ru": "Какое лекарство вы принимаете утром?",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Un anticoagulante. Por eso no quiero mezclar nada sin confirmarlo.",
+          "ru": "Антикоагулянт. Поэтому я не хочу ничего смешивать без подтверждения.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "En ese caso, no tome este medicamento sin hablar antes con el médico.",
+          "ru": "В таком случае не принимайте это лекарство, не поговорив сначала с врачом.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "De acuerdo. ¿Hay algo que sí pueda tomar mientras tanto para el dolor?",
+          "ru": "Хорошо. Есть ли что-то, что я всё же могу принять пока от боли?",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Eso también debe confirmarlo el médico, precisamente por el anticoagulante.",
+          "ru": "Это тоже должен подтвердить врач, именно из-за антикоагулянта.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Tomo otro medicamento cada mañana. ¿Puedo tomar este también, o debo consultar antes al médico?",
+          "ru": "Я принимаю другое лекарство каждое утро. Могу ли я принимать и это, или сначала нужно проконсультироваться с врачом?"
+        },
+        {
+          "en": "Un anticoagulante. Por eso no quiero mezclar nada sin confirmarlo.",
+          "ru": "Антикоагулянт. Поэтому я не хочу ничего смешивать без подтверждения."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 50
+    },
+    {
+      "id": "spain-help-c2-gap",
+      "title_ru": "C2 · отказ выдать справку",
+      "title_en": "C2 · negativa a dar un justificante",
+      "tags": [
+        "spain",
+        "help",
+        "dialogue",
+        "C2"
+      ],
+      "scene_ru": "Нужно запросить письменное основание отказа.",
+      "your_role": "traveler",
+      "partner_role": "staff",
+      "lines": [
+        {
+          "en": "Solicito que la negativa a emitir el justificante quede motivada por escrito, porque la necesito para el seguro.",
+          "ru": "Прошу письменно обосновать отказ выдать справку, потому что она нужна мне для страховки.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "No emitimos justificantes para consultas sin receta.",
+          "ru": "Мы не выдаём справки по обращениям без рецепта.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Entiendo la norma, pero necesito que esa norma y su aplicación a mi caso consten por escrito.",
+          "ru": "Я понимаю правило, но мне нужно, чтобы это правило и его применение к моему случаю были изложены письменно.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Puedo darle una nota breve.",
+          "ru": "Я могу дать вам короткую запись.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Sí, por favor, con la fecha, la hora y el motivo de la negativa.",
+          "ru": "Да, пожалуйста, с датой, временем и причиной отказа.",
+          "role": "traveler",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Se la preparo ahora.",
+          "ru": "Я подготовлю её сейчас.",
+          "role": "staff",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Solicito que la negativa a emitir el justificante quede motivada por escrito, porque la necesito para el seguro.",
+          "ru": "Прошу письменно обосновать отказ выдать справку, потому что она нужна мне для страховки."
+        },
+        {
+          "en": "Entiendo la norma, pero necesito que esa norma y su aplicación a mi caso consten por escrito.",
+          "ru": "Я понимаю правило, но мне нужно, чтобы это правило и его применение к моему случаю были изложены письменно."
+        }
+      ],
+      "created_by": "pack_spain",
+      "topic_raw": "help",
+      "order": 50
     }
   ]
 }
