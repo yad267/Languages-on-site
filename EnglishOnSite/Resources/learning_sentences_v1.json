@@ -355,6 +355,31 @@
       "en": "Good work. / Nice one.",
       "ru": "Хорошая работа.",
       "category": "commands"
+    },
+    {
+      "en": "Do you mind?",
+      "ru": "Ты не против?",
+      "category": "general"
+    },
+    {
+      "en": "Do you mind if I sit here?",
+      "ru": "Ты не против, если я сяду здесь?",
+      "category": "general"
+    },
+    {
+      "en": "No, I don't mind.",
+      "ru": "Нет, я не против.",
+      "category": "general"
+    },
+    {
+      "en": "Yes, I do.",
+      "ru": "Да, я против.",
+      "category": "general"
+    },
+    {
+      "en": "I'd rather you didn't.",
+      "ru": "Я бы предпочёл, чтобы ты этого не делал.",
+      "category": "general"
     }
   ]
 }

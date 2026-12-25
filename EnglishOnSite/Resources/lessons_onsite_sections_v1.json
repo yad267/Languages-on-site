@@ -126,9 +126,10 @@
         "onsite-tools-b1-01",
         "onsite-tools-b2-01",
         "onsite-tools-c1-01",
-        "onsite-tools-c2-01"
+        "onsite-tools-c2-01",
+        "onsite-tools-b1-mind-01"
       ],
-      "lesson_count": 16
+      "lesson_count": 17
     }
   ],
   "lessons": [
@@ -6047,6 +6048,91 @@
       "created_by": "pack_section",
       "topic_raw": "electrical",
       "order": 1
+    },
+    {
+      "id": "onsite-tools-b1-mind-01",
+      "title_ru": "Инструменты · B1 · Do you mind?",
+      "title_en": "Tools · B1 · Do you mind?",
+      "tags": [
+        "onsite",
+        "tools",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "На объекте нужно спросить, можно ли взять инструмент. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят.",
+      "your_role": "electrician",
+      "partner_role": "foreman",
+      "cards": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?"
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?",
+          "role": "electrician",
+          "tip_ru": "Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. Форма просьбы: после if I нужно действие.",
+          "practice": true
+        },
+        {
+          "en": "No. The drill is free.",
+          "ru": "Нет. Дрель свободна.",
+          "role": "foreman",
+          "tip_ru": "No здесь значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Do you mind if I take the long lead?",
+          "ru": "Ты не против, если я возьму длинный удлинитель?",
+          "role": "electrician",
+          "tip_ru": "После if I стоит действие: take the long lead.",
+          "practice": true
+        },
+        {
+          "en": "Yes, I do. I'd rather you didn't. That lead is damaged.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал. Этот удлинитель повреждён.",
+          "role": "foreman",
+          "tip_ru": "Yes, I do значит «да, я против». I'd rather you didn't — вежливый отказ: «Я бы предпочёл, чтобы ты этого не делал».",
+          "practice": false
+        },
+        {
+          "en": "OK. I won't take it.",
+          "ru": "Хорошо. Я его не возьму.",
+          "role": "electrician",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "Use the short lead.",
+          "ru": "Пользуйся коротким удлинителем.",
+          "role": "foreman",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Do you mind if I use this drill?",
+          "ru": "Ты не против, если я воспользуюсь этой дрелью?"
+        },
+        {
+          "en": "Do you mind if I take the long lead?",
+          "ru": "Ты не против, если я возьму длинный удлинитель?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "tools",
+      "order": 20
     }
   ]
 }

@@ -48,9 +48,10 @@
         "regular-travel-b1-01",
         "regular-travel-b2-01",
         "regular-travel-c1-01",
-        "regular-travel-c2-01"
+        "regular-travel-c2-01",
+        "regular-travel-a2-mind-01"
       ],
-      "lesson_count": 16
+      "lesson_count": 17
     },
     {
       "id": "home",
@@ -73,9 +74,10 @@
         "regular-home-b1-01",
         "regular-home-b2-01",
         "regular-home-c1-01",
-        "regular-home-c2-01"
+        "regular-home-c2-01",
+        "regular-home-b1-mind-01"
       ],
-      "lesson_count": 16
+      "lesson_count": 17
     },
     {
       "id": "dating",
@@ -6969,6 +6971,184 @@
       "created_by": "pack_section",
       "topic_raw": "work_office",
       "order": 40
+    },
+    {
+      "id": "regular-travel-a2-mind-01",
+      "title_ru": "Поездки · A2 · Do you mind?",
+      "title_en": "Travel · A2 · Do you mind?",
+      "tags": [
+        "regular",
+        "travel",
+        "dialogue",
+        "A2"
+      ],
+      "scene_ru": "В поезде нужно спросить, не против ли сосед. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят.",
+      "your_role": "learner",
+      "partner_role": "stranger",
+      "cards": [
+        {
+          "en": "Do you mind?",
+          "ru": "Ты не против?"
+        },
+        {
+          "en": "No.",
+          "ru": "Нет, не против."
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Ты не против, если я сяду здесь?"
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Excuse me. Do you mind?",
+          "ru": "Извините. Вы не против?",
+          "role": "learner",
+          "tip_ru": "Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. К незнакомому человеку здесь: «Вы не против?»",
+          "practice": true
+        },
+        {
+          "en": "No.",
+          "ru": "Нет.",
+          "role": "stranger",
+          "tip_ru": "Если человек не против, он отвечает No. Здесь No значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Вы не против, если я сяду здесь?",
+          "role": "learner",
+          "tip_ru": "Форма просьбы: Do you mind if I sit here? значит «Не против, если я сяду здесь?». После if I нужно действие. К незнакомому человеку: «Вы не против, если я сяду здесь?»",
+          "practice": true
+        },
+        {
+          "en": "No. This seat is free.",
+          "ru": "Нет. Это место свободно.",
+          "role": "stranger",
+          "tip_ru": "No здесь снова значит «нет, не против».",
+          "practice": false
+        },
+        {
+          "en": "Thank you.",
+          "ru": "Спасибо.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "You're welcome.",
+          "ru": "Пожалуйста.",
+          "role": "stranger",
+          "tip_ru": null,
+          "practice": false
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Excuse me. Do you mind?",
+          "ru": "Извините. Вы не против?"
+        },
+        {
+          "en": "Do you mind if I sit here?",
+          "ru": "Вы не против, если я сяду здесь?"
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "travel",
+      "order": 20
+    },
+    {
+      "id": "regular-home-b1-mind-01",
+      "title_ru": "Дом · B1 · I'd rather you didn't",
+      "title_en": "Home · B1 · I'd rather you didn't",
+      "tags": [
+        "regular",
+        "home",
+        "dialogue",
+        "B1"
+      ],
+      "scene_ru": "Дома спрашивают разрешения и вежливо отказывают. Do you mind? — общий вопрос да/нет. Он начинается со вспомогательного do, порядок слов перевёрнут. Значит «ты не против?». Если не против, ответ No: «нет, не против». Если против: Yes, I do — «да, я против», потому что да здесь значит «я против». Слово mind — «ум», «разум». Как глагол здесь — «возражать». What do you mind? не говорят. Вежливый отказ: I'd rather you didn't — «Я бы предпочёл, чтобы ты этого не делал».",
+      "your_role": "learner",
+      "partner_role": "partner",
+      "cards": [
+        {
+          "en": "Do you mind if I open the window?",
+          "ru": "Ты не против, если я открою окно?"
+        },
+        {
+          "en": "Yes, I do.",
+          "ru": "Да, я против."
+        },
+        {
+          "en": "I'd rather you didn't.",
+          "ru": "Я бы предпочёл, чтобы ты этого не делал."
+        }
+      ],
+      "lines": [
+        {
+          "en": "Do you mind if I open the window?",
+          "ru": "Ты не против, если я открою окно?",
+          "role": "partner",
+          "tip_ru": "Do you mind if I…? — форма просьбы. После if I нужно действие: open the window.",
+          "practice": false
+        },
+        {
+          "en": "Yes, I do. I'd rather you didn't.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал.",
+          "role": "learner",
+          "tip_ru": "Yes, I do здесь значит «да, я против», а не «мне можно». I'd rather you didn't — вежливый отказ: «Я бы предпочёл, чтобы ты этого не делал».",
+          "practice": true
+        },
+        {
+          "en": "OK. I won't open it.",
+          "ru": "Хорошо. Я его не открою.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "It's cold in here.",
+          "ru": "Здесь холодно.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        },
+        {
+          "en": "I understand.",
+          "ru": "Я понимаю.",
+          "role": "partner",
+          "tip_ru": null,
+          "practice": false
+        },
+        {
+          "en": "Thank you.",
+          "ru": "Спасибо.",
+          "role": "learner",
+          "tip_ru": null,
+          "practice": true
+        }
+      ],
+      "say_today": [
+        {
+          "en": "Yes, I do. I'd rather you didn't.",
+          "ru": "Да, я против. Я бы предпочёл, чтобы ты этого не делал."
+        },
+        {
+          "en": "It's cold in here.",
+          "ru": "Здесь холодно."
+        }
+      ],
+      "created_by": "pack_section",
+      "topic_raw": "home",
+      "order": 20
     }
   ]
 }
